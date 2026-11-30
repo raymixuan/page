@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#1a56db">
+<title>石化煤炭 · 广西行业双周简报 | 2026.11.23-11.29</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+    background: #f5f7fa;
+    color: #1a1a2e;
+    line-height: 1.6;
+    font-size: 15px;
+    -webkit-font-smoothing: antialiased;
+    padding-bottom: 60px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1a56db 0%, #3b82f6 50%, #60a5fa 100%);
+    color: #fff;
+    padding: 28px 20px 32px;
+    position: relative;
+    overflow: hidden;
+  }
+  .header::before {
+    content: '';
+    position: absolute;
+    top: -50%; right: -20%;
+    width: 300px; height: 300px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 50%;
+  }
+  .header::after {
+    content: '';
+    position: absolute;
+    bottom: -30%; left: -10%;
+    width: 200px; height: 200px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 50%;
+  }
+  .header .tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+    position: relative;
+    z-index: 1;
+  }
+  .header h1 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    position: relative;
+    z-index: 1;
+  }
+  .header .date {
+    font-size: 13px;
+    opacity: 0.85;
+    position: relative;
+    z-index: 1;
+  }
+  .header .source {
+    font-size: 12px;
+    opacity: 0.7;
+    margin-top: 8px;
+    position: relative;
+    z-index: 1;
+  }
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 14px;
+  }
+  .summary-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 18px;
+    margin-top: -16px;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 4px 20px rgba(26, 86, 219, 0.1);
+    margin-bottom: 20px;
+  }
+  .summary-card h2 {
+    font-size: 16px;
+    color: #1a56db;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .summary-card h2::before {
+    content: '';
+    width: 4px;
+    height: 16px;
+    background: linear-gradient(180deg, #1a56db, #60a5fa);
+    border-radius: 2px;
+  }
+  .summary-card p {
+    font-size: 14px;
+    color: #374151;
+    line-height: 1.75;
+    text-align: justify;
+  }
+  .news-list {
+    padding-bottom: 10px;
+  }
+  .news-item {
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  }
+  .news-item:active { transform: scale(0.98); transition: transform 0.1s; }
+  .news-item .news-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1a1a2e;
+    line-height: 1.5;
+    margin-bottom: 8px;
+  }
+  .news-item .news-meta {
+    display: flex;
+    gap: 12px;
+    font-size: 12px;
+    color: #9ca3af;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+  }
+  .news-item .news-meta .date-tag { color: #6b7280; }
+  .news-item .news-meta .source-tag { color: #1a56db; }
+  .news-item .news-abstract {
+    font-size: 13.5px;
+    color: #4b5563;
+    line-height: 1.7;
+    margin-bottom: 10px;
+  }
+  .news-item .news-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12.5px;
+    color: #3b82f6;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .news-item .news-link::after { content: '\2192'; font-size: 11px; }
+  .section-title {
+    font-size: 14px;
+    color: #6b7280;
+    font-weight: 600;
+    padding: 10px 4px 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .section-title .count {
+    background: #e0ecff;
+    color: #1a56db;
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-weight: 500;
+  }
+  .footer {
+    text-align: center;
+    padding: 20px 14px 30px;
+    font-size: 11px;
+    color: #9ca3af;
+    line-height: 1.8;
+  }
+  .footer .divider {
+    width: 40px;
+    height: 2px;
+    background: #e5e7eb;
+    margin: 0 auto 12px;
+    border-radius: 1px;
+  }
+  .nav-bottom {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(20px);
+    border-top: 1px solid #e5e7eb;
+    padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+    display: flex;
+    justify-content: space-around;
+    z-index: 100;
+  }
+  .nav-bottom a {
+    flex: 1;
+    text-align: center;
+    font-size: 11px;
+    color: #6b7280;
+    text-decoration: none;
+    padding: 4px 2px;
+  }
+  .nav-bottom a.active { color: #1a56db; font-weight: 600; }
+  @media (min-width: 600px) {
+    .nav-bottom { display: none; }
+    body { padding-bottom: 0; }
+  }
+</style>
+</head>
+<body id="top">
+  <div class="header">
+    <span class="tag">广西区域 · 双周简报</span>
+    <h1>石化煤炭行业要闻</h1>
+    <div class="date">2026年11月23日 — 11月29日</div>
+    <div class="source">海康威视广西行业经理视角 · 聚焦安防智能化机会</div>
+  </div>
+
+  <div class="container">
+    <div class="summary-card">
+      <h2>本期概览</h2>
+      <p>本期石化煤炭板块最值得关注的是石化园区消防与气体探测集中放量。最重的一条是钦州石化产业园鹿耳片区公共管廊工程配套火灾报警系统，11月25日公示中标候选人，限价412.29万元、预中标409.95万元，管廊总面积约29169平方米，配DTS分布式光纤感温系统8套、感温光纤约42000米、防爆摄像机86台，是广西石化园区少见的把消防报警与视频监控打包成一个标段的案例。第二条线是城镇燃气用户端改造：大化县11月25日公示1041.01万元，含14206块安防型物联网表和14206台独立式家用可燃气体探测器；兴安县11月24日定标2088.46万元；百色田阳区四标段11月24日公示，覆盖5个小区2559户、888.67万元，三地合计超4000万元。政策侧，应急管理厅11月24日新增北海LNG、北海炼化、华谊钦州3支危化救援队；市场监管局11月23日的典型案例显示阳光充装平台已能靠视频加充装记录线上发现线索。判断园区侧消防加视频打包标会复制到恒逸、华谊，燃气侧探测器改造12月还有批量落地。</p>
+    </div>
+
+    <div class="section-title">
+      <span>📰 新闻速览</span>
+      <span class="count">12条</span>
+    </div>
+
+    <div class="news-list">
+            <div class="news-item">
+        <div class="news-title">北海炼化11月集中采购消防与检测物资 涉及灭火器具传感器</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-26</span>
+          <span class="source-tag">📍 企查查企业公告</span>
+        </div>
+        <div class="news-abstract">中国石化北海炼化有限责任公司11月23日至26日集中发布多批询比采购与预成交公示，涉及2026年灭火器具采购、传感器采购、红外视窗与低压馈线保护采购、氨氮试剂采购等，采购主体为位于北海市铁山港区四号路南的北海炼化，公司注册资本52.94亿元、员工834人、2024年净利润8.40亿元。同期该公司应急救援中心被自治区应急管理厅认定为广西危化救援北海炼化队。炼化企业消防与检测物资的持续采购，反映的是装置区长周期运行下探测器、灭火器材、分析仪表的更新需求，安防落点包括火焰与可燃气体探测、泡沫灭火系统、消防水系统监控以及罐区周界与视频。建议对接北海炼化物资采购部门与安环部，从小批量检测仪表和探测器备件切入，再争年度框架协议。</div>
+        <a href="https://www.qcc.com/ctenderlist/8a16bae50506b4b488751714268a72bb" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">钦州石化产业园管廊火灾报警系统中标 预中标409.95万元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 广西公共资源交易平台</span>
+        </div>
+        <div class="news-abstract">钦州石化产业园鹿耳片区公共管廊工程配套火灾报警系统11月25日公示中标候选人，招标人为广西钦州临海工业投资集团有限公司，招标编号E4507002846007710001，最高投标限价412.29万元，预中标广西时盈建筑工程有限公司409.95万元。建设内容一次性把消防报警和视频监控打包：火灾报警控制器1套含上位机，防爆型编码手报32只、防爆声光报警器22只；DTS分布式光纤感温火灾检测系统8套四通道、感温光纤约42000米；视频监控系统含网络高清防爆摄像机86台、4口POE交换机86台、NVR含16TB共12台，管廊总面积约29169平方米，主机设在招商大厦控制中心。建议直接对接广西钦州临海工业投资集团，把防爆摄像机、DTS、光纤、NVR选型与平台对接作为下一期管廊延伸段的技术门槛。</div>
+        <a href="http://ggzy.jgswj.gxzf.gov.cn/gxggzy/projectDetails.html?categorynum=001001001004&infoid=1aa8f7c5-3b7b-4194-bd93-c2922e6e4d68" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">大化县燃气管道更新改造定标 1041.01万元含14206台可燃气体探测器</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 广西公共资源交易平台</span>
+        </div>
+        <div class="news-abstract">大化瑶族自治县住房和城乡建设局11月25日公示城市燃气管道设施更新改造项目中标候选人，招标编号E4512002876004230001，建设内容为更新安装定尺不锈钢波纹管4000根、安防型物联网表14206块、加装独立式家用型可燃气体探测器（蓝牙连接型）14206台，预中标广西文惠建设有限公司1041.01万元，工期365天，公示至11月30日。值得注意的是有8家投标人因不具备消防设施工程专业承包资质且未提供分包计划被否决，说明招标人已把燃气报警与消防安装资质门槛写进评审。安防落点集中在户内可燃气体探测器蓝牙组网与集中报警、物联网表远程抄表与异常用气分析、社区级燃气安全监测平台。建议走中标人的探测器与物联网表分包，同时对接大化县住建局提探测器加物联网表加社区平台的数据联动参数。</div>
+        <a href="http://ggzy.jgswj.gxzf.gov.cn/gxggzy/projectDetails.html?categorynum=001001001004&infoid=1ef994a1-58b2-4009-b43c-2da7f12c9076" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">钦州海洋生产总值776.5亿元 广西石化乙烯投产一年减油增化</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 中国城市报</span>
+        </div>
+        <div class="news-abstract">中国城市报11月23日刊文报道钦州江海枢纽释放向海图强新动能，2025年钦州海洋生产总值突破776.5亿元，海洋新兴产业总产值85.4亿元。其中中国石油广西石化公司120万吨每年乙烯工程今年10月迎来投产一周年，一年间每年减少油品产出349万吨、增产化工品306万吨，完成从燃料型炼厂向炼化一体化新材料基地的转型。同期钦州临港绿色石化、新能源材料、装备制造加速集聚，广西广投强强碳基新材料年产60万吨预焙阳极项目推进中。炼化一体化装置扩容带来全厂视频监控补点、可燃有毒气体探测网格加密、火灾报警与消防联动升级以及装置区人员定位与电子围栏需求。建议对接中国石油广西石化设备与安环部门，抓乙烯下游配套装置的安防同步建设，用气体探测加视频加人员定位组合切入。</div>
+        <a href="http://m.toutiao.com/group/7712115005776249379/" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">兴安县燃气管道设施改造项目定标 2088.46万元工期300天</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 广西公共资源交易平台</span>
+        </div>
+        <div class="news-abstract">兴安县城市管理监督局11月24日发布燃气管道设施改造项目中标结果公告，招标编号E4503002826005365001，中标人为广西建工集团第二安装建设有限公司牵头的联合体，成员含广西灵渠建设工程有限公司、广西开丰建筑工程有限公司，中标价2088.46万元，工期300日历天，11月17日在桂林市公共资源交易中心开标。项目为工程量清单与施工图范围内的燃气管道设施整体改造，属于典型的县域燃气老旧管网更新，改造后必然配套管网压力与泄漏监测、调压箱远程监控、阀井可燃气体探测以及GIS管网的数字化台账。建议对接中标联合体做管网监测设备分包，同时找兴安县城市管理监督局，在竣工验收前推动把阀井探测加调压箱远传加GIS纳入运行期监测清单。</div>
+        <a href="http://ggzy.jgswj.gxzf.gov.cn/gxggzy/projectDetails.html?categorynum=001001001005&infoid=e8ca5f88-bc3f-4969-bc25-56dbcdc782ea" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">百色田阳老旧小区管道改造四标段公示 5个小区2559户</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 广西公共资源交易平台</span>
+        </div>
+        <div class="news-abstract">百色市田阳区住房和城乡建设局11月24日公示2024至2025年老旧小区管道改造项目（四标段）中标候选人，招标编号E4510002866007008001，覆盖阳光家园一期324户、二期221户、三期464户、民生花园938户、荣鑫苑二期及三期612户共5个小区2559户，拟中标人为广西尚尔瑜建筑工程有限公司与广西田阳广投燃气有限公司联合体，报价888.67万元，工期360日历天。老旧小区管道改造的安防与智能化落点包括户内燃气报警器与自闭阀、楼栋立管压力监测、小区调压柜远程监控以及改造后燃气管网GIS数据更新。建议对接田阳广投燃气和区住建局，在施工同步阶段推报警器加自闭阀加调压柜远传三件套，抓住2559户的规模化安装窗口压低单户成本，把设备品牌写进二次设计要求。</div>
+        <a href="http://ggzy.jgswj.gxzf.gov.cn/gxggzy/projectDetails.html?categorynum=001001001004&infoid=33b37583-e2aa-441f-a261-3a554707f92b" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">恒逸新材料二期B区土地平整定标 1097.31万元约576亩</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 广西公共资源交易平台</span>
+        </div>
+        <div class="news-abstract">恒逸新材料项目综合配套工程（土地平整工程）二期B区11月24日公示中标候选人，招标人为广西钦州临海工业投资集团有限公司，中标广西万象景泰建设集团有限公司1097.31万元，施工内容含边坡开挖、挖土石方、回填方、平整场地、挖淤泥、边坡防护，B区约576亩。该项目此前11月16日曾发布暂缓公示及暂缓定标的公告，11月24日恢复公示，说明恒逸在钦州的二期推进节奏已重新明确。土地平整之后紧接的是园区围网、道路、给排水、供电和安防基础设施，安防落点包括施工期临时监控与人员车辆管理、场地周界与边坡位移监测以及后续厂区周界与出入口规划。建议从临海工业投资集团的园区基础设施包切入，先做施工期视频与边坡监测，再争厂区安防总包。</div>
+        <a href="http://ggzy.jgswj.gxzf.gov.cn/gxggzy/projectDetails.html?categorynum=001001001004&infoid=3ae5127c-74af-4ab3-97af-862a35e7950c" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西新增3支自治区危化救援队伍 覆盖北海LNG、北海炼化、华谊钦州</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 广西壮族自治区应急管理厅</span>
+        </div>
+        <div class="news-abstract">自治区应急管理厅11月24日印发《关于公布3支新增自治区危险化学品应急救援队伍的通知》（桂应急发〔2026〕90号），依据广西安全生产应急救援骨干队伍管理办法，确定新增北海LNG专职消防队、北海炼化应急救援中心、华谊钦州基地专职消防救援大队3支队伍为自治区危险化学品应急救援队伍，分别命名为广西危化救援北海LNG队、北海炼化队、华谊队。三支队伍对应北海铁山港LNG接收站、北海炼化、钦州华谊化工新材料一体化基地三大石化龙头。队伍认定后通常配套应急指挥通信、单兵图传、气体检测、无人机侦察、应急指挥车等装备采购，安防落点集中在应急指挥平台与视频会商、现场单兵与布控球、气体检测仪、消防机器人。建议分别对接三家企业安环部与北海、钦州应急局，抓队伍达标建设的装备补充窗口。</div>
+        <a href="http://yjglt.gxzf.gov.cn/gwgg/t28374901.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西华谊22万吨草酸项目中交 转入投产准备阶段</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 企查查企业公告</span>
+        </div>
+        <div class="news-abstract">广西华谊能源化工有限公司22万吨每年草酸项目近期顺利中交，正式由施工建设阶段转入投产准备阶段，项目位于钦州港经济技术开发区石化产业园海豚路1号，建成后年产草酸21.72万吨、副产甲醇11.07万吨；同期公司11月24日发布草酸、EVA装置生产配合及服务项目中标结果公告。华谊钦州化工新材料一体化基地已投产甲醇180万吨、醋酸120万吨、乙二醇20万吨，获评广西智能工厂示范企业并通过国家智能制造能力成熟度四级评估。新装置中交到投产的窗口期正是安防与仪控配套的补装期，落点包括装置区可燃有毒气体探测、火灾报警与消防联动、防爆视频监控、人员定位与电子作业票。建议对接广西华谊能源化工安环与仪控部门，抓投产前三查四定整改清单。</div>
+        <a href="https://www.qcc.com/creport/d0cb3576d0486a2f7a23305509a19518.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">贵港覃塘化工园区气体泄漏探测设备灾后恢复采购 87.36万元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-23</span>
+          <span class="source-tag">📍 中国采购与招标网</span>
+        </div>
+        <div class="news-abstract">贵港覃塘产业园区新材料科技园重大安全风险防控项目（易燃易爆有毒有害气体泄漏探测设备）分标2灾后恢复采购11月23日发布成交结果，采购人为广西工业设计集团有限公司，采购编号GYSJ-2026-HW，采用直接采购方式，成交内容为园区易燃易爆有毒有害气体泄漏监测管控设备的灾后损毁更换，成交方广西森安科技有限公司，成交金额87.3559万元。该园区是广西重要的化工新材料集聚区，重大安全风险防控项目本身就是应急管理部推动的园区级气体探测与预警体系，安防落点包括可燃有毒气体探测器网格化布点、报警联动排风与切断、园区安全风险监测预警平台以及视频与气体报警的联动复核。建议对接广西工业设计集团和覃塘园区管委会，抓灾后恢复后的能力补强与二期扩面，重点提探测器网格密度与平台联动参数。</div>
+        <a href="https://m.bidcenter.com.cn/news-4-455133293.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西公布燃气安全典型案例 阳光充装平台线上发现违法线索</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-23</span>
+          <span class="source-tag">📍 广西壮族自治区市场监督管理局</span>
+        </div>
+        <div class="news-abstract">广西市场监管局11月23日公布2026年燃气安全专项整治典型案例，6起案件中多起依托信息化手段查办。百色平果市局通过广西城镇燃气阳光充装平台线上核查发现某辉气体公司充装环节违法线索，调取5月7日至8日充装视频，查实217只气瓶未逐只测漏复秤；南宁良庆区某橙新能源大沙田加气站41车次充装记录未上传气瓶质量安全追溯信息平台，且安排同一人兼任充装与检查；河池某威液化气公司无证充装83只气瓶，其中62只超期。这说明阳光充装已具备视频加充装记录加追溯平台的三重比对能力。安防落点包括充装台高清视频与AI行为识别、气瓶二维码或RFID扫码核验、充装秤数据联网、追溯平台对接。建议对接各市市场监管局和充装企业，抓视频接入规范化与AI识别算法升级。</div>
+        <a href="http://m.toutiao.com/group/7711260835238986276/" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西LNG三期110千伏外电线路工程钢管杆采购 578.045吨</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-23</span>
+          <span class="source-tag">📍 电力招标网</span>
+        </div>
+        <div class="news-abstract">湖南湘中输变电建设有限公司11月23日发布广西液化天然气（LNG）三期扩建项目110千伏变电站外部供电线路工程110千伏钢管杆采购变更公告，招标编号NTS261130-142513，采购钢管杆578.045吨、地脚螺栓38.762吨、防坠落装置联板13套，投标截止11月30日9时30分。广西LNG三期扩建工程位于北海市铁山港区，含码头与接收站两部分，LNG接收能力600万吨每年，由中国石化批复建设。LNG接收站与配套变电站属于高等级防爆场所，安防落点包括站区周界与防爆摄像机、储罐区火焰探测与气体探测、装卸码头船岸界面监控以及无人值守站的远程集控。建议对接广西燃气液化天然气有限责任公司和施工单位，从接收站后续仪表与安防配套包切入，重点提防爆等级与集控接口。</div>
+        <a href="https://m.dlzb.com/23-0-71593779-1.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="divider"></div>
+    本简报由海康威视广西区域行业经理整理<br>
+    数据来源：各级政府官网、行业媒体、政府采购平台<br>
+    仅供内部参考，不构成投资或项目决策依据
+  </div>
+
+  <div class="nav-bottom">
+    <a href="#top">↑ 顶部</a>
+    <a href="https://raymixuan.github.io/page/briefing-dichan-1123-1129.html">地产</a>
+    <a href="https://raymixuan.github.io/page/briefing-dianli-1123-1129.html">电力</a>
+    <a href="https://raymixuan.github.io/page/briefing-jiaoyu-1123-1129.html">教育</a>
+    <a href="https://raymixuan.github.io/page/briefing-gongan-1123-1129.html">公安</a>
+  </div>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+  a.addEventListener('click', function(e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+// 标记当前激活的底部导航
+var currentPage = location.pathname.split('/').pop();
+document.querySelectorAll('.nav-bottom a').forEach(function(a) {
+  var href = a.getAttribute('href');
+  if (href.indexOf(currentPage) !== -1 && href !== '#top') {
+    a.classList.add('active');
+  }
+});
+</script>
+</body>
+</html>
