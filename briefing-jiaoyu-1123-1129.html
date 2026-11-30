@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#1a56db">
+<title>教育行业 · 广西行业双周简报 | 2026.11.23-11.29</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+    background: #f5f7fa;
+    color: #1a1a2e;
+    line-height: 1.6;
+    font-size: 15px;
+    -webkit-font-smoothing: antialiased;
+    padding-bottom: 60px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1a56db 0%, #3b82f6 50%, #60a5fa 100%);
+    color: #fff;
+    padding: 28px 20px 32px;
+    position: relative;
+    overflow: hidden;
+  }
+  .header::before {
+    content: '';
+    position: absolute;
+    top: -50%; right: -20%;
+    width: 300px; height: 300px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 50%;
+  }
+  .header::after {
+    content: '';
+    position: absolute;
+    bottom: -30%; left: -10%;
+    width: 200px; height: 200px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 50%;
+  }
+  .header .tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+    position: relative;
+    z-index: 1;
+  }
+  .header h1 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    position: relative;
+    z-index: 1;
+  }
+  .header .date {
+    font-size: 13px;
+    opacity: 0.85;
+    position: relative;
+    z-index: 1;
+  }
+  .header .source {
+    font-size: 12px;
+    opacity: 0.7;
+    margin-top: 8px;
+    position: relative;
+    z-index: 1;
+  }
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 14px;
+  }
+  .summary-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 18px;
+    margin-top: -16px;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 4px 20px rgba(26, 86, 219, 0.1);
+    margin-bottom: 20px;
+  }
+  .summary-card h2 {
+    font-size: 16px;
+    color: #1a56db;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .summary-card h2::before {
+    content: '';
+    width: 4px;
+    height: 16px;
+    background: linear-gradient(180deg, #1a56db, #60a5fa);
+    border-radius: 2px;
+  }
+  .summary-card p {
+    font-size: 14px;
+    color: #374151;
+    line-height: 1.75;
+    text-align: justify;
+  }
+  .news-list {
+    padding-bottom: 10px;
+  }
+  .news-item {
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  }
+  .news-item:active { transform: scale(0.98); transition: transform 0.1s; }
+  .news-item .news-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1a1a2e;
+    line-height: 1.5;
+    margin-bottom: 8px;
+  }
+  .news-item .news-meta {
+    display: flex;
+    gap: 12px;
+    font-size: 12px;
+    color: #9ca3af;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+  }
+  .news-item .news-meta .date-tag { color: #6b7280; }
+  .news-item .news-meta .source-tag { color: #1a56db; }
+  .news-item .news-abstract {
+    font-size: 13.5px;
+    color: #4b5563;
+    line-height: 1.7;
+    margin-bottom: 10px;
+  }
+  .news-item .news-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12.5px;
+    color: #3b82f6;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .news-item .news-link::after { content: '\2192'; font-size: 11px; }
+  .section-title {
+    font-size: 14px;
+    color: #6b7280;
+    font-weight: 600;
+    padding: 10px 4px 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .section-title .count {
+    background: #e0ecff;
+    color: #1a56db;
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-weight: 500;
+  }
+  .footer {
+    text-align: center;
+    padding: 20px 14px 30px;
+    font-size: 11px;
+    color: #9ca3af;
+    line-height: 1.8;
+  }
+  .footer .divider {
+    width: 40px;
+    height: 2px;
+    background: #e5e7eb;
+    margin: 0 auto 12px;
+    border-radius: 1px;
+  }
+  .nav-bottom {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(20px);
+    border-top: 1px solid #e5e7eb;
+    padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+    display: flex;
+    justify-content: space-around;
+    z-index: 100;
+  }
+  .nav-bottom a {
+    flex: 1;
+    text-align: center;
+    font-size: 11px;
+    color: #6b7280;
+    text-decoration: none;
+    padding: 4px 2px;
+  }
+  .nav-bottom a.active { color: #1a56db; font-weight: 600; }
+  @media (min-width: 600px) {
+    .nav-bottom { display: none; }
+    body { padding-bottom: 0; }
+  }
+</style>
+</head>
+<body id="top">
+  <div class="header">
+    <span class="tag">广西区域 · 双周简报</span>
+    <h1>教育行业行业要闻</h1>
+    <div class="date">2026年11月23日 — 11月29日</div>
+    <div class="source">海康威视广西行业经理视角 · 聚焦安防智能化机会</div>
+  </div>
+
+  <div class="container">
+    <div class="summary-card">
+      <h2>本期概览</h2>
+      <p>本期教育行业主线是智慧校园服务与校园安防同步放量。广西国门智慧学校智慧校园服务一期11月24日由广西东信数教以887.79万元中标，采购人为桂林电子科技大学，含数字校园教育基座、AI教研分析与AI课堂观察反馈，中国电信桂林分公司符合性审查未通过。职教侧，柳州职业技术大学实训机房升级一期300万元挂网，南宁职业技术大学AI智慧教室165万元、广西水利电力职业技术学院虚拟仿真基地142万元、广西物流职业技术学院数智校园物联平台95.75万元及实训车279.9万元与整车实训室271.13万元、广西卫生职业技术学院智慧护理实训256.89万元同周定标。安防端最值得研究的是广西国际商务职业技术学院大学路校区项目11月25日二次更正，硬性要求400万变焦筒机、热成像双光谱筒机、光口多路供电终端、24盘位256路结构化NVR并支持RAID与N+1热备，且明确不得以特定品牌录像机或私有协议为前提，12月1日截止。基础教育端永福县龙湾小学1297.96万元、忻城县大塘镇初级中学3165平方米、兴业县大平山镇中心小学相继定标挂网，相思湖学院转设后总建筑面积93.84万平方米。12月上旬是投标密集段，现在必须完成参数植入与总包绑定。</p>
+    </div>
+
+    <div class="section-title">
+      <span>📰 新闻速览</span>
+      <span class="count">16条</span>
+    </div>
+
+    <div class="news-list">
+            <div class="news-item">
+        <div class="news-title">广西第八届大学生艺术展演开幕 全区军事课教学展示在北海举行</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-28</span>
+          <span class="source-tag">📍 广西壮族自治区教育厅</span>
+        </div>
+        <div class="news-abstract">自治区教育厅11月27日至28日连续发布教育系统重要活动：广西第八届大学生艺术展演活动开幕并上线主题曲《现在·未来》MV，2026年度全区军事课教学展示活动在北海开幕，同期还集中发布聚力十五五教育启新程系列访谈与向海图强学科攀峰系列报道。大型展演与集中展示活动对承办场馆的安保、人流管控与应急指挥提出明确要求，涉及场馆出入口安检、分区客流统计、舞台与后台视频、应急广播与消防联动。建议提前对接承办高校与北海市教育部门，以活动安保临时保障加场馆常态化安防升级的组合方式介入，把一次性活动需求转化为场馆长期改造项目。</div>
+        <a href="http://jyt.gxzf.gov.cn/jyxw/jyyw/" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">柳州职业技术大学教学实训机房升级一期挂网 预算300万元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 全国公共资源交易平台（广西）</span>
+        </div>
+        <div class="news-abstract">柳州职业技术大学智慧教学基础设施提升工程教学实训机房升级一期项目11月27日发布采购公告，预算金额300万元。项目属职教本科办学条件达标的关键子项，机房升级一般包含高性能终端、云桌面或GPU算力节点、机房动环监控、精密空调、UPS与门禁管理。机房与实训室的物理安全要求正在快速提升，教育部门对实验室安全专项检查已把视频监控、门禁授权、危化品柜管理、气体与烟感联动列入必查项。建议把机房动环、实训室门禁与视频、危化品存储区监测打包成实验室安全一体化方案，在预算允许范围内争取以安全专项名义单列，避免被整包压成纯IT采购。</div>
+        <a href="https://ggzy.jgswj.gxzf.gov.cn/gxggzy/projectDetails.html?categorynum=001002005002&infoid=048b8d14-4a18-432f-a4c0-82fa4735263f" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西安全工程职业技术学院校园监控维护与一站式服务中心监控同期询价</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 广西安全工程职业技术学院</span>
+        </div>
+        <div class="news-abstract">广西安全工程职业技术学院11月27日同期发布两项采购公告：2026至2027年校园监控系统维护项目询价（编号YNBX2026036），以及一站式学生服务中心监控设备采购（重1）询价。前者属年度维保，覆盖全校摄像机、存储、平台与线路的巡检维修与故障响应；后者为新建服务大厅的监控补点，涉及大厅全景、窗口特写与自助区覆盖。安全类院校对监控系统的合规性与可用性要求高于普通院校，维保响应时限与备件到位率通常写入合同考核。建议以维保加备件池的组合报价切入，把老旧模拟点位改造、存储扩容与平台升级打包为增值项，同时借一站式服务中心项目进入该校新建楼宇的弱电供应序列。</div>
+        <a href="https://www.gxaqzy.edu.cn/xwzx/tzygg" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">桂林电子科技大学金鸡岭校区13栋学生公寓水控电控系统询价</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 桂林电子科技大学</span>
+        </div>
+        <div class="news-abstract">桂林电子科技大学11月27日发布金鸡岭校区13栋学生公寓水控与电控系统询价采购公告，分两个询价包分别采购水控系统与电控系统。同周该校还完成实验室通风系统16.01万元、青工楼9栋水控电控27.53万元、22栋学生公寓水控电控升级16.96万元、高校全景及学科监测数据平台14.74万元、工作站15.66万元等一批询价定标，采购活跃度在广西高校中居前。学生公寓水电控改造是校园物联网与能耗管理的入口，后续往往带出宿舍归寝分析、用电安全监测与消防联动需求。建议以公寓物联网整体方案切入，把水电控、门禁、归寝分析与违规电器识别做成一体，用能耗节约数据支撑追加预算。</div>
+        <a href="https://www.guet.edu.cn/xntz/list.htm" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">永福县龙湾小学2号综合教学楼定标 1297.96万元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-26</span>
+          <span class="source-tag">📍 全国公共资源交易平台（广西）</span>
+        </div>
+        <div class="news-abstract">永福县龙湾小学2号综合教学楼建设项目11月26日发布中标结果公告，中标价1297.9577万元，中标人为广西凯宏建筑工程有限公司与广西昭盛建设有限公司联合体，招标人与建设单位均为永福县教育局，工期365日历天，开标于11月19日在桂林市公共资源交易中心完成。项目属县域义务教育优质均衡补短工程，新建综合教学楼必然配套校园网络、广播、视频监控、一键报警与消防联动。县域学校项目单体金额不大但数量密集，且业主为教育局，具备打包推广条件。建议以县级教育局为单位提出平安校园标准化配置清单，用统一平台加标准化点位的模式降低单校成本，争取一次性覆盖全县同类新建校舍。</div>
+        <a href="http://ggzy.jgswj.gxzf.gov.cn/gxggzy/projectDetails.html?categorynum=001001001005&infoid=fa0b14bc-fb36-4d34-ab70-ab2ba7bcb0a2" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西物流职业技术学院智慧交通学院实训车与整车实训室合计定标551万元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-26</span>
+          <span class="source-tag">📍 中国政府采购网广西分网</span>
+        </div>
+        <div class="news-abstract">广西物流职业技术学院11月26日集中公示两项实训定标：智慧交通学院实训中心实训车采购项目成交279.9万元，中标人为广西物资集团南宁桂物机电有限公司；整车实训室设备购置项目成交271.133万元，中标人为广西现代物流集团贵港机电有限公司。汽车实训中心涉及举升机、诊断设备、高压电安全操作与整车拆装，是职业院校安全事故高发场景，通常需要配置实训区视频全覆盖、高压电操作区警示与联锁、工具与车辆进出管理。建议以汽车实训安全管控方案为切口，把高压电作业区门禁联锁、举升机区域防闯入、工具借还RFID与视频追溯做成标准包，向全区交通类职业院校推广。</div>
+        <a href="https://gx.bidcenter.com.cn/zhaobiao/zbkeyw-33208-450800-4-100.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">南宁职业技术大学AI赋能智慧教室项目定标 165万元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 中国政府采购网广西分网</span>
+        </div>
+        <div class="news-abstract">南宁职业技术大学AI赋能智慧教室项目11月25日发布中标公告，中标金额165万元，中标人为广西科讯慧桂智能科技有限公司，评审得分97.18分，竞争充分度不高。项目属于职教本科课堂数字化改造，通常包含录播与常态化录播主机、AI课堂行为分析、教学督导巡课、教室中控与物联网关。智慧教室与校园安防在视频资源上有天然复用空间，教室摄像机既服务于教学分析也可承担考场与安全巡查，若能在方案阶段打通视频专网与存储池，可显著降低学校重复投资。建议在后续同类项目中主推一网多用架构，把教室AI摄像机、走廊巡查、周界与一键报警纳入同一平台报价，用TCO优势替代单点低价竞争。</div>
+        <a href="http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202611/t20261125_27751564.htm" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西国际商务职业技术学院智慧安防项目二次更正 明确禁用品牌私有协议</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 广西政府采购网</span>
+        </div>
+        <div class="news-abstract">广西国际商务职业技术学院大学路校区智慧安防项目11月25日发布第二次更正公告，响应文件截止时间调整至12月1日10时。技术需求明确包含400万像素变焦筒型网络摄像机、热成像双光谱筒型摄像机、前端设备智能供电管理终端（不少于4路独立供电、支持光口与电口、不得以特定品牌录像机或私有协议作为前置条件）、24盘位256路结构化智能NVR（支持RAID0/1/5/6/10/50/60、N+1热备可接管255台、不少于81920个标签、4K解码与120Hz输出），并配套上网行为管理与数据外发审计设备。这份参数清单已把开放性、国产化与后端算力写入硬性门槛，是切入高校安防的优质标书样本。建议按参数逐条比对自身产品线，重点核对光口供电终端与热成像双光谱机型，若存在偏离应尽早提交质疑或技术澄清。</div>
+        <a href="http://www.gdtzb.com/g-zb-50619406.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西水利电力职业技术学院虚拟仿真实训基地定标 142万元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 中国政府采购网广西分网</span>
+        </div>
+        <div class="news-abstract">广西水利电力职业技术学院双高建设四耦四补虚拟仿真实训基地建设项目11月25日发布成交结果，成交金额142万元，成交人为北京源仿科技有限公司。虚拟仿真实训基地通常配置沉浸式显示、动捕与定位、图形工作站、集中控制与录播系统，部分院校还会引入实训过程行为分析。这类空间对视频采集密度要求高，且需要与实训考核系统对接，属于视频与算法深度耦合的场景。建议以实训过程AI行为分析与操作规范识别为增值点切入，同时把实训室安全监控、门禁与消防联动纳入同一平台，形成实训基地一体化交付能力，为后续同类院校复制做准备。</div>
+        <a href="http://www.ccgp.gov.cn/cggg/dfgg/cjgg/202611/t20261125_27755811.htm" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">桂林市卫生学校两校区校园安保服务重新采购 预算103.8万元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 全国公共资源交易平台（广西·桂林）</span>
+        </div>
+        <div class="news-abstract">桂林市卫生学校校园安保服务采购（重）11月25日发布竞争性磋商公告，预算103.8万元，服务期12个月，覆盖民主校区与雁山校区两个校区，服务内容明确包含校园内治安防范和消防监控工作以及预防消除其他安全事故，要求供应商具备公安机关颁发的保安服务许可证，且本项目专门面向中小微企业采购。安保服务外包往往伴随监控室值守、消防控制室值班与巡更系统使用，是人防与技防结合的落点。建议以安保服务加技防运维一体化方案投标，把视频巡查、电子巡更、消防主机值守与应急处置流程写入服务承诺，用技防降低人防成本形成报价优势。</div>
+        <a href="http://ggzy.jgswj.gxzf.gov.cn/glggzy/projectDetails.html?categorynum=001002008001&infoid=7307fc84-57c9-465a-955f-cebc9dc340ad" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西卫生职业技术学院智慧护理教学实训设备定标 256.89万元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 中国政府采购网广西分网</span>
+        </div>
+        <div class="news-abstract">广西卫生职业技术学院智慧护理教学实训设备采购11月25日发布中标结果公告，中标金额256.888万元，中标人为中鑫汇康（广州）供应链科技有限公司。智慧护理实训通常包含智能模拟病人、护理操作考核系统、情景化病房与录播回传，对视频采集的清晰度、视角与同步性要求较高，需要多机位无死角覆盖与操作细节特写。这类实训室还涉及药品与耗材管理，需要智能柜与门禁权限控制。建议以实训录播加操作AI评分为核心卖点切入医学院校，同时把实训室药品柜管理、门禁授权与视频追溯打包，形成医护实训一体化方案，向全区卫生类高职院校复制。</div>
+        <a href="https://gx.bidcenter.com.cn/zhaobiao/zbkeyw-30737-0-4-1.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">兴业县大平山镇中心小学新建教学综合楼施工招标</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 全国公共资源交易平台（广西·兴业）</span>
+        </div>
+        <div class="news-abstract">兴业县大平山镇中心小学新建教学综合楼项目11月25日发布施工招标公告，11月26日连续发布更正公告（一）与招标控制价通知，说明项目已进入投标倒计时阶段。同期兴业县还发布了2027年农村义务教育学生营养改善计划服务招标与多座桥梁工程更正公告，反映县域教育基建与民生项目在年末集中推进。乡镇中心小学新建综合楼通常规模不大，但智慧校园基础配置一样不少，包括校园网络、视频监控、一键报警、校园广播与食堂明厨亮灶。建议以县教育局为总口，把乡镇学校安防标准化改造打包成年度框架，用集中采购降低单校实施成本，同时锁定后续维保份额。</div>
+        <a href="http://ggzy.jgswj.gxzf.gov.cn/xyggzy/jyxx/001002/001002008/001002008004/tradeInfo.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西国门智慧学校智慧校园服务一期定标 东信数教887.79万元中标</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 全国公共资源交易平台（广西·桂林）</span>
+        </div>
+        <div class="news-abstract">广西国门智慧学校智慧校园服务采购（一期）11月24日公示中标结果，中标金额887.79万元，中标人为广西东信数教科技有限公司，采购人为桂林电子科技大学，中国电信桂林分公司在符合性审查环节未通过。标的内容覆盖数字校园教育基座、AI教研分析一体机、AI课堂观察反馈系统、AI智慧备课与智慧作业等模块，属于典型的区域级教育数字化底座项目。国门智慧学校面向边境地区学校，后续必然延伸到校园周界防护、一键报警、访客与宿舍管理、食堂明厨亮灶等安防场景。建议以本期中标的东信数教为集成主入口做配套分包，同时梳理边境县学校名单，按周界与一键报警打包成二期子项，用教育数字化评价指标争取专项经费。</div>
+        <a href="http://ggzy.jgswj.gxzf.gov.cn/glggzy/projectDetails.html?categorynum=001002005004&infoid=34ff14c9-cc71-4df2-9fe7-59b2021a207b" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西物流职业技术学院数智校园物联服务平台一期成交 95.75万元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 广西物流职业技术学院</span>
+        </div>
+        <div class="news-abstract">广西物流职业技术学院数智校园物联服务平台（一期）11月24日公示成交结果，成交金额95.751万元，成交人为广西桂物智慧科技有限公司。平台定位为校园物联底座，通常整合门禁、水电表、空调、照明、消防、视频等子系统的设备接入与统一管理。物联平台是校园安防从设备堆叠走向平台化运营的关键节点，一旦平台选型落定，后续新增视频与门禁大概率沿用同一生态。建议在同类院校推广时主推平台先行的打法，用开放协议与设备接入清单换取后续硬件份额，同时把宿舍归寝分析、实验室用电安全、消防通道占用识别作为平台上的首批算法应用。</div>
+        <a href="https://gxlvtc.edu.cn/info/1085/58051.htm" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">相思湖学院转设南宁数字科技学院 总建筑面积调至93.84万平方米</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 南宁市江南区人民政府</span>
+        </div>
+        <div class="news-abstract">南宁市江南区11月24日公示广西民族大学相思湖学院转设南宁数字科技学院项目总平面图调整方案，总用地面积由90.35万平方米调整为125.49万平方米，总建筑面积93.84万平方米，容积率0.7，绿地率52.15%，三期A地块拟建5栋教学楼、1栋综合楼、1栋食堂与9栋宿舍。这是一所万人级新校区的完整建设方案，转设后独立办学意味着智慧校园必须按全新标准一次性建成，包含校园骨干网、视频监控、门禁一卡通、车辆道闸、消防联动、应急指挥中心与平安校园平台。建议以弱电智能化总体设计咨询为切入点，先拿到设计话语权，再在施工阶段争取视频、门禁、停车场、机房四个标段的供货与实施。</div>
+        <a href="http://www.nnjn.gov.cn/xxgk/xxgkml/jcxxgk/xzxk/bljg/cxghxk/t6773366.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">忻城县大塘镇初级中学3号教学综合楼定标 3165平方米含消防工程</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 全国公共资源交易平台（广西·来宾）</span>
+        </div>
+        <div class="news-abstract">忻城县大塘镇初级中学3号教学综合楼项目11月23日启动中标候选人公示，公示至11月26日。新建1栋教学综合楼，建筑总面积3165.44平方米，地上五层、建筑高度21.05米，建设内容含土建、装修、给排水、电气与消防工程。第一中标候选人为广西同扬建设工程有限公司，投标总价790.617万元，工期270日历天，开标于11月20日在来宾市公共资源交易中心完成。五层教学楼按现行规范需配置火灾自动报警、应急照明与疏散指示，校园还需同步补齐视频监控与一键报警。建议在总包确定后立即接触中标单位，以消防与安防专业分包身份介入，抓住图纸深化阶段的点位确认窗口。</div>
+        <a href="http://ggzy.jgswj.gxzf.gov.cn/lbggzy/projectDetails.html?categorynum=001001001004&infoid=d09257bb-dd15-4eae-98b2-52d3c5051b5b" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="divider"></div>
+    本简报由海康威视广西区域行业经理整理<br>
+    数据来源：各级政府官网、行业媒体、政府采购平台<br>
+    仅供内部参考，不构成投资或项目决策依据
+  </div>
+
+  <div class="nav-bottom">
+    <a href="#top">↑ 顶部</a>
+    <a href="https://raymixuan.github.io/page/briefing-dichan-1123-1129.html">地产</a>
+    <a href="https://raymixuan.github.io/page/briefing-dianli-1123-1129.html">电力</a>
+    <a href="https://raymixuan.github.io/page/briefing-jiaoyu-1123-1129.html">教育</a>
+    <a href="https://raymixuan.github.io/page/briefing-gongan-1123-1129.html">公安</a>
+  </div>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+  a.addEventListener('click', function(e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+// 标记当前激活的底部导航
+var currentPage = location.pathname.split('/').pop();
+document.querySelectorAll('.nav-bottom a').forEach(function(a) {
+  var href = a.getAttribute('href');
+  if (href.indexOf(currentPage) !== -1 && href !== '#top') {
+    a.classList.add('active');
+  }
+});
+</script>
+</body>
+</html>
