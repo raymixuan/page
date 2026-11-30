@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#1a56db">
+<title>钢铁有色 · 广西行业双周简报 | 2026.11.23-11.29</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+    background: #f5f7fa;
+    color: #1a1a2e;
+    line-height: 1.6;
+    font-size: 15px;
+    -webkit-font-smoothing: antialiased;
+    padding-bottom: 60px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1a56db 0%, #3b82f6 50%, #60a5fa 100%);
+    color: #fff;
+    padding: 28px 20px 32px;
+    position: relative;
+    overflow: hidden;
+  }
+  .header::before {
+    content: '';
+    position: absolute;
+    top: -50%; right: -20%;
+    width: 300px; height: 300px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 50%;
+  }
+  .header::after {
+    content: '';
+    position: absolute;
+    bottom: -30%; left: -10%;
+    width: 200px; height: 200px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 50%;
+  }
+  .header .tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+    position: relative;
+    z-index: 1;
+  }
+  .header h1 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    position: relative;
+    z-index: 1;
+  }
+  .header .date {
+    font-size: 13px;
+    opacity: 0.85;
+    position: relative;
+    z-index: 1;
+  }
+  .header .source {
+    font-size: 12px;
+    opacity: 0.7;
+    margin-top: 8px;
+    position: relative;
+    z-index: 1;
+  }
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 14px;
+  }
+  .summary-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 18px;
+    margin-top: -16px;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 4px 20px rgba(26, 86, 219, 0.1);
+    margin-bottom: 20px;
+  }
+  .summary-card h2 {
+    font-size: 16px;
+    color: #1a56db;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .summary-card h2::before {
+    content: '';
+    width: 4px;
+    height: 16px;
+    background: linear-gradient(180deg, #1a56db, #60a5fa);
+    border-radius: 2px;
+  }
+  .summary-card p {
+    font-size: 14px;
+    color: #374151;
+    line-height: 1.75;
+    text-align: justify;
+  }
+  .news-list {
+    padding-bottom: 10px;
+  }
+  .news-item {
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  }
+  .news-item:active { transform: scale(0.98); transition: transform 0.1s; }
+  .news-item .news-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1a1a2e;
+    line-height: 1.5;
+    margin-bottom: 8px;
+  }
+  .news-item .news-meta {
+    display: flex;
+    gap: 12px;
+    font-size: 12px;
+    color: #9ca3af;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+  }
+  .news-item .news-meta .date-tag { color: #6b7280; }
+  .news-item .news-meta .source-tag { color: #1a56db; }
+  .news-item .news-abstract {
+    font-size: 13.5px;
+    color: #4b5563;
+    line-height: 1.7;
+    margin-bottom: 10px;
+  }
+  .news-item .news-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12.5px;
+    color: #3b82f6;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .news-item .news-link::after { content: '\2192'; font-size: 11px; }
+  .section-title {
+    font-size: 14px;
+    color: #6b7280;
+    font-weight: 600;
+    padding: 10px 4px 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .section-title .count {
+    background: #e0ecff;
+    color: #1a56db;
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-weight: 500;
+  }
+  .footer {
+    text-align: center;
+    padding: 20px 14px 30px;
+    font-size: 11px;
+    color: #9ca3af;
+    line-height: 1.8;
+  }
+  .footer .divider {
+    width: 40px;
+    height: 2px;
+    background: #e5e7eb;
+    margin: 0 auto 12px;
+    border-radius: 1px;
+  }
+  .nav-bottom {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(20px);
+    border-top: 1px solid #e5e7eb;
+    padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+    display: flex;
+    justify-content: space-around;
+    z-index: 100;
+  }
+  .nav-bottom a {
+    flex: 1;
+    text-align: center;
+    font-size: 11px;
+    color: #6b7280;
+    text-decoration: none;
+    padding: 4px 2px;
+  }
+  .nav-bottom a.active { color: #1a56db; font-weight: 600; }
+  @media (min-width: 600px) {
+    .nav-bottom { display: none; }
+    body { padding-bottom: 0; }
+  }
+</style>
+</head>
+<body id="top">
+  <div class="header">
+    <span class="tag">广西区域 · 双周简报</span>
+    <h1>钢铁有色行业要闻</h1>
+    <div class="date">2026年11月23日 — 11月29日</div>
+    <div class="source">海康威视广西行业经理视角 · 聚焦安防智能化机会</div>
+  </div>
+
+  <div class="container">
+    <div class="summary-card">
+      <h2>本期概览</h2>
+      <p>本期钢铁有色最重的一笔在防城港：广西钢铁3号烧结机节能环保工程11月26日定标，中钢设备与河北冶金建设联合体以6.98亿元拿下；同周2450mm热连轧主轧线机电液成套设备11.47亿元落给中国一重，炼钢厂第二炼钢系统起重机1.046亿元给太原重工，双梁桥式起重机9458万元给河南卫华，加热炉标段由中冶南方以1.9999亿元中标，1780线层流冷却898.5万元、检测中心两标929.69万元同步定标；柳钢股份推进收购广西钢铁13%股权，广西钢铁入选自治区制造业单项冠军。未来12个月防城港是全区最集中的冶金新建与技改现场，高温防爆摄像机、红外测温、皮带通廊入侵告警、行车定位与检化验无人化配套会随设备安装释放，建议直接对接中钢设备、中冶南方、中国一重拿智能化分包。有色一侧，田林铝合金导体一期试产、平果鑫煌4万吨铝杆投产、崇左万翔铜业无氧铜杆量产、南丹关键金属试验区新签约30个项目总投资282.72亿元、信发铝电氧化铝溶出线绿色升级改造进入环评受理，百色、河池、崇左的园区级安防平台与危化区域人员定位是最值得抢的增量。</p>
+    </div>
+
+    <div class="section-title">
+      <span>📰 新闻速览</span>
+      <span class="count">15条</span>
+    </div>
+
+    <div class="news-list">
+            <div class="news-item">
+        <div class="news-title">柳钢股份披露收购广西钢铁股权即期回报说明 重组进入二次修订</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-28</span>
+          <span class="source-tag">📍 柳钢股份公告</span>
+        </div>
+        <div class="news-abstract">柳钢股份11月28日就收购广西钢铁股权的即期回报及填补措施发布说明，重组报告书完成第二次修订，交易标的为广西钢铁13%股权。公告围绕每股收益影响、摊薄填补安排与中小股东权益保护展开，说明本次股权整合已推进至方案定稿前的关键节点。对产业链的实质影响在于，广西钢铁作为防城港基地投资主体，其股权结构稳定后新建与技改项目的立项、招标节奏会明显加快，本周密集释放的烧结机、热连轧、起重机、检测中心四类定标即为信号。安防智能化供应商应把柳钢集团层面的集采规则、供应商入库要求与防城港现场施工准入条件提前跑通，避免项目落地时因资质或安全培训卡住进场。</div>
+        <a href="http://m.toutiao.com/group/7712893300667957770/" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西钢铁2450mm热连轧主轧线机电液成套设备 中国一重11.47亿元中标</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 广西钢铁集团招标平台</span>
+        </div>
+        <div class="news-abstract">广西钢铁热轧总厂2026年2450mm高性能智能化热连轧生产线工程主轧线机电液成套设备等设备11月27日公示中标结果，中国第一重型机械股份公司以11.4688亿元中标，采购清单含机电液设备、磨辊间磨床设备、现场技术培训、现场调试、试运行、性能考核与竣工验收全过程服务，广西华锐工程设计有限公司为设计方，二重（德阳）重型装备为候选单位。这是广西近年单体最大的冶金装备采购，标志着防城港基地高端宽厚板与热轧产能进入设备安装倒计时。智能化配套空间集中在轧线出口的板坯号识别、表面缺陷检测、卷形识别与库区行车定位，以及主电室、液压站、油库等重点部位的消防与视频联动。建议先对接中国一重现场调试团队锁定摄像机安装点位与网络路由，再向业主争取智能检测子项单独发包，避免被总包整体打包压价。</div>
+        <a href="https://m.qixin.com/bidding/3a12fcbd-663c-473a-b4c4-b8c1ea512daa" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西钢铁炼钢与热轧起重机集中定标 太原重工、河南卫华合计近2亿元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 广西钢铁集团招标平台</span>
+        </div>
+        <div class="news-abstract">广西钢铁11月27日集中释放两项起重设备定标：炼钢厂第二炼钢系统炼钢主体设施及辅助设施工程第一批起重机等设备由太原重工股份有限公司以1.046亿元中标；热轧总厂2450mm高性能智能化热连轧生产线工程双梁桥式起重机等设备由河南卫华重型机械股份有限公司以9458.34万元中标，候选方为河南新科起重机。两个标段均涉及防城港基地新增厂房与跨间，意味着炼钢与热轧主厂房结构已进入封闭和行车安装阶段，后续照明、动力、通信桥架与视频监控将同步敷设。行车类场景的安防价值在于大车小车定位、吊运防碰撞与地面人员闯入预警，需要与行车PLC做数据对接并部署耐震动无线传输。建议在行车安装前完成点位与供电方案确认，把行车安全监控作为独立子项向业主报价，避开总包对辅材的压价。</div>
+        <a href="https://m.qixin.com/bidding/ec35a767-ecc3-485e-8c73-bb77c097ec68" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">柳钢股份拟收购广西钢铁13%股权 称不摊薄即期回报</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 柳钢股份公告</span>
+        </div>
+        <div class="news-abstract">柳钢股份11月27日披露拟收购广西钢铁13%股权，并明确本次交易不会摊薄即期回报，相关议案已进入重组报告书二次修订流程。广西钢铁注册资本245.68亿元、2025年营业收入379.58亿元、员工5818人，是防城港钢铁产业集群的核心链主，与盛隆冶金共同支撑起2025年广西钢铁全行业产值突破1100亿元、园区规上产值近2400亿元连续十年居全区首位的格局。股权进一步集中意味着柳钢对防城港基地的技改投资决策权与资金调度效率同步提升，3号烧结机、2450mm热连轧等在建项目的智能化配套预算有望在2027年预算中单列。建议以集团层面信息化规划为切口，提前接触柳钢智能制造与设备管理部门，把厂区视频专网、AI算法仓和集控中心统一纳入明年的技改盘子。</div>
+        <a href="http://m.toutiao.com/group/7713535428779622947/" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西钢铁入选2026年自治区制造业单项冠军 1780线技改层流冷却898.5万元定标</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 广西壮族自治区工业和信息化厅</span>
+        </div>
+        <div class="news-abstract">自治区工业和信息化厅11月27日公布2026年广西壮族自治区制造业单项冠军企业名单，广西钢铁集团有限公司在列，来宾广投银海铝业同样入选。同日广西钢铁热轧总厂2027年1780生产线技改项目层流密集冷却系统本体设备等由北京科技大学设计研究院有限公司以898.5万元中标，1780线新增数控万能轧辊磨床由上海顺裕机电以573.36万元中标。单项冠军身份通常伴随技改专项资金与绿色工厂、智能工厂评定的优先通道，1780线连续技改说明老产线的智能化改造仍在持续投入。层流冷却区属高湿高温强水汽环境，摄像机需专门防护与除雾，轧辊磨床区则适合部署刀具磨损视觉检测。建议以智能工厂评定为抓手，把产线视觉检测打包进技改配套。</div>
+        <a href="https://www.qcc.com/ctenderlist/a642143e1fded1291e7ea572d27b781c" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">靖西百矿锰业发布2027年进口软锰矿长期采购公告</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 中国招标与采购网</span>
+        </div>
+        <div class="news-abstract">靖西百矿锰业有限公司11月27日发布2027年进口软锰矿采购长期公告，同日广西稀土板块的中稀（广西）金源稀土新材料有限公司就31号锅炉房项目工程检测服务发布询价，两条公告共同反映桂西锰业与稀土新材料企业在年末集中启动下一年度原料与配套工程准备。锰系合金冶炼属高耗能高温作业，矿热炉区、煤气净化区、原料堆场是安全监控重点，进口矿的港口到厂运输还涉及车辆调度与计量。稀土分离与金属加工则对洁净度、防腐蚀与特殊气体监测有要求。建议以矿热炉区高温监测、原料堆场无人机盘料、厂区物流车辆管控三项为组合方案，分别对接两家企业的设备与安环部门。</div>
+        <a href="https://www.chinabidding.cn/cpzb_1757_2537/" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西钢铁3号烧结机节能环保工程定标 中钢设备联合体6.98亿元中标</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-26</span>
+          <span class="source-tag">📍 广西钢铁集团招标平台</span>
+        </div>
+        <div class="news-abstract">广西钢铁集团有限公司3号烧结机节能环保及综合利用主体工程11月26日发布中标结果公告，中标金额6.98亿元，由中钢设备有限公司与河北冶金建设集团有限公司联合体承接，广西华锐工程设计有限公司参与设计。标的内容覆盖烧结机生产线及其配套设施的整体建设，是柳钢防城港基地超低排放改造链条上单体金额最大的一环，此前11月19日刚做过中标候选人公示更正。对安防智能化而言，烧结机头机尾、配料室、除尘器区、煤气管道沿线属于典型高温高粉尘环境，需要耐高温防爆型摄像机与红外热成像测温点位；超低排放监测站房要求视频复核与电子台账联动；皮带通廊需补人员入侵、跑偏与异物告警。建议以环保CEMS视频复核和皮带通廊智能巡检的分包身份切入中钢设备项目部，同时向柳钢设备部提前提报防爆等级、测温精度与平台对接协议参数。</div>
+        <a href="https://m.qixin.com/bidding/4ce109eb-f2aa-4780-ad99-7f7ab26f5ddd" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">百色构建现代化产业体系 高新区入选首批高标准数字园区</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-26</span>
+          <span class="source-tag">📍 百色市人民政府</span>
+        </div>
+        <div class="news-abstract">百色市11月26日发布推动现代化产业体系建设综述，明确以铝产业为主导、多产业协同的路径，百色高新区入选工业和信息化部首批高标准数字园区，五年工业投资累计超过1000亿元。综述点名田林铝合金导体、平果再生铝及铝精深加工等项目进展，提出围绕铝全产业链推进智能化、绿色化改造。高标准数字园区是工信部推动的园区级数字化标杆，通常要求园区建成统一的安防监控、能耗监测、环保在线、安全风险管控与企业服务平台，并实现数据向园区大脑汇聚。这对安防集成商是最直接的政策口子：可主动对接百色高新区管委会，围绕园区周界、道路卡口、危化车辆管控、企业排污视频复核与应急指挥中心提出整体方案，用数字园区评价指标反向锁定预算。</div>
+        <a href="http://www.baise.gov.cn/xwdt/zwyw/t28381855.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西钢铁2450mm加热炉标段中冶南方1.9999亿元中标 精整线机电液招标终止</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 广西钢铁集团招标平台</span>
+        </div>
+        <div class="news-abstract">广西钢铁热轧总厂2450mm高性能智能化热连轧生产线工程标段二加热炉的设计供货及安装工程由中冶南方工程技术有限公司以1.9999亿元中标，标的内容含加热炉本体、装钢机、出钢机、炉后高压水除鳞箱前辊道、水冷与液压润滑系统、板坯号识别装置、板坯尺寸测量装置、称重装置、自动化控制系统及电气仪表通信全套，中冶京诚为候选单位。同一项目11月25日另发布精整线机电液成套设备招标终止公告，说明精整区方案正在调整重排，后续仍有重新挂网机会。加热炉区的高温辐射与煤气风险决定了此处必须配置耐高温摄像机、CO与火焰探测联动、区域人员定位与电子围栏。建议紧盯精整线重启招标的时间窗，同时向中冶南方争取板坯识别与炉区视频的集成份额。</div>
+        <a href="https://m.qixin.com/bidding/312ca0b2-058f-4ce4-9b6d-3ed01d9e1909" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">南丹关键金属试验区一年起势 新签约30个项目总投资282.72亿元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 广西壮族自治区园区办</span>
+        </div>
+        <div class="news-abstract">南丹关键金属高质量发展综合试验区设立一年来成效集中显现：河池1至9月有色金属产业规上产值336.44亿元、同比增长12.31%，新签约项目30个、总投资282.72亿元，已开工22个；试验区建成广西首个有色金属行业大模型和2个国家级创新平台，自治区每年安排2000万元财力性转移支付、不少于1000万元项目前期费和不少于1亿元周转金支持。关键金属以锡、锑、铟等为主，采选冶环节的尾矿库、危化品库、井下作业面是安全监管重点。行业大模型的落地意味着数据底座已具备，视频、传感与业务数据的融合分析存在明确接口需求。建议围绕尾矿库在线监测与视频联动、井下人员定位、冶炼车间高温区域监测三个场景切入，争取纳入试验区数字化专项。</div>
+        <a href="http://yqb.gxzf.gov.cn/zwdt123/dszx/t28378801.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">信发铝电氧化铝溶出生产线绿色升级改造进入环评受理</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 广西壮族自治区生态环境厅</span>
+        </div>
+        <div class="news-abstract">自治区生态环境厅11月24日公示一批建设项目环境影响评价文件受理情况，其中广西信发铝电有限公司一期氧化铝溶出生产线全管道化绿色升级改造工程位于百色，进入环评受理阶段；同一批次还受理了广西龙州龙宇新材料龙州县水口口岸铝业产业基地智造技改升级项目。氧化铝溶出工序是全管道化改造的核心环节，改造内容通常涉及高温高压管道替换、套管预热器升级、碱液与蒸汽系统优化，施工期长、动火作业多、交叉作业密集。此类技改对安防的需求集中在施工期临时监控与人员定位、生产期高温高压区域热成像监测、碱液泄漏视频识别与联锁报警。建议在环评批复后、施工招标前介入，先向信发铝电安环部提供泄漏监测与人员定位试点方案。</div>
+        <a href="http://sthjt.gxzf.gov.cn/zfxxgk/zfxxgkgl/fdzdgknr/hjjccf/xzxk/hjyxslgk/t28373280.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">崇左临空经济协同区万翔铜业高洁净无氧铜杆投产 262家规上企业产值超785亿元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 广西壮族自治区工业和信息化厅</span>
+        </div>
+        <div class="news-abstract">崇左临空经济协同区万翔铜业8mm高洁净无氧铜杆生产线已稳定运行，产品氧含量低于10ppm，日产300余吨，主要供应高端漆包线与电子铜箔客户。1至10月，崇左临空经济协同区262家规上工业企业完成产值超785亿元，同比增长11.5%，全年预计达950亿元。铜杆连铸连轧对温度与洁净度极为敏感，产线周边一旦有粉尘或异物进入即造成整批报废，因此车间环境监控、设备状态视觉检测、成品表面缺陷识别成为刚需。同时园区产值逼近千亿，危化运输车辆、消防重点部位与环保排口的监管压力同步上升。建议以铜杆表面缺陷视觉检测为技术切入点，再带动园区级安防与车辆管控平台的整体销售。</div>
+        <a href="http://gxt.gxzf.gov.cn/wzsy/zwdt/gsgy_82316/t28372433.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">防城港钢铁产业链双链主格局成型 2025年全行业产值破1100亿元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 广西壮族自治区工业和信息化厅</span>
+        </div>
+        <div class="news-abstract">防城港以广西钢铁集团与盛隆冶金两家链主企业为核心构建钢铁产业链，2025年钢铁全行业产值突破1100亿元，园区规上工业产值近2400亿元，连续十年居广西首位。报道提到配套企业榕泰金属通过就近配套将运输成本降低28%，园区已形成从铁矿石、焦化、炼铁炼钢到热轧冷轧、深加工的完整链条。双链主格局意味着园区内新增项目将围绕两家企业的产能扩张与技改同步铺开，本周广西钢铁密集定标即为直接印证。对安防智能化而言，园区级需求包括主干道路卡口、危化车辆与物流车辆管控、厂际管廊沿线视频、消防水池与重点部位监测、园区应急指挥中心。建议以园区管委会为总口，打包提出钢铁园区安全风险智能化管控平台方案，再逐家落地到企业端。</div>
+        <a href="http://gxt.gxzf.gov.cn/wzsy/zwdt/mtgz/t28375209.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">田林铝合金导体新材料项目一期试产 二期2027年1月动工</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-23</span>
+          <span class="source-tag">📍 百色市人民政府</span>
+        </div>
+        <div class="news-abstract">位于百色田林的广西承曦新材料铝合金导体新材料项目一期11月23日进入试生产，一期建成年产3万吨铝合金导体，达产后年产值约7.5亿元；二期计划2027年1月动工，新增投资1.27亿元，项目总投资1.8亿元。厂区配置22条自动化生产线，厂房建筑面积1.148万平方米，主要面向电力电缆与新能源配套市场。项目从开工到试产周期很短，意味着安防与弱电基本是与土建同步甚至滞后补装，当前正处于设备联调与验收窗口。铝合金导体拉丝、绞线车间粉尘与油雾较重，建议以车间视频全覆盖、拉丝机断线视觉检测、配电房与油库热成像、厂区周界与车辆道闸为组合方案切入，同时把二期1.27亿元投资的弱电预埋提前做进设计。</div>
+        <a href="http://www.baise.gov.cn/xwdt/xqdt/t28367103.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">平果鑫煌新材料竣工投产 一期4万吨铝杆 平果再生铝产能达320万吨</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-23</span>
+          <span class="source-tag">📍 中国金融信息网</span>
+        </div>
+        <div class="news-abstract">广西鑫煌新材料有限公司在平果的铝杆项目一期竣工投产，一期形成年产4万吨铝杆能力，项目总投资1亿元，全部达产后年产值预计8至10亿元。平果市目前已形成再生铝产能320万吨、标准厂房71.61万平方米、园区路网40.75公里的承载规模，再生铝及铝精深加工集群效应明显。再生铝熔铸环节存在高温铝液飞溅、粉尘与天然气使用风险，是工贸行业安全监管的重点部位，通常要求熔铸区视频全覆盖、铝液泄漏与人员高温防护识别、天然气泄漏报警联动排风。项目刚投产，安防与消防联动往往处于边生产边补齐状态。建议以铝液泄漏视觉识别与熔铸区高温监测为突破口，向平果工业园区管委会做集群化推广。</div>
+        <a href="http://www.cnfin.com/xy-lb/detail/20261123/4498813_1.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="divider"></div>
+    本简报由海康威视广西区域行业经理整理<br>
+    数据来源：各级政府官网、行业媒体、政府采购平台<br>
+    仅供内部参考，不构成投资或项目决策依据
+  </div>
+
+  <div class="nav-bottom">
+    <a href="#top">↑ 顶部</a>
+    <a href="https://raymixuan.github.io/page/briefing-dichan-1123-1129.html">地产</a>
+    <a href="https://raymixuan.github.io/page/briefing-dianli-1123-1129.html">电力</a>
+    <a href="https://raymixuan.github.io/page/briefing-jiaoyu-1123-1129.html">教育</a>
+    <a href="https://raymixuan.github.io/page/briefing-gongan-1123-1129.html">公安</a>
+  </div>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+  a.addEventListener('click', function(e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+// 标记当前激活的底部导航
+var currentPage = location.pathname.split('/').pop();
+document.querySelectorAll('.nav-bottom a').forEach(function(a) {
+  var href = a.getAttribute('href');
+  if (href.indexOf(currentPage) !== -1 && href !== '#top') {
+    a.classList.add('active');
+  }
+});
+</script>
+</body>
+</html>
