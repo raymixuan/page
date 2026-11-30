@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#1a56db">
+<title>交警行业 · 广西行业双周简报 | 2026.11.23-11.29</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+    background: #f5f7fa;
+    color: #1a1a2e;
+    line-height: 1.6;
+    font-size: 15px;
+    -webkit-font-smoothing: antialiased;
+    padding-bottom: 60px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1a56db 0%, #3b82f6 50%, #60a5fa 100%);
+    color: #fff;
+    padding: 28px 20px 32px;
+    position: relative;
+    overflow: hidden;
+  }
+  .header::before {
+    content: '';
+    position: absolute;
+    top: -50%; right: -20%;
+    width: 300px; height: 300px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 50%;
+  }
+  .header::after {
+    content: '';
+    position: absolute;
+    bottom: -30%; left: -10%;
+    width: 200px; height: 200px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 50%;
+  }
+  .header .tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+    position: relative;
+    z-index: 1;
+  }
+  .header h1 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    position: relative;
+    z-index: 1;
+  }
+  .header .date {
+    font-size: 13px;
+    opacity: 0.85;
+    position: relative;
+    z-index: 1;
+  }
+  .header .source {
+    font-size: 12px;
+    opacity: 0.7;
+    margin-top: 8px;
+    position: relative;
+    z-index: 1;
+  }
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 14px;
+  }
+  .summary-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 18px;
+    margin-top: -16px;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 4px 20px rgba(26, 86, 219, 0.1);
+    margin-bottom: 20px;
+  }
+  .summary-card h2 {
+    font-size: 16px;
+    color: #1a56db;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .summary-card h2::before {
+    content: '';
+    width: 4px;
+    height: 16px;
+    background: linear-gradient(180deg, #1a56db, #60a5fa);
+    border-radius: 2px;
+  }
+  .summary-card p {
+    font-size: 14px;
+    color: #374151;
+    line-height: 1.75;
+    text-align: justify;
+  }
+  .news-list {
+    padding-bottom: 10px;
+  }
+  .news-item {
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  }
+  .news-item:active { transform: scale(0.98); transition: transform 0.1s; }
+  .news-item .news-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1a1a2e;
+    line-height: 1.5;
+    margin-bottom: 8px;
+  }
+  .news-item .news-meta {
+    display: flex;
+    gap: 12px;
+    font-size: 12px;
+    color: #9ca3af;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+  }
+  .news-item .news-meta .date-tag { color: #6b7280; }
+  .news-item .news-meta .source-tag { color: #1a56db; }
+  .news-item .news-abstract {
+    font-size: 13.5px;
+    color: #4b5563;
+    line-height: 1.7;
+    margin-bottom: 10px;
+  }
+  .news-item .news-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12.5px;
+    color: #3b82f6;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .news-item .news-link::after { content: '\2192'; font-size: 11px; }
+  .section-title {
+    font-size: 14px;
+    color: #6b7280;
+    font-weight: 600;
+    padding: 10px 4px 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .section-title .count {
+    background: #e0ecff;
+    color: #1a56db;
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-weight: 500;
+  }
+  .footer {
+    text-align: center;
+    padding: 20px 14px 30px;
+    font-size: 11px;
+    color: #9ca3af;
+    line-height: 1.8;
+  }
+  .footer .divider {
+    width: 40px;
+    height: 2px;
+    background: #e5e7eb;
+    margin: 0 auto 12px;
+    border-radius: 1px;
+  }
+  .nav-bottom {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(20px);
+    border-top: 1px solid #e5e7eb;
+    padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+    display: flex;
+    justify-content: space-around;
+    z-index: 100;
+  }
+  .nav-bottom a {
+    flex: 1;
+    text-align: center;
+    font-size: 11px;
+    color: #6b7280;
+    text-decoration: none;
+    padding: 4px 2px;
+  }
+  .nav-bottom a.active { color: #1a56db; font-weight: 600; }
+  @media (min-width: 600px) {
+    .nav-bottom { display: none; }
+    body { padding-bottom: 0; }
+  }
+</style>
+</head>
+<body id="top">
+  <div class="header">
+    <span class="tag">广西区域 · 双周简报</span>
+    <h1>交警行业行业要闻</h1>
+    <div class="date">2026年11月23日 — 11月29日</div>
+    <div class="source">海康威视广西行业经理视角 · 聚焦安防智能化机会</div>
+  </div>
+
+  <div class="container">
+    <div class="summary-card">
+      <h2>本期概览</h2>
+      <p>本周交警条线是灾后重建、隐患治理、智能化运行三重节奏，招标集中在贵港、贺州、桂林、玉林四市。金额最大的是贵港市公安局交通管理支队道路交通监控设备灾后修复380.67万元，标的覆盖电警抓拍一体机、频闪灯、电警存储终端、反向卡口抓拍与补光灯、路口环境监控球、国省道卡口抓拍机，要求20天内安装调试完毕并含1年运维；桂林市交警支队道路交通设施新增和维护281.87万元；玉林市交警支队移动警务通讯服务248.05万元，232套终端服务3年。隐患治理是自治区11·12会议后的统一动作：贺州支队存量清零攻坚124.51万元要求30天内完工并强制联网接入；贵港支队隐患治理和风险防控整治132.97万元分四个标项，支路哨兵预警装置单列44.1万元，智能违停球与移动测速仪同步采购。运行层面，南宁交警披露雷视融合使警情主动发现率从不足4%升到11.3%，16套固定机巢加64台无人机日均起飞757架次，智能快勘快绘把现场勘查从40分钟压到8分钟。</p>
+    </div>
+
+    <div class="section-title">
+      <span>📰 新闻速览</span>
+      <span class="count">12条</span>
+    </div>
+
+    <div class="news-list">
+            <div class="news-item">
+        <div class="news-title">贵港交警开展122全国交通安全日预热宣传</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-28</span>
+          <span class="source-tag">📍 贵港交警</span>
+        </div>
+        <div class="news-abstract">贵港市公安局交通管理支队11月28日通报，围绕122全国交通安全日开展预热宣传，桂平大队、港北一大队、政工法制大队分别走进村屯、学校、银行开展交通安全宣讲，通过案例讲解、现场体验、宣传展板等形式提升群众交通安全意识。这类宣传活动本身不直接产生工程商机，但两个方向值得关注：一是县域交通安全宣教基地建设，多数地市在122前后会启动宣教基地升级，包含VR模拟驾驶、事故场景还原、互动体验设备、多媒体播控系统；二是农村地区路口警示设施补建，包括太阳能爆闪警示灯、语音提示柱、支路哨兵。建议以宣教基地与农村路口警示两条线跟进，把122节点作为与支队沟通年度宣传设施预算的切入口。</div>
+        <a href="http://m.toutiao.com/group/7713208959049531913/" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">桂林交警道路交通设施新增和维护项目采购，预算281.87万</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 中国政府采购网</span>
+        </div>
+        <div class="news-abstract">桂林市公安局交通管理支队11月27日发布2026年桂林市道路交通设施新增和维护项目采购公告，预算281.874346万元，采用竞争性磋商方式，工期45个日历天。项目属“新增＋维护”复合型，涵盖市区道路交通标志标线、护栏、信号灯及配套监控设施的补建与日常维护。这类项目的安防价值不在土建而在配套：新增路口通常同步要求信号灯联网控制、电子警察与卡口抓拍、路口视频监控接入支队集成指挥平台；维护部分则涉及老旧信号机更换、配时优化、监控点位修复。建议以“信号灯联网＋路口监控”作为技术亮点参与磋商，同时准备既有设施普查台账作为维护部分的报价依据，把45天工期内的施工组织能力作为差异化优势。</div>
+        <a href="http://www.ccgp.gov.cn/cggg/dfgg/jzxcs/202611/t20261127_27774585.htm" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">南宁交警交通态势智能感知与空地一体勤务成效披露</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 南宁交警</span>
+        </div>
+        <div class="news-abstract">南宁市公安局交通管理支队11月27日披露交通态势智能感知系统与空地一体勤务成效。系统融合高德浮动车数据与雷视一体机数据，由AI自动生成警情并定位经纬度推送指挥中心，警情主动发现率由不足4%提升至11.3%，城市主干道车速提升15%，10月交通健康指数同比上升4.38%。空地一体已布设固定机巢16套、手飞式无人机64台，日均起飞757架次、飞行里程394公里；全国首批试点的智能快勘快绘系统把现场勘查从40分钟压缩到8分钟、事故处置从60分钟压缩到20分钟以内，快勘快撤占比68%，路面违法查纠率提升65%以上。这套雷视融合加无人机加AI组合是省会城市交警智能化标杆样板，建议从雷视一体机点位补建、无人机机巢与指挥平台联动、事故快勘快绘系统三条线切入。</div>
+        <a href="http://m.toutiao.com/group/7712666052605280778/" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">来宾交警采购人脸识别酒精测试打卡一体机</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-26</span>
+          <span class="source-tag">📍 来宾市人民政府门户网站</span>
+        </div>
+        <div class="news-abstract">来宾市公安局交通管理支队11月26日在市政府门户网站发布交管支队人脸识别酒精测试打卡一体机项目询价公告，预算1.77万元，采用询价采购，11月30日12时前报价，报价地点来宾市兴宾区翠屏路西199号1号楼610办公室。采购标的为人脸识别与酒精检测联动的一体化打卡设备，用于酒驾查处、执勤上岗酒精检测与人员身份核验的闭环记录。金额虽小，但指向的是交警执法规范化的一个细分刚需：酒精检测数据必须与人脸、时间、地点绑定，形成不可篡改的电子证据链，接入执法办案系统。这类设备在市级支队试用后通常会向各县大队复制。建议以“人脸识别＋酒精检测＋数据回传”一体化终端切入，同步提供检测数据管理后台，把单台设备做成支队级联网应用。</div>
+        <a href="http://www.laibin.gov.cn/xxgk/fdzdgknr/zdlyxxgk_1/ggzypz/zfcg/xyghcgjggg/t28382646.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">河池西高铁站出租车遮挡号牌逃避电子监控取证</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-26</span>
+          <span class="source-tag">📍 河池市融媒体中心</span>
+        </div>
+        <div class="news-abstract">河池市融媒体中心11月26日报道，河池西高铁站广场出租车违规候客问题突出，部分驾驶员故意遮挡号牌，导致站前监控无法正常抓拍取证，以此逃避电子监控查处；同时有旅客翻越防护栏杆在车流中穿行，存在安全隐患。市民呼吁河池市公安局交通管理支队金城江大队加大巡查执法力度，对违规候客、故意遮挡号牌依法严查，并对违规停放车辆张贴违法停车告知单。报道披露的执法痛点非常具体：现有站前监控点位存在角度盲区、清晰度不足、夜间补光不够的问题，才会被遮挡号牌破防。这是一个典型的存量监控效果不达标场景，适合以高位球机＋超星光抓拍＋违停自动取证＋遮挡号牌识别算法的组合方案切入，同步补充站前广场全景监控与广播喊话系统。</div>
+        <a href="http://www.hcwang.cn/44375.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">贺州交警发布姑婆山超级越野赛临时限制交通通告</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-26</span>
+          <span class="source-tag">📍 贺州交警</span>
+        </div>
+        <div class="news-abstract">贺州市公安局交通管理支队11月26日发布通告，因姑婆山超级越野赛举办，对赛事沿线道路实施临时限制交通措施。通告明确了管制时段、管制路段与绕行路线，并要求沿线单位和居民提前安排出行。大型赛事交通安保是交警条线每年固定动作，其背后是一整套临时交通组织与科技保障需求：赛事沿线的临时监控点位、移动式卡口、可变情报板与诱导屏、无人机空中巡查、指挥车图传回传，以及赛事指挥部的视频汇聚大屏。姑婆山属山地赛道，通信信号与供电条件差，对便携式太阳能监控、4G／5G无线图传、移动指挥箱的依赖更强。建议以大型活动交通安保科技包（移动监控＋无线图传＋临时诱导屏＋指挥箱）为产品组合，与支队建立赛事保障的年度合作。</div>
+        <a href="http://m.toutiao.com/group/7712469453522469427/" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">玉林交警移动警务通讯服务采购，232套服务3年</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 玉林市人民政府门户网站</span>
+        </div>
+        <div class="news-abstract">玉林市公安局交通管理支队11月25日在市政府门户网站发布移动警务通讯服务采购公告，预算248.0544万元，采购232套移动警务终端及通信服务，服务期3年。这是交警条线典型的“终端＋流量＋应用”三年期打包项目。对安防与信息化供应商而言，切入点有三：一是终端侧的双系统安全隔离、加密通信与终端管控平台；二是交警业务应用适配，包括移动执法、现场处罚、事故快处快赔、移动卡口查询、缉查布控预警推送；三是与支队集成指挥平台的数据打通，实现路面警力定位上图、警情就近派警。232套的规模足以支撑一次移动警务应用的整体升级，建议以终端＋应用＋平台对接的总包思路参与，并突出3年服务期内的运维响应能力。</div>
+        <a href="http://www.yulin.gov.cn/gkzl/fadingzhudonggongkaineirong/ggzypzlygk/zfcgly/zbgg_30157/t28379660.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">贵港交警道路交通安全隐患治理和风险防控整治采购132.97万</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 中国政府采购网</span>
+        </div>
+        <div class="news-abstract">贵港市公安局交通管理支队11月25日发布道路交通安全隐患治理和风险防控整治采购项目竞争性谈判公告（GGZC2026-J1-990416-BQZX），预算132.965288万元，代理机构广西百强工程咨询有限公司，12月1日9时截止。项目分四个标项：标项一63.88067万元，含车辆卡口抓拍机、补光灯、交通终端服务器、智能违停球、杆件、移动测速仪、交换机；标项二16.584618万元，含爆闪灯、标志、标线、反光弹力柱、波形护栏；标项三44.1万元为支路哨兵预警装置；标项四8.4万元为太阳能路灯，全部要求15个日历日内完成。这是科技设施加土建安防混合包，支路哨兵单列标项且占比近三分之一，说明广西正把农村与支路路口预警作为独立品类采购。建议按标项一、标项三分包响应，主推支路哨兵与违停抓拍组合方案。</div>
+        <a href="http://www.ccgp.gov.cn/cggg/dfgg/jzxtpgg/202611/t20261125_27756271.htm" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">贺州交警六个强化推动道路交通安全整治</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 贺州交警</span>
+        </div>
+        <div class="news-abstract">贺州市公安局交通管理支队11月25日通报落实自治区11·12会议精神、以六个强化推动道路交通安全整治的进展：202家重点隐患企业中已核查119家，逾期未检车辆366辆整改37辆、逾期未报废166辆清理5辆；联合执法15次，查处超限超载100余辆、百吨王7起、卸货745.55吨，并采用无人机查打一体化治超；自治区下拨隐患治理专项经费182万元，38处存量隐患已销号14处；安装路灯1823盏，43个重点路口落实一点一策；自建重点车辆和驾驶人预警劝导智能体9月启用以来发送提示短信9200人次。这组数据直接对应商机：待整改车辆需要卡口布控与缉查布控预警支撑，43个重点路口一点一策意味着信号优化与监控补建需求，无人机治超指向机巢与车载图传。建议以缉查布控、路口一点一策、无人机治超三包方案对接。</div>
+        <a href="http://m.toutiao.com/group/7712083047834714650/" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">贵港交警道路交通监控设备灾后修复招标，预算380.67万</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 广西公共资源交易平台</span>
+        </div>
+        <div class="news-abstract">贵港市公安局交通管理支队11月24日发布道路交通监控设备灾后修复采购项目公开招标公告（GGZC2026-G1-990406-GXKY），预算380.6673万元，12月16日9时开标，代理机构广西柯源工程项目管理有限公司。标的清单几乎覆盖城市与国省道电警全套前端：电警抓拍一体机、电警频闪灯、电警存储终端、电警反向卡口抓拍一体机、反向卡口补光灯、路口环境监控球、国省道卡口抓拍机与补光灯及安装调试耗材。合同要求签订后20天内安装调试完毕并交付，运维期从验收之日起算1年。项目属前端批量替换加存储更新，电警存储终端单列说明后端存储也在更新范围内。建议按城市电警包与国省道卡口包分别组包报价，突出20天快速交付和与现有集成指挥平台、非现场执法系统的对接能力。</div>
+        <a href="http://ggzy.jgswj.gxzf.gov.cn/gxggzy/projectDetails.html?categorynum=001002005002&infoid=f4dfda79-3df4-41fd-9996-8bcf8c1893bb" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">贺州交警存量隐患清零攻坚项目采购，预算124.51万</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-23</span>
+          <span class="source-tag">📍 中国政府采购网</span>
+        </div>
+        <div class="news-abstract">贺州市公安局交通管理支队11月23日发布全市深化道路交通安全风险隐患排查治理暨存量清零攻坚行动项目采购公告（HZZC2026-J1-990278-GXWX），预算124.509412万元，采用竞争性谈判并组织远程异地评标（主会场贺州、副会场百色），11月27日15时截止，要求30个日历日内完工并联网接入指定平台。项目属自治区“11·12”会议后部署的存量隐患清零专项行动配套，重点在国省道与农村公路的事故多发点段补建警示、监测与预警设施，并强制要求联网接入。安防落点在于支路哨兵、爆闪警示、弯道预警、测速与卡口抓拍设备的点位布设及平台接入。建议以“隐患点段治理＋联网接入”一体化方案参与，突出与贺州支队既有集成指挥平台、自治区平台的对接经验。</div>
+        <a href="http://www.ccgp.gov.cn/cggg/dfgg/jzxtpgg/202611/t20261123_27737877.htm" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">钟山交警空地联动捣毁非法改装窝点，查扣107辆</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-23</span>
+          <span class="source-tag">📍 钟山交警</span>
+        </div>
+        <div class="news-abstract">贺州市钟山县公安局交通管理大队11月23日通报，通过空地联动捣毁一处非法改装车辆窝点，查扣非法改装车辆107辆。行动中运用无人机开展高空巡查、动态侦查和全景取证，先期锁定窝点位置与作业规律，再组织地面警力突击查处，解决了以往地面巡查难以发现隐蔽窝点、取证不完整的问题。107辆的查扣规模说明该窝点长期经营，无人机在发现、跟踪、取证三个环节均发挥关键作用。这类实战案例是县级交警无人机应用从宣传航拍走向执法取证的标志，也意味着县级大队对机巢、便携式无人机、车载图传、取证数据管理的需求正在形成。建议以“无人机＋移动图传＋取证管理平台”的轻量化组合切入县级交警大队，配套飞手培训与空域报备服务。</div>
+        <a href="http://m.toutiao.com/group/7711342040046420534/" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="divider"></div>
+    本简报由海康威视广西区域行业经理整理<br>
+    数据来源：各级政府官网、行业媒体、政府采购平台<br>
+    仅供内部参考，不构成投资或项目决策依据
+  </div>
+
+  <div class="nav-bottom">
+    <a href="#top">↑ 顶部</a>
+    <a href="https://raymixuan.github.io/page/briefing-dichan-1123-1129.html">地产</a>
+    <a href="https://raymixuan.github.io/page/briefing-dianli-1123-1129.html">电力</a>
+    <a href="https://raymixuan.github.io/page/briefing-jiaoyu-1123-1129.html">教育</a>
+    <a href="https://raymixuan.github.io/page/briefing-gongan-1123-1129.html">公安</a>
+  </div>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+  a.addEventListener('click', function(e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+// 标记当前激活的底部导航
+var currentPage = location.pathname.split('/').pop();
+document.querySelectorAll('.nav-bottom a').forEach(function(a) {
+  var href = a.getAttribute('href');
+  if (href.indexOf(currentPage) !== -1 && href !== '#top') {
+    a.classList.add('active');
+  }
+});
+</script>
+</body>
+</html>
