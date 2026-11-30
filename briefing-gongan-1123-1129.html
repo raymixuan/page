@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#1a56db">
+<title>公安行业 · 广西行业双周简报 | 2026.11.23-11.29</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+    background: #f5f7fa;
+    color: #1a1a2e;
+    line-height: 1.6;
+    font-size: 15px;
+    -webkit-font-smoothing: antialiased;
+    padding-bottom: 60px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1a56db 0%, #3b82f6 50%, #60a5fa 100%);
+    color: #fff;
+    padding: 28px 20px 32px;
+    position: relative;
+    overflow: hidden;
+  }
+  .header::before {
+    content: '';
+    position: absolute;
+    top: -50%; right: -20%;
+    width: 300px; height: 300px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 50%;
+  }
+  .header::after {
+    content: '';
+    position: absolute;
+    bottom: -30%; left: -10%;
+    width: 200px; height: 200px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 50%;
+  }
+  .header .tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+    position: relative;
+    z-index: 1;
+  }
+  .header h1 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    position: relative;
+    z-index: 1;
+  }
+  .header .date {
+    font-size: 13px;
+    opacity: 0.85;
+    position: relative;
+    z-index: 1;
+  }
+  .header .source {
+    font-size: 12px;
+    opacity: 0.7;
+    margin-top: 8px;
+    position: relative;
+    z-index: 1;
+  }
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 14px;
+  }
+  .summary-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 18px;
+    margin-top: -16px;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 4px 20px rgba(26, 86, 219, 0.1);
+    margin-bottom: 20px;
+  }
+  .summary-card h2 {
+    font-size: 16px;
+    color: #1a56db;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .summary-card h2::before {
+    content: '';
+    width: 4px;
+    height: 16px;
+    background: linear-gradient(180deg, #1a56db, #60a5fa);
+    border-radius: 2px;
+  }
+  .summary-card p {
+    font-size: 14px;
+    color: #374151;
+    line-height: 1.75;
+    text-align: justify;
+  }
+  .news-list {
+    padding-bottom: 10px;
+  }
+  .news-item {
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  }
+  .news-item:active { transform: scale(0.98); transition: transform 0.1s; }
+  .news-item .news-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1a1a2e;
+    line-height: 1.5;
+    margin-bottom: 8px;
+  }
+  .news-item .news-meta {
+    display: flex;
+    gap: 12px;
+    font-size: 12px;
+    color: #9ca3af;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+  }
+  .news-item .news-meta .date-tag { color: #6b7280; }
+  .news-item .news-meta .source-tag { color: #1a56db; }
+  .news-item .news-abstract {
+    font-size: 13.5px;
+    color: #4b5563;
+    line-height: 1.7;
+    margin-bottom: 10px;
+  }
+  .news-item .news-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12.5px;
+    color: #3b82f6;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .news-item .news-link::after { content: '\2192'; font-size: 11px; }
+  .section-title {
+    font-size: 14px;
+    color: #6b7280;
+    font-weight: 600;
+    padding: 10px 4px 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .section-title .count {
+    background: #e0ecff;
+    color: #1a56db;
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-weight: 500;
+  }
+  .footer {
+    text-align: center;
+    padding: 20px 14px 30px;
+    font-size: 11px;
+    color: #9ca3af;
+    line-height: 1.8;
+  }
+  .footer .divider {
+    width: 40px;
+    height: 2px;
+    background: #e5e7eb;
+    margin: 0 auto 12px;
+    border-radius: 1px;
+  }
+  .nav-bottom {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(20px);
+    border-top: 1px solid #e5e7eb;
+    padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+    display: flex;
+    justify-content: space-around;
+    z-index: 100;
+  }
+  .nav-bottom a {
+    flex: 1;
+    text-align: center;
+    font-size: 11px;
+    color: #6b7280;
+    text-decoration: none;
+    padding: 4px 2px;
+  }
+  .nav-bottom a.active { color: #1a56db; font-weight: 600; }
+  @media (min-width: 600px) {
+    .nav-bottom { display: none; }
+    body { padding-bottom: 0; }
+  }
+</style>
+</head>
+<body id="top">
+  <div class="header">
+    <span class="tag">广西区域 · 双周简报</span>
+    <h1>公安行业行业要闻</h1>
+    <div class="date">2026年11月23日 — 11月29日</div>
+    <div class="source">海康威视广西行业经理视角 · 聚焦安防智能化机会</div>
+  </div>
+
+  <div class="container">
+    <div class="summary-card">
+      <h2>本期概览</h2>
+      <p>本期公安条线是平台大单、灾后重建、到期运维三线并进。最重的是自治区公安厅11月23日发布的广西机场公安综合业务应用平台项目，预算1002.82万元，把8个业务子系统、无线图传与PDT通信、数据治理服务打包招标；其次是贵港市公安局视频防控设备灾后重建437.7万元，一次性替换1530路受灾前端并提升后台解析能力；崇左边境管理支队凭祥边境检查站智能查验系统升级改造376.82万元落地。存量更新方面，灌阳县雪亮工程一期到期运维214.86万元、鹿寨县移动警务通讯274.5万元、百色市公安局三级网线路租赁128.99万元、南宁兴宁分局派出所搬迁设施设备149.61万元，县域层面的运维、终端、链路采购正密集释放。增量看采购意向：百色市公安局12月启动声纹实验室装备94.445万元、反诈劝阻预警中心接入服务62.1737万元；崇左市公安局法医样本数据库建设150万元。低空防御方面，自治区公安厅无人机安全防控设备采购因验收不合格解除合同并重新采购，预算149.5万元，12月3日截止。</p>
+    </div>
+
+    <div class="section-title">
+      <span>📰 新闻速览</span>
+      <span class="count">12条</span>
+    </div>
+
+    <div class="news-list">
+            <div class="news-item">
+        <div class="news-title">南宁兴宁分局派出所搬迁设施设备采购成交149.61万</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-29</span>
+          <span class="source-tag">📍 中国政府采购网</span>
+        </div>
+        <div class="news-abstract">南宁市公安局兴宁分局派出所搬迁投入办公设施设备及服务采购（重2）11月29日公布成交结果，成交金额149.61万元。项目背景是兴宁分局部分派出所办公场所整体搬迁，需要一次性配齐办公设施设备及相关服务，属于“搬迁＋设施配套”的打包采购。对安防供应商而言，派出所搬迁是最容易被忽略的商机入口：新址必须同步建设办案区（含讯问室同步录音录像、门禁与人身安全检查、随身物品保管柜）、接报案区与群众等候区的视频监控、值班室指挥调度席位、机房机柜与UPS、周界与院落出入口控制，这些通常不在办公家具采购范围内，而是在搬迁过程中由分局另行立项或追加。建议以“办案区智能化＋视频监控＋门禁＋机房”四件套为抓手，在新址装修阶段提前介入，把安防子系统纳入整体搬迁方案，避免后期二次施工。</div>
+        <a href="http://www.ccgp.gov.cn/cggg/dfgg/cjgg/202611/t20261129_27778557.htm" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">贵港市公安局视频防控设备灾后重建招标，预算437.7万</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 中国政府采购网</span>
+        </div>
+        <div class="news-abstract">贵港市公安局11月27日发布视频防控设备灾后重建项目公开招标公告（GGZC2026-G1-990419-GXJY），预算437.7万元，12月18日9时开标，代理机构广西佳业工程管理有限公司。项目分两个标项：标项一238.7万元，采购替换受灾害影响的前端设备共1530路，30个日历日内完成，确保主城区视频防控基础功能恢复正常；标项二199万元，用于更换受损后台设备并提升后台视频解析能力，20个日历日内交付。这是一个“灾后恢复＋能力升级”双目标项目：1530路前端集中替换意味着摄像机、补光灯、立杆、传输链路的批量需求，后台解析能力提升则直接对应智能分析服务器、算法授权与存储扩容。建议按前端批量替换包与后台解析升级包分别报价，重点突出与现有视频专网、雪亮平台的兼容性以及30天快速交付能力。</div>
+        <a href="http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202611/t20261127_27774651.htm" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">百色市公安局公安信息网三级网线路租赁成交128.99万</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 中国政府采购网</span>
+        </div>
+        <div class="news-abstract">百色市公安局公安信息网三级网主线线路租赁服务项目11月27日公布成交结果，成交金额128.9952万元，成交供应商为中国电信百色分公司，服务期三年。项目内容为市局至各县（市、区）分局的三级网主干链路租赁，是公安信息化网络的基础承载。这类项目的安防商机在于“链路升级带动的设备更新”：三级网带宽提升后，县级视频监控汇聚、卡口图片回传、执法办案区音视频上传的瓶颈被打开，随之而来的是县级汇聚交换机、视频存储、网络安全设备（防火墙、入侵检测、堡垒机）的更新需求。建议在链路租赁合同期内跟踪各县分局的带宽利用率和丢包情况，形成“链路扩容—设备升级—视频质量提升”的诊断报告，作为切入县级视频专网改造的技术依据。</div>
+        <a href="http://www.ccgp.gov.cn/cggg/dfgg/cjgg/202611/t20261127_27774261.htm" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">凭祥边境检查站智能查验系统升级中标376.82万</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-26</span>
+          <span class="source-tag">📍 中国政府采购网</span>
+        </div>
+        <div class="news-abstract">崇左边境管理支队11月26日公告凭祥边境检查站智能查验系统升级改造项目中标结果（2026-G1-00023-HYZZ），中标金额376.8244万元，中标供应商为中国移动通信集团广西有限公司。标的清单显示这是一次完整的边检站智能查验体系重构：非接触式人车证核验系统8套（单价13.53万元）、非接触式乘客核验机8套（单价13.72万元）、立杆人脸抓拍机16套、集中控制单元8台、车辆道闸8台、高清抓拍单元10套、全景球机10台、多合一补光灯10台、室外机柜11套、单模千兆模块44对，以及站级智能查验系统软件定制1套（58万元）。安防落点覆盖人车证核验、车道抓拍、道闸联动与站级平台软件。建议以口岸、边检站这类通道型场景为模板，向东兴、友谊关、水口等口岸复制，重点打人证核验与车辆全景抓拍组合方案。</div>
+        <a href="http://www.ccgp.gov.cn/cggg/zygg/zbgg/202611/t20261126_27760168.htm" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">公安厅无人机安全防控设备采购因验收不合格解除合同</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-26</span>
+          <span class="source-tag">📍 中国政府采购网</span>
+        </div>
+        <div class="news-abstract">广西壮族自治区公安厅11月26日发布无人机安全防控技术设备采购项目（GXZC2026-J1-002118-XHGC）结果更正公告：原成交供应商广西北投低空经济投资有限公司，因合同验收不合格、乙方未完成整改，双方同意解除合同并重新组织采购。此前该项目采购内容为无人机安全防控技术设备，重新采购版本预算149.5万元，含车载式察打一体低空防御系统1套、固定式反制设备1台、分体式察打一体反无系统1套、便携式无人机RID接收机15台，要求10个日历日内交货并专门面向中小企业。这个案例说明低空防御装备的验收门槛很高——探测距离、反制成功率、与指挥平台的联动都需实测达标。建议关注12月3日截止的重新采购，重点准备RID接收机、便携式侦测设备等标准化程度高、验收口径清晰的单品。</div>
+        <a href="http://www.ccgp.gov.cn/cggg/dfgg/gzgg/202611/t20261126_27765150.htm" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">灌阳县雪亮工程一期到期后运维服务中标214.86万</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 中国政府采购网</span>
+        </div>
+        <div class="news-abstract">灌阳县公安局雪亮工程一期到期后运维服务项目（GLZC2026-G3-270058-BBWH）11月25日公布中标结果，中标金额214.86万元，代理机构广西北部湾宏亚建设管理有限公司。项目本质是一期雪亮工程建设期结束后的整体运维移交，服务期36个月，覆盖前端点位巡检维护、平台运行保障、链路与供电、故障处置和应急保障。这类“到期运维”项目是县域雪亮工程的关键窗口：一期设备多数已进入故障高发期，摄像机、补光灯、立杆、光传输设备面临批量更换，同时县级平台需要向市级、自治区级视频云联网升级，涉及GB／T28181对接、视频存储扩容和图像质量诊断。建议以运维服务为入口，同步提交前端设备更新清单和平台升级方案，把运维合同做成“运维＋技改”的复合包。</div>
+        <a href="http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202611/t20261125_27749108.htm" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">崇左市公安局法医样本数据库建设采购意向150万</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 广西政府采购网</span>
+        </div>
+        <div class="news-abstract">崇左市公安局11月24日在广西政府采购网公开2026年11月至12月采购意向，唯一项目为2026年法医样本数据库建设和实验室案件检验试剂耗材采购项目，预算150万元，预计12月启动。项目包含法医样本数据库建设与实验室案件检验试剂耗材两部分：前者涉及样本采集、条码化建档、DNA数据库比对系统、数据存储与安全隔离，后者是常规检验耗材。这是地市级公安刑事技术条线的典型投入方向——DNA／法医样本库扩容往往伴随实验室信息管理系统升级、样本库温湿度与环境监控、试剂耗材智能柜、实验室门禁与视频追溯。建议从“样本库信息化＋实验室安防”角度切入，把数据库建设与实验室环境监控、样本流转追溯、门禁权限管理打包，形成刑事技术实验室整体方案。</div>
+        <a href="http://www.ccgp-guangxi.gov.cn/site/detail?articleId=%2FbJooPmeuzqcXgWC+pzgIQ==&parentId=66485" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">兴业县公安局警用装备采购（重）招标，预算62.61万</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 广西公共资源交易平台</span>
+        </div>
+        <div class="news-abstract">兴业县公安局警用装备采购（重）项目（YLZC2026-J1-240136-KWZB）11月24日在自治区公共资源交易平台发布竞争性谈判公告，预算62.611万元，最高限价62.61万元，代理机构广西科文招标有限公司，11月27日9时截止报价。项目标注“重”字号，说明此前一次采购未成交或废标，属于重新组织。警用装备类项目通常包含执法记录仪、单警装备、防暴处突器材、约束性警械、通信设备等，对安防供应商的切入点是执法记录仪采集工作站、数据自动上传与执法音视频管理平台——这部分往往与装备采购捆绑出现，但县级单位常缺少配套的采集站和管理平台。建议以“装备＋执法音视频管理”整体方案参与，把单次装备采购升级为执法规范化信息系统建设。</div>
+        <a href="http://ggzy.jgswj.gxzf.gov.cn/xyggzy/projectDetails.html?categorynum=001002007001&infoid=16347b9a-a20d-4666-81da-8532c0da6cdc" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">来宾市公安局采购防火墙项目询价，预算2.9万</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 来宾市人民政府门户网站</span>
+        </div>
+        <div class="news-abstract">来宾市公安局11月24日在市政府门户网站发布采购防火墙项目询价公告，预算2.9万元，采用询价方式，密封报价直接送达或邮寄至来宾市公安局。同一批次还发布了墙面修缮项目、聘请法律顾问服务项目询价公告。这类万元级网络安全设备采购看似金额小，但反映的是基层公安机关网络安全等级保护整改的常态化需求：边界防火墙、入侵防御、日志审计、终端杀毒往往分批小额采购，逐台补齐。建议把这类小额询价当作进入单位供应商名录的敲门砖，以防火墙为起点，延伸至上网行为管理、视频专网边界隔离、堡垒机等配套设备，并为后续等保测评整改项目做技术铺垫。</div>
+        <a href="http://www.laibin.gov.cn/xxgk/fdzdgknr/zdlyxxgk_1/ggzypz/zfcg/xyghcgjggg/t28373749.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西机场公安综合业务应用平台招标，预算1002.82万</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-23</span>
+          <span class="source-tag">📍 广西公共资源交易平台</span>
+        </div>
+        <div class="news-abstract">广西壮族自治区公安厅11月23日在自治区公共资源交易平台发布广西公安数字化改革之广西机场公安综合业务应用平台项目公开招标公告，预算1002.82万元。建设内容分三块：一是综合应用管理工作台、机场公安驾驶舱、净空保护区管理、实战应用、交通管理、监督检查、便民助企小程序、基础信息数据管理8个子系统；二是基础平台，含无线图传指挥调度系统、警用PDT通信系统、基础支撑软件安全浏览器和网络专线服务；三是数据治理服务。安防落点集中在机场净空区视频监控与低慢小目标处置、航站楼人脸与车辆卡口数据汇聚、指挥大厅大屏与图传回传链路、PDT与公网融合通信，属于典型的平台加前端加链路打包项目。建议以数据治理和视频图像接入为切口，先承接净空区与航站楼前端点位补盲，再向指挥调度席位、存储扩容延伸。</div>
+        <a href="http://gxggzy.gxzf.gov.cn/jyfw/jyfw_zfcg/zfcg_gkzb/gkzb_cggg/t28371832.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">鹿寨县公安局移动警务通讯服务招标，预算274.5万</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-23</span>
+          <span class="source-tag">📍 广西公共资源交易平台</span>
+        </div>
+        <div class="news-abstract">鹿寨县公安局11月23日发布移动警务通讯服务公开招标公告，预算274.5万元，分两个标项：标项一171.72万元、162台，标项二102.78万元、95台，合计257台，服务期24个月，12月16日9时30分开标，采用远程异地评标。终端要求5G／4G／3G全网通、双操作系统，属于典型的“终端＋流量＋安全管控”打包采购。安防与信息化落点在三处：一是移动警务终端需与公安网、视频专网打通，涉及移动接入网关、安全接入平台与终端管控配套；二是双系统隔离要求对应安全沙箱与加密模块；三是257台终端上线的同时通常带出移动执法、现场人像比对、移动卡口查询等应用适配需求。建议以终端＋安全接入＋应用适配的组合方式切入，把一次性终端采购转化为24个月的运营服务。</div>
+        <a href="http://ggzy.jgswj.gxzf.gov.cn/lzggzy/projectDetails.html?categorynum=001002005002&infoid=4f928231-dbb8-4ea9-8cfc-098666bf61d0" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">百色市公安局12月采购意向：声纹实验室、反诈预警中心</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-23</span>
+          <span class="source-tag">📍 广西政府采购网</span>
+        </div>
+        <div class="news-abstract">百色市公安局11月23日公开2026年12月政府采购意向，三个项目合计336.6万元：一是百色市监管医院医疗设备采购180万元（彩色超声诊断仪、尿液分析仪等）；二是声纹实验室检验鉴定装备94.445万元，要求支持计算功率谱图、支持与各级声纹数据库双向数据交互；三是反诈劝阻预警中心接入服务62.1737万元，服务期1年，包含平台接入服务和语音本地千兆网络专线。声纹实验室是刑事技术新的增量方向，声纹采集终端、比对服务器、数据库对接与网络安全隔离缺一不可；反诈劝阻预警中心则直接对应预警外呼系统、号码画像、专线链路与坐席大屏。建议以反诈预警中心与声纹实验室两个信息化包为主攻，监管医院项目可从医疗专用视频监控、病房呼叫与门禁方向补充。</div>
+        <a href="http://www.ccgp-guangxi.gov.cn/site/detail?articleId=Dtvp5eGVvuuwQYdovuGcIQ==&parentId=66485" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="divider"></div>
+    本简报由海康威视广西区域行业经理整理<br>
+    数据来源：各级政府官网、行业媒体、政府采购平台<br>
+    仅供内部参考，不构成投资或项目决策依据
+  </div>
+
+  <div class="nav-bottom">
+    <a href="#top">↑ 顶部</a>
+    <a href="https://raymixuan.github.io/page/briefing-dichan-1123-1129.html">地产</a>
+    <a href="https://raymixuan.github.io/page/briefing-dianli-1123-1129.html">电力</a>
+    <a href="https://raymixuan.github.io/page/briefing-jiaoyu-1123-1129.html">教育</a>
+    <a href="https://raymixuan.github.io/page/briefing-gongan-1123-1129.html">公安</a>
+  </div>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+  a.addEventListener('click', function(e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+// 标记当前激活的底部导航
+var currentPage = location.pathname.split('/').pop();
+document.querySelectorAll('.nav-bottom a').forEach(function(a) {
+  var href = a.getAttribute('href');
+  if (href.indexOf(currentPage) !== -1 && href !== '#top') {
+    a.classList.add('active');
+  }
+});
+</script>
+</body>
+</html>
