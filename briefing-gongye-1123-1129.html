@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#1a56db">
+<title>工业企业 · 广西行业双周简报 | 2026.11.23-11.29</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+    background: #f5f7fa;
+    color: #1a1a2e;
+    line-height: 1.6;
+    font-size: 15px;
+    -webkit-font-smoothing: antialiased;
+    padding-bottom: 60px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1a56db 0%, #3b82f6 50%, #60a5fa 100%);
+    color: #fff;
+    padding: 28px 20px 32px;
+    position: relative;
+    overflow: hidden;
+  }
+  .header::before {
+    content: '';
+    position: absolute;
+    top: -50%; right: -20%;
+    width: 300px; height: 300px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 50%;
+  }
+  .header::after {
+    content: '';
+    position: absolute;
+    bottom: -30%; left: -10%;
+    width: 200px; height: 200px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 50%;
+  }
+  .header .tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+    position: relative;
+    z-index: 1;
+  }
+  .header h1 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    position: relative;
+    z-index: 1;
+  }
+  .header .date {
+    font-size: 13px;
+    opacity: 0.85;
+    position: relative;
+    z-index: 1;
+  }
+  .header .source {
+    font-size: 12px;
+    opacity: 0.7;
+    margin-top: 8px;
+    position: relative;
+    z-index: 1;
+  }
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 14px;
+  }
+  .summary-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 18px;
+    margin-top: -16px;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 4px 20px rgba(26, 86, 219, 0.1);
+    margin-bottom: 20px;
+  }
+  .summary-card h2 {
+    font-size: 16px;
+    color: #1a56db;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .summary-card h2::before {
+    content: '';
+    width: 4px;
+    height: 16px;
+    background: linear-gradient(180deg, #1a56db, #60a5fa);
+    border-radius: 2px;
+  }
+  .summary-card p {
+    font-size: 14px;
+    color: #374151;
+    line-height: 1.75;
+    text-align: justify;
+  }
+  .news-list {
+    padding-bottom: 10px;
+  }
+  .news-item {
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  }
+  .news-item:active { transform: scale(0.98); transition: transform 0.1s; }
+  .news-item .news-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1a1a2e;
+    line-height: 1.5;
+    margin-bottom: 8px;
+  }
+  .news-item .news-meta {
+    display: flex;
+    gap: 12px;
+    font-size: 12px;
+    color: #9ca3af;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+  }
+  .news-item .news-meta .date-tag { color: #6b7280; }
+  .news-item .news-meta .source-tag { color: #1a56db; }
+  .news-item .news-abstract {
+    font-size: 13.5px;
+    color: #4b5563;
+    line-height: 1.7;
+    margin-bottom: 10px;
+  }
+  .news-item .news-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12.5px;
+    color: #3b82f6;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .news-item .news-link::after { content: '\2192'; font-size: 11px; }
+  .section-title {
+    font-size: 14px;
+    color: #6b7280;
+    font-weight: 600;
+    padding: 10px 4px 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .section-title .count {
+    background: #e0ecff;
+    color: #1a56db;
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-weight: 500;
+  }
+  .footer {
+    text-align: center;
+    padding: 20px 14px 30px;
+    font-size: 11px;
+    color: #9ca3af;
+    line-height: 1.8;
+  }
+  .footer .divider {
+    width: 40px;
+    height: 2px;
+    background: #e5e7eb;
+    margin: 0 auto 12px;
+    border-radius: 1px;
+  }
+  .nav-bottom {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(20px);
+    border-top: 1px solid #e5e7eb;
+    padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+    display: flex;
+    justify-content: space-around;
+    z-index: 100;
+  }
+  .nav-bottom a {
+    flex: 1;
+    text-align: center;
+    font-size: 11px;
+    color: #6b7280;
+    text-decoration: none;
+    padding: 4px 2px;
+  }
+  .nav-bottom a.active { color: #1a56db; font-weight: 600; }
+  @media (min-width: 600px) {
+    .nav-bottom { display: none; }
+    body { padding-bottom: 0; }
+  }
+</style>
+</head>
+<body id="top">
+  <div class="header">
+    <span class="tag">广西区域 · 双周简报</span>
+    <h1>工业企业行业要闻</h1>
+    <div class="date">2026年11月23日 — 11月29日</div>
+    <div class="source">海康威视广西行业经理视角 · 聚焦安防智能化机会</div>
+  </div>
+
+  <div class="container">
+    <div class="summary-card">
+      <h2>本期概览</h2>
+      <p>本期工业企业主线是园区数智化、单项冠军培育、智改数转三线并进。园区侧，百色高新区入选国家首批高标准数字园区建设对象（全国91个），已建成5G基站171个、千兆宽带专线72条，广西移动智算中心（百色）提供500P算力，智能工厂21家，其智慧园区综合管控平台整合安防监测、环境治理、能耗管控、管网运维；广西先进装备制造城（玉林）智慧园区运营管理平台三期由广西移动玉林分公司以584.5万元中标，园区级平台进入交付期。企业侧，自治区工信厅公布2026年广西制造业单项冠军37家，梧州新增4家累计17家；自治区级工业设计中心拟入选4家；《广西制造业十大现代化支柱产业设备更新和技术改造典型案例汇编》印发，柳江区双飞汽车电器投3200万元建数字化车间，上线MES、WMS、能源监测和机器视觉质检。活动侧，CSIG R30特种机器人高峰论坛在钦州举办，聚焦化工安全、特色农业、水域作业三大场景。建议以园区平台和数字化车间改造为切口，把视频周界、AI行为识别、能源与设备数据接入做成平台子模块。</p>
+    </div>
+
+    <div class="section-title">
+      <span>📰 新闻速览</span>
+      <span class="count">15条</span>
+    </div>
+
+    <div class="news-list">
+            <div class="news-item">
+        <div class="news-title">梧州新增4家自治区制造业单项冠军 累计17家</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-29</span>
+          <span class="source-tag">📍 梧州发布（媒体转载）</span>
+        </div>
+        <div class="news-abstract">梧州市11月29日披露，在自治区工信厅公布的2026年广西制造业单项冠军企业名单中，梧州新增金海不锈钢、菲玛特科技、普德新星电源、梧州茶厂4家企业入选，全市单项冠军企业累计达17家。这批企业覆盖不锈钢、电子信息材料、电源设备、食品加工四个方向，其中不锈钢和电源设备属于典型的流程型与离散型制造并存场景，对安全生产和过程管控要求较高。安防落点在两类场景差异明显：不锈钢等流程型车间以高温、有毒有害区域管控为主，需要热成像、区域入侵、人员定位与气体联动；电源设备和食品加工以洁净车间、成品仓储和人员出入管控为主，需要门禁分级、更衣室通道管理、仓储视频与防窜货。建议以梧州市工信局为对接口，组织这17家企业做一轮安全生产数字化诊断，用AI视频+物联打包报价。</div>
+        <a href="http://news.qq.com/rain/a/20261129A0BORX00" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">2026年广西制造业单项冠军名单公布 37家企业入选</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 广西壮族自治区工业和信息化厅</span>
+        </div>
+        <div class="news-abstract">自治区工信厅11月27日公布2026年广西壮族自治区制造业单项冠军企业名单（桂工信政法〔2026〕961号），辰瑞光学（南宁）有限公司等37家企业新入选，另有31家企业通过复核。单项冠军的评定指向细分市场占有率、研发投入和主营产品专注度，入选企业多为各市产业链关键环节的配套龙头，如光学镜头、精密结构件、电子专用材料、专用装备等方向。对安防业务的现实价值在于客户名单价值：这批企业正处于产能扩张和产线智能化改造的高峰期，厂区安防、车间视频、安全生产AI识别、仓储物流管控、能耗监测的需求集中释放。建议按名单逐家梳理南宁、柳州、桂林、梧州、玉林等地的入选企业，从安全生产和数字化车间两个方向切入，重点讲AI视频在违规操作识别、人员定位、危化区域管控上的落地案例。</div>
+        <a href="http://gxt.gxzf.gov.cn/wzsy/tzgg_6719901/tzgg/t28386083.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">桂黔（隆林）产业园标准厂房三期采购意向 5000万元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 广西政府采购网</span>
+        </div>
+        <div class="news-abstract">隆林各族自治县工业园区服务中心11月27日发布采购意向，其中桂黔（隆林）经济合作产业园标准厂房三期项目预算5000万元。该园区是广西与贵州交界的跨省合作平台，以铝精深加工、农林产品加工等产业为主，标准厂房三期属于承接东部产业转移和本地产业集聚的载体建设。标准厂房项目的安防配置通常由园区统一建设，包含周界围墙与电子围栏、园区出入口人车识别与道闸、厂房外围与主通道视频、消防控制室与消防联动、以及园区管理平台的视频汇聚。由于采购意向阶段尚未出正式招标文件，正是提参数、做方案的窗口期。建议在正式招标前对接隆林县工业园区服务中心，就园区级安防总平、周界方案、平台接口提出技术建议，并同步摸排百色其他县域标准厂房项目的采购意向。</div>
+        <a href="https://zfcg.gxzf.gov.cn/site/detail?articleId=uOTnhEqVoahdxu%2FbpX5Y4Q==&parentId=66485" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">贵港港北区“人工智能+”多点开花 益海嘉里等获评标杆</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 广西壮族自治区大数据发展局</span>
+        </div>
+        <div class="news-abstract">自治区大数据发展局11月27日刊发贵港市港北区“人工智能+”产业实践：益海嘉里（贵港）粮油食品公司打通订单到出库数据链，日加工能力600吨，优质油粘米交付周期由7天压缩至3天，劳动生产率提升近45%、单位产品能耗下降5.6%、粮食储存损耗率控制在0.3%以内，获评广西智能制造标杆企业，大米加工全流程智能控制系统入选广西“人工智能+制造”典型应用场景；广西农垦西江乳业牧场为奶水牛佩戴智能耳标与计步器，实现健康、轨迹、发情周期数据实时归集，入选AI+制造典型场景与工业高质量数据集；广西爱玛车业引进智能焊接机器人、自动喷涂线与MES，效率提升约30%；广西绿源电动车智能管材加工岛将误差收窄至0.3毫米以内。建议以场景清单为抓手向港北区企业复制AI视觉与物联方案。</div>
+        <a href="http://dsjfzj.gxzf.gov.cn/szgx/szjj/" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">玉林智慧园区运营管理平台三期中标 584.5万元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-26</span>
+          <span class="source-tag">📍 玉林市人民政府门户网站</span>
+        </div>
+        <div class="news-abstract">广西先进装备制造城（玉林）智慧园区运营管理平台建设及软件开发项目（三期）11月26日公示中标结果，中标人为中国移动通信集团广西有限公司玉林分公司，中标金额584.5万元，采购人为广西先进装备制造城（玉林）投资发展有限公司，交付期180日历天，技术依据为《智慧园区综合管理平台技术需求书》。三期定位在运营管理平台与软件开发，说明园区已完成基础设施和部分感知层建设，进入平台集成和业务应用深化阶段。对安防厂商的机会集中在感知层补点和算法能力：园区出入口人车识别与危化车辆管控、周界与重点区域视频、AI安全行为与消防通道识别、能耗与环境数据采集设备，以及为平台提供的视频能力接口和算法仓。建议主动接触中标方中国移动玉林分公司谈感知设备与算法分包，同时跟踪先进装备制造城后续标段。</div>
+        <a href="http://www.yulin.gov.cn/gkzl/fadingzhudonggongkaineirong/ggzypzlygk/zfcgly/zbgg/t28383968.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">CSIG R30特种机器人高峰论坛在钦州举行</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-26</span>
+          <span class="source-tag">📍 钦州市人民政府门户网站</span>
+        </div>
+        <div class="news-abstract">CSIG R30特种机器人高峰论坛暨产业对接会11月24日至25日在钦州举行，120余位代表参会，其中院士专家30位，聚焦化工安全、特色农业、水域作业三大应用场景，会上明确将推动一批示范项目落地钦州。论坛由中国图象图形学学会主办、钦州市承办，与钦州石化产业基地和向海经济定位高度契合。对安防厂商的关联机会在于“机器人+视频”的融合场景：化工园区的巡检机器人需要挂载热成像与气体检测并与固定视频联动，水域作业需要无人机与岸基监控协同，特色农业需要无人机植保与地块监控。建议跟进钦州市推动的示范项目清单，重点切入化工园区智能巡检（防爆摄像机、热成像、机器人挂载云台、平台调度）和边境水域防控两个方向，与机器人本体厂商做互补而非竞争。</div>
+        <a href="http://www.qinzhou.gov.cn/dtxx/bmdt/t28382567.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">华北纸都贵港生活用纸产业园签约 总投资10.5亿元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-26</span>
+          <span class="source-tag">📍 广西壮族自治区工业和信息化厅</span>
+        </div>
+        <div class="news-abstract">华北纸都（贵港）高科技生活用纸加工产业园项目11月24日签约，总投资10.5亿元，用地300亩，规划建设12条智能纸机原纸生产线，年产原纸25万吨、后加工15万吨，达产后年产值约20亿元。项目落在贵港市港南区，与当地已有的生活用纸产业集群形成配套。对安防的直接机会在于新建厂区的全流程智能化配套：原纸车间的纸机高速视频监控与断纸检测、成品后加工与包装线的视觉质检、原料与成品立体仓库的出入库视频与叉车管控、厂区周界与危化品（制浆化学品）区域管控、以及消防重点（纸品仓储属高风险）的烟感、热成像与消防水系统监测。建议在项目设计阶段对接业主和贵港市工信局，把纸品仓储消防预警和高速产线视觉做成方案亮点，避免后期只供摄像机。</div>
+        <a href="http://gxt.gxzf.gov.cn/wzsy/zwdt/mtgz/t28381496.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">百色高新区智慧园区综合管控平台整合四大模块</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 百色市人民政府门户网站</span>
+        </div>
+        <div class="news-abstract">右江日报11月25日刊发百色高新区入选国家首批高标准数字园区建设对象的报道，明确园区已建成智慧园区综合管控平台，整合安防监测、环境治理、能耗管控、管网运维四大模块，形成“一平台管园区”的运行格局。同时披露园区已建成5G基站171个、实现5G网络全覆盖、千兆宽带专线72条，智能工厂达21家。这条信息的价值在于给出了广西园区平台的模块划分标准：安防监测被放在四大模块之首，意味着视频监控、周界报警、出入口管控是园区数字化的必建项而非选配项，且必须与环保、能耗、管网数据在同一平台汇聚。建议以此为标准模板，向其他正在建设数字园区的经开区、高新区推介“安防监测模块+视频AI算法仓+平台对接”的组合方案，重点讲清与环保在线监测、能耗分项计量、地下管网监测的数据联动逻辑。</div>
+        <a href="http://www.baise.gov.cn/xwdt/tpxw/t28381768.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">2026年自治区级工业设计中心拟入选名单公示 4家</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 广西壮族自治区工业和信息化厅</span>
+        </div>
+        <div class="news-abstract">自治区工信厅11月25日公示2026年自治区级工业设计中心拟入选名单，共4家，分别为南南铝业、中国轻工业南宁设计工程有限公司、广西爱阁工房家居、广西工业设计集团。工业设计中心评定的核心是设计投入、设计成果转化和设计团队规模，入选企业通常会配套建设设计中心场地、样机试制车间、产品展示与体验空间。对安防而言，这类场所的共性需求是空间管理与展示智能化：设计中心的门禁分级与访客管理、样机与知识产权保护所需的视频与存储、产品体验区的多媒体与客流统计、以及园区级的周界与消防联动。建议以“设计中心智能化配套”为切入点，对接这4家企业的信息化或基建部门，同时关注自治区级工业设计中心后续的奖补资金流向，把智能化改造打包进设计中心建设预算。</div>
+        <a href="http://gxt.gxzf.gov.cn/wzsy/tzgg_6719901/tzgg/t28379562.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">柳江区双飞汽车电器投3200万元建数字化车间</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 柳州市柳江区人民政府门户网站</span>
+        </div>
+        <div class="news-abstract">柳江区11月25日发布，柳州市双飞汽车电器配件制造有限公司投资超3200万元建设线束一体化数字化车间，上线MES生产执行、WMS智能仓储、能源监测、机器视觉质检四大系统，打通生产、质检、能耗、仓储数据链路，实现数据实时共享互通，成为全市唯一获评2026年广西智能制造标杆企业。同区广西康明斯工业动力有限公司装配车间配置26台工业机器人与协作机器人，飞轮壳工作站运用3D视觉导航实现精准抓取、自动涂胶与视觉检测全流程自动化。“十四五”以来柳江区累计认定科技型中小企业299家、高新技术企业98家、广西智能工厂4家、数字化车间3个。这条新闻的关键信号是机器视觉质检已进入汽车零部件企业的主流改造清单，建议以线束端子压接、外观缺陷检测为切入口，向柳江区55家智造培育企业库内的企业复制。</div>
+        <a href="http://www.liujiang.gov.cn/sjzt/ljjczt/ztzl/hqzcfwpt/qyjj/202611/t20261125_3818867.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">柳州赛克超级工厂与柳工智慧工厂刷新智造节拍</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 柳州市人民政府门户网站</span>
+        </div>
+        <div class="news-abstract">柳州市11月25日刊发产业观察，披露两个智能制造标杆的运行数据：柳州赛克科技发展有限公司“超级工厂”用“智能生产岛”替代传统生产线，通过AI视觉识别和实时数据交互，生产线换型仅需15分钟，工厂自动化率达70%至80%，2025年产值150.8亿元、同比增长41%，已获“汽车制造超级工厂”称号，具备向“黑灯工厂”升级的条件；柳工挖掘机智慧工厂实现燃油机型与新一代电动工程机械共线柔性生产，每12分30秒下线一台挖掘机，自动化率超70%，今年3月单月产量1553台创历史新高、同比增长77.5%。两处都明确提到AI视觉识别与实时数据交互，说明视觉能力已成为智能工厂的基础设施而非附加项。建议以“AI视觉+产线数据”组合方案对接柳州汽车与工程机械产业链的配套企业。</div>
+        <a href="http://www.liuzhou.gov.cn/zjlz/xwzx/lzyw/202611/t20261125_3818957.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">百色高新区入选国家首批高标准数字园区建设对象</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 广西壮族自治区工业和信息化厅</span>
+        </div>
+        <div class="news-abstract">自治区工信厅11月24日发布，百色高新区入选国家首批高标准数字园区建设对象名单，全国共91个园区上榜。百色高新区已建成5G基站171个、5G网络覆盖率100%，千兆宽带专线72条，依托广西移动智算中心（百色）获得500P算力支撑，园区内已培育智能工厂21家，3项数字化量化指标超过65%。高标准数字园区建设通常围绕园区网络、算力、数据平台、企业数字化转型和公共服务平台五方面推进，对安防厂商的直接机会是把园区级视频与物联能力做成数字园区的感知底座：周界与出入口人车管控、危化与重点工位视频、AI安全行为识别（未戴安全帽、越界、明火烟雾）、环保与能耗数据采集、以及园区综合管控平台的视频汇聚模块。建议对接百色高新区管委会和园区运营公司，同时与承担数字园区平台的运营商或集成商谈分包。</div>
+        <a href="http://gxt.gxzf.gov.cn/wzsy/zwdt/mtgz/t28372368.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">玉林市智能制造产学研金创新联盟揭牌成立</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 玉林市人民政府门户网站</span>
+        </div>
+        <div class="news-abstract">玉林市智能制造产学研金创新联盟11月23日揭牌成立，市长索申敬、玉柴集团党委书记兼董事长李汉阳共同揭牌，玉柴为首届理事长单位。联盟定位是打破产业、学术、科研、金融壁垒，把高校智力、科研院所技术、企业场景和金融机构资本整合起来，构建需求牵引、联合攻关、成果共享、风险共担的协同创新生态，带动全市中小制造企业参与创新协作，服务玉林“6+8+3”现代化产业体系。对安防业务的启示是场景入口在龙头企业：玉柴的内燃机制造场景（装配线视觉检测、刀具与工装管理、安全行为识别、能耗管控）一旦形成标准方案，可通过联盟向配套的中小制造企业复制。建议以联盟成员身份或技术供方身份切入，先在玉柴体系内做一个可量化的AI视觉质检或安全生产样板，再借联盟渠道向玉林全市推广。</div>
+        <a href="http://www.yulin.gov.cn/jryl/zwxx/t28371811.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西制造业十大支柱产业设备更新和技术改造典型案例汇编印发</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 广西壮族自治区工业和信息化厅</span>
+        </div>
+        <div class="news-abstract">自治区工信厅11月24日印发《广西制造业十大现代化支柱产业设备更新和技术改造典型案例汇编》（桂工信投资〔2026〕935号），要求各市工信局加强宣传引导和推广应用，结合本地区产业实际引导企业加快实施一批技术改造项目，提升制造业智能化、融合化、绿色化水平。文件配套的案例汇编以具体企业、具体投入、具体成效的形式呈现，是向企业推介改造方案时最直接的参考材料。对安防厂商的用法很明确：把自身方案对标汇编中的智能化、绿色化方向，形成“投入—成效”可量化的案例，例如AI视觉质检替代人工目检的检出率提升、视频周界替代人工巡逻的人力节省、能耗监测带来的单位产品能耗下降。建议向各市工信局投资科索取汇编全文，从中筛出尚未完成改造的同行业企业作为目标客户。</div>
+        <a href="http://gxt.gxzf.gov.cn/wzsy/tzgg_6719901/tzgg/t28373714.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">全区食品工业数字化转型培训班在南宁举办</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-23</span>
+          <span class="source-tag">📍 贺州市工业和信息化局</span>
+        </div>
+        <div class="news-abstract">自治区工信厅11月20日在南宁举办全区食品工业数字化转型暨食品安全全链条监管政策宣贯培训班，14个市工信局及重点食品企业代表130余人参加，贺州市工信局11月23日至24日转发相关内容。培训围绕食品工业数字化转型路径、食品安全全链条监管政策、数字化车间与智能工厂建设标准展开。食品行业是广西传统优势产业，制糖、粮油、水产品、休闲食品企业数量多但数字化水平参差，是安防与AI视觉落地的优质场景：原料入库与成品出库的追溯视频、生产车间人员卫生规范AI识别（未戴口罩、未穿工服、洗手消毒不到位）、异物检测与包装喷码识别、冷链仓储温湿度监测、以及食品安全“明厨亮灶”式的远程监管接入。建议以各市工信局为组织入口，联合本地食品协会做一轮数字化车间诊断，把AI视觉质检与人员规范识别作为主打场景。</div>
+        <a href="http://gxj.gxhz.gov.cn/shouye/gongxindongtai/t28371808.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="divider"></div>
+    本简报由海康威视广西区域行业经理整理<br>
+    数据来源：各级政府官网、行业媒体、政府采购平台<br>
+    仅供内部参考，不构成投资或项目决策依据
+  </div>
+
+  <div class="nav-bottom">
+    <a href="#top">↑ 顶部</a>
+    <a href="https://raymixuan.github.io/page/briefing-dichan-1123-1129.html">地产</a>
+    <a href="https://raymixuan.github.io/page/briefing-dianli-1123-1129.html">电力</a>
+    <a href="https://raymixuan.github.io/page/briefing-jiaoyu-1123-1129.html">教育</a>
+    <a href="https://raymixuan.github.io/page/briefing-gongan-1123-1129.html">公安</a>
+  </div>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+  a.addEventListener('click', function(e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+// 标记当前激活的底部导航
+var currentPage = location.pathname.split('/').pop();
+document.querySelectorAll('.nav-bottom a').forEach(function(a) {
+  var href = a.getAttribute('href');
+  if (href.indexOf(currentPage) !== -1 && href !== '#top') {
+    a.classList.add('active');
+  }
+});
+</script>
+</body>
+</html>
