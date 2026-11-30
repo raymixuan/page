@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#1a56db">
+<title>智慧建筑 · 广西行业双周简报 | 2026.11.23-11.29</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+    background: #f5f7fa;
+    color: #1a1a2e;
+    line-height: 1.6;
+    font-size: 15px;
+    -webkit-font-smoothing: antialiased;
+    padding-bottom: 60px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1a56db 0%, #3b82f6 50%, #60a5fa 100%);
+    color: #fff;
+    padding: 28px 20px 32px;
+    position: relative;
+    overflow: hidden;
+  }
+  .header::before {
+    content: '';
+    position: absolute;
+    top: -50%; right: -20%;
+    width: 300px; height: 300px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 50%;
+  }
+  .header::after {
+    content: '';
+    position: absolute;
+    bottom: -30%; left: -10%;
+    width: 200px; height: 200px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 50%;
+  }
+  .header .tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+    position: relative;
+    z-index: 1;
+  }
+  .header h1 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    position: relative;
+    z-index: 1;
+  }
+  .header .date {
+    font-size: 13px;
+    opacity: 0.85;
+    position: relative;
+    z-index: 1;
+  }
+  .header .source {
+    font-size: 12px;
+    opacity: 0.7;
+    margin-top: 8px;
+    position: relative;
+    z-index: 1;
+  }
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 14px;
+  }
+  .summary-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 18px;
+    margin-top: -16px;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 4px 20px rgba(26, 86, 219, 0.1);
+    margin-bottom: 20px;
+  }
+  .summary-card h2 {
+    font-size: 16px;
+    color: #1a56db;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .summary-card h2::before {
+    content: '';
+    width: 4px;
+    height: 16px;
+    background: linear-gradient(180deg, #1a56db, #60a5fa);
+    border-radius: 2px;
+  }
+  .summary-card p {
+    font-size: 14px;
+    color: #374151;
+    line-height: 1.75;
+    text-align: justify;
+  }
+  .news-list {
+    padding-bottom: 10px;
+  }
+  .news-item {
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  }
+  .news-item:active { transform: scale(0.98); transition: transform 0.1s; }
+  .news-item .news-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1a1a2e;
+    line-height: 1.5;
+    margin-bottom: 8px;
+  }
+  .news-item .news-meta {
+    display: flex;
+    gap: 12px;
+    font-size: 12px;
+    color: #9ca3af;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+  }
+  .news-item .news-meta .date-tag { color: #6b7280; }
+  .news-item .news-meta .source-tag { color: #1a56db; }
+  .news-item .news-abstract {
+    font-size: 13.5px;
+    color: #4b5563;
+    line-height: 1.7;
+    margin-bottom: 10px;
+  }
+  .news-item .news-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12.5px;
+    color: #3b82f6;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .news-item .news-link::after { content: '\2192'; font-size: 11px; }
+  .section-title {
+    font-size: 14px;
+    color: #6b7280;
+    font-weight: 600;
+    padding: 10px 4px 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .section-title .count {
+    background: #e0ecff;
+    color: #1a56db;
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-weight: 500;
+  }
+  .footer {
+    text-align: center;
+    padding: 20px 14px 30px;
+    font-size: 11px;
+    color: #9ca3af;
+    line-height: 1.8;
+  }
+  .footer .divider {
+    width: 40px;
+    height: 2px;
+    background: #e5e7eb;
+    margin: 0 auto 12px;
+    border-radius: 1px;
+  }
+  .nav-bottom {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(20px);
+    border-top: 1px solid #e5e7eb;
+    padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+    display: flex;
+    justify-content: space-around;
+    z-index: 100;
+  }
+  .nav-bottom a {
+    flex: 1;
+    text-align: center;
+    font-size: 11px;
+    color: #6b7280;
+    text-decoration: none;
+    padding: 4px 2px;
+  }
+  .nav-bottom a.active { color: #1a56db; font-weight: 600; }
+  @media (min-width: 600px) {
+    .nav-bottom { display: none; }
+    body { padding-bottom: 0; }
+  }
+</style>
+</head>
+<body id="top">
+  <div class="header">
+    <span class="tag">广西区域 · 双周简报</span>
+    <h1>智慧建筑行业要闻</h1>
+    <div class="date">2026年11月23日 — 11月29日</div>
+    <div class="source">海康威视广西行业经理视角 · 聚焦安防智能化机会</div>
+  </div>
+
+  <div class="container">
+    <div class="summary-card">
+      <h2>本期概览</h2>
+      <p>本期智慧建筑的主线是政策定盘、存量改造放量。11月27日《广西城市更新“十五五”规划》印发，明确到2030年改造城镇危旧房5万套（间）、新开工老旧小区2000个、建设完整社区250个、城中村30个、城市地下管网1.12万公里，城镇房屋基础信息数字化率超95%，并首次把AI家庭安防、老人照料、房屋安全体检写入规划文本；11月23日《广西消防工作“十五五”规划》、11月27日《广西全域消防安全监督管理实施办法》接连落地，智慧社区消防、技防物防推广、物联网与AI非现场监管成为硬要求。项目端进入密集发包期，桂林老旧小区加装电梯EPC一期3680万元92台招标，南宁西乡塘C级危旧房修缮加固一期1753.8万元372户招标，合浦727户老旧小区改造预中标513万元，博白6个小区修缮218.86万元，广西市政环卫监管一体化系统一期409.92万元招标。梧州骑楼城获亚洲都市景观奖，带动历史街区二期拓展。建议跟各市住建局城市更新中心与平台公司，把视频监控、智能门禁、消防通道识别、房屋结构监测嵌入改造标包。</p>
+    </div>
+
+    <div class="section-title">
+      <span>📰 新闻速览</span>
+      <span class="count">15条</span>
+    </div>
+
+    <div class="news-list">
+            <div class="news-item">
+        <div class="news-title">广西城市更新“十五五”规划印发 五年改造老旧小区2000个</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 广西壮族自治区人民政府门户网站</span>
+        </div>
+        <div class="news-abstract">自治区政府11月27日印发《广西城市更新“十五五”规划》，定下五年量化盘子：到2030年累计改造城镇危旧房5万套（间）、新开工改造老旧小区2000个、建设250个完整社区、改造城中村30个、城市地下管网改造1.12万公里，城镇房屋基础信息数字化率超过95%。规划明确探索人工智能在家庭安防、老人照料等场景应用，要求加快建立房屋安全体检制度，老旧小区改造工程专栏把消防通道堵塞整改、电动自行车飞线整治、消防设施补建列为必改内容。安防落点集中在三条线：前端做AI视频、智能门禁、消防通道占用与电动车入梯识别、周界报警；中端配套地下管网和易涝点监测；后端抢市级城市更新信息平台的视频汇聚与算法仓。抓手是各市住建局城市更新中心和属地平台公司，建议在2027年完整社区试点名单公布前与设计院锁定技术参数。</div>
+        <a href="http://www.gxzf.gov.cn/zfwj/zxwj/t28381789.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西全域消防安全监督管理实施办法出台</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 广西壮族自治区人民政府门户网站</span>
+        </div>
+        <div class="news-abstract">自治区政府11月27日印发《广西全域消防安全监督管理实施办法》，与11月23日发布的《广西消防工作“十五五”规划》形成“规划+办法”配套，核心是把消防安全责任压到乡镇街道，建立全域覆盖的隐患排查、清单管理和闭环整改机制。文件推动以信息化手段支撑日常监管，意味着基层消防监管将大量依赖远程巡查、视频核验、隐患台账与整改留痕，而不是纯人工上门。安防落点在于：乡镇街道一级的消防监管工作站的视频巡查终端与隐患管理平台，行业部门侧的重点场所视频接入与AI识别（堵塞消防通道、违规用火用电、值班脱岗），以及单位侧的消防设施物联网监测和消控室人员在位检测。切入建议是盯各市消防救援支队和县区应急局的监管平台扩容预算，先从“九小场所”和高层建筑的视频接入、隐患闭环模块入手，形成可复制的县区样板再向全市推广。</div>
+        <a href="http://www.gxzf.gov.cn/zfwj/zxwj/t28382149.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">全区建设工程造价管理工作推进会议召开</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 广西壮族自治区住房和城乡建设厅（媒体转载）</span>
+        </div>
+        <div class="news-abstract">自治区住建厅11月27日召开全区建设工程造价管理工作推进会议，披露广西造价改革进度：5个试点城市推行市场化计价，12个全过程造价咨询试点项目落地，2个城市开展造价数据库试点，构建“2+3”新计价依据体系，已积累60余项典型造价指标，造价争议涉及金额上百亿元，信用管理平台已有318家企业注册入库，推行造价工程师电子签章。对安防集成商的现实影响是：弱电与智能化工程在清单计价、指标对标和争议处理上会越来越依赖公开造价数据，报价虚高或参数虚设更容易被质疑。建议做两件事：一是按“2+3”计价依据梳理视频监控、门禁、周界、机房等子系统的人材机指标，形成自己的报价基线；二是提前在造价数据库试点城市对接造价站和咨询机构，把智能化专项的典型指标报送进去，为后续投标报价和参数质疑答辩留出依据。</div>
+        <a href="https://m.sohu.com/a/1107353635_121106875/" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">博白6个老旧小区修缮工程招标 预算218.86万元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 电力招标网</span>
+        </div>
+        <div class="news-abstract">博白县原武装部周转房等6个老旧小区修缮工程11月27日发布招标公告，预算金额218.86万元，涉及居民233户，建设内容包括屋面与外墙修缮、楼梯间翻新、道路硬化、安装路灯33盏、线路改造1项及其他附属工程，投标截止时间为12月10日。项目体量不大，但典型的县域老旧小区改造特征明显：投资以“修面子”为主，弱电和安防基本没有独立标包，路灯和线路改造是唯一的电气类内容。对安防厂商来说，这类项目的正确打法是“以路灯和线路改造为入口做增量”：把33盏路灯升级为带视频、广播和WiFi的智慧灯杆，把线路改造同步做成小区主干道视频与出入口人脸门禁，再由街道或社区以平安建设经费追加。建议对接博白县住建局和属地街道，在施工期内提出增补方案，并同步排查玉林、钦州方向同批次县域老旧小区标包。</div>
+        <a href="https://m.dlzb.com/23-0-71783050-1.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">桂林老旧小区加装电梯EPC一期招标 3680万元92台</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-26</span>
+          <span class="source-tag">📍 广西公共资源交易平台</span>
+        </div>
+        <div class="news-abstract">桂林市2026年第一批老旧小区加装电梯项目（公租房部分）工程总承包EPC一期11月26日发布招标计划，招标人为桂林市桂境城市更新中心，项目总盘子7690万元，一期资金含国债2300万元、补贴920万元、自筹460万元。总体规划加装电梯188台；一期实施92台，其中中隐安居小区55台、雁山安居小区31台、万福安居小区6台，单台造价约40万元。建设内容含地质勘察、地形测绘、房屋鉴定、井道及基础施工、设备采购安装调试（含5年免费维保），并同步实施给排水和强弱电管线迁改、外立面修复与安全防护。安防切入点明确：加装电梯必配电梯轿厢视频、电梯运行监测与困人报警、单元门禁与楼道监控，且强弱电迁改本身就是弱电施工窗口。建议提前对接桂境城市更新中心和电梯总包，以电梯物联网+轿厢监控分包方式进入。</div>
+        <a href="https://ggzy.jgswj.gxzf.gov.cn/glggzy/projectDetails.html?categorynum=001001001006&infoid=61675c98-f0d1-4c68-8c9f-8cc734edd3e8" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">南宁西乡塘C级危旧房修缮加固一期招标 1753.8万元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-26</span>
+          <span class="source-tag">📍 广西公共资源交易平台</span>
+        </div>
+        <div class="news-abstract">南宁市西乡塘区2026年城市C级危旧房修缮加固（一期）工程11月26日发布施工招标公告，招标人为南宁市盛都投资集团有限责任公司，建设资金为财政资金，合同估算价1753.8万元，工期180日历天。项目拟修缮加固10栋C级危房，结构形式涵盖砖木、砌体、预制板和现浇板，总建筑面积16951.34平方米、总户数372户，最大单体面积3560.12平方米、最大建筑高度13.85米。这类危旧房加固项目的安防价值不在新建，而在“过程监测+交付后安全运维”：施工期可做房屋沉降与裂缝自动化监测、脚手架与临边AI识别，交付后可衔接房屋安全体检所需的倾斜、沉降、振动传感和楼道视频。建议跟盛都投资集团及西乡塘区住建局，把结构健康监测打包进加固工程变更。</div>
+        <a href="http://ggzy.jgswj.gxzf.gov.cn/gxggzy/projectDetails.html?categorynum=001001001001&infoid=1a211776-c96f-4620-9e79-18c77db6b378" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">来宾市保障性安居工程进度表发布 兴宾区建成20889套</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-26</span>
+          <span class="source-tag">📍 来宾市人民政府门户网站</span>
+        </div>
+        <div class="news-abstract">来宾市11月26日发布截至2026年11月的保障性安居工程进度表，按项目逐项列明开工、建成、分配入住等指标；同期兴宾区11月24日发布的保障性安居工程月报显示，兴宾区累计建成20889套、已分配入住17933套、本年新增501套，分配率保持在较高水平。这类进度表是判断保障房项目交付节奏的实用工具：建成与分配之间的时间差，直接对应小区交付前的智能化施工窗口。安防落点集中在保障房小区的标准配置——出入口人脸门禁与车行道闸、单元门视频对讲、公共区域视频监控、高空抛物监测、电动车集中充电棚监控与消防联动、以及社区管理平台的实有人口与租户管理模块。建议按进度表筛出“已建成未分配”的项目，提前对接来宾市住建局和兴宾区住房保障中心，在交付前完成弱电施工与平台接入。</div>
+        <a href="http://www.laibin.gov.cn/xxgk/fdzdgknr/zdlyxxgk_1/ggzypz/zfly/jdjz/t28384148.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">2026年广西建设工程消防技能竞赛在邕举行 37支队伍参赛</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 中国新闻网</span>
+        </div>
+        <div class="news-abstract">2026年广西建设工程消防技能竞赛于11月24日至25日在南宁举行，由自治区住建厅主办，全区37支队伍参赛，分消防设计技术审查和消防查验两个组别，采取理论考试加实操比武的方式，重点考核施工图消防设计审查、消防设施检测查验等能力。这类竞赛往往是行业管理导向的风向标：参赛主体覆盖施工、监理、检测和消防技术服务机构，说明广西正在把消防查验从“事后验收”前移到“过程管控”，对消防设施检测数据、验收资料电子化和查验过程留痕提出更高要求。安防与消防融合的机会点包括消防设施物联网监测（水压、水位、末端试水、电源状态）、消防控制室视频联动与值班在位检测、查验过程影像记录与电子档案系统。建议跟进自治区住建厅消防处的查验信息化试点，以及与各地消防技术服务机构合作，把视频核验与物联数据做成查验工具包。</div>
+        <a href="http://www.chinanews.com.cn/tp/2026/11-25/10737339.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">中国一冶广西多个在建项目刷新进度</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 人民网广西频道</span>
+        </div>
+        <div class="news-abstract">人民网广西频道11月25日报道中国一冶广西分公司在建项目进度：玉林秀岭时代项目1至4区景观工程已完成，1号楼土方完成90%、3号楼桩基完成88%、5号6号楼主体结构完成95%；玉林时代壹号项目涵盖酒店、金街和下沉广场，正推进主体与安装；梧州苍梧标准厂房项目主体和屋面已完成，幕墙完成45%、消防工程完成60%、给排水完成65%。这批项目处在土建收尾、机电安装和幕墙消防并行的阶段，正是弱电智能化的介入窗口：标准厂房的消防60%、给排水65%意味着桥架、管路预埋还在施工，视频监控、门禁、周界、消防联动和机房建设的管线可以同步敷设，避免二次开墙。建议直接对接中国一冶广西分公司项目部及玉林、梧州两地的业主平台公司，在幕墙和消防收尾前锁定弱电分包，重点推标准厂房的园区级安防与消控室联网。</div>
+        <a href="http://gx.people.com.cn/n2/2026/1125/c347802-41760548.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">梧州骑楼城获亚洲都市景观奖 560栋骑楼完成更新</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 广西壮族自治区住房和城乡建设厅</span>
+        </div>
+        <div class="news-abstract">自治区住建厅11月24日发布，梧州骑楼城城市更新项目获2026年度“亚洲都市景观奖”，为广西首次参评、首次获奖。项目覆盖22条街道、约7公里街巷、560栋骑楼，是国内现存规模最大的骑楼建筑群，由梧州市引入中国化学工程集团投入10亿元实施一期，采取投资—建设—运营一体化模式。改造中把空中电线“蜘蛛网”全部下地，消防和排污管网同步下地，对老建筑采用钢筋加固、高延性混凝土和碳纤维加固的“微创手术”方式，兼顾结构安全与风貌保护。安防机会在于历史街区这类开放型高人流场景：街区级视频监控与客流分析、消防通道与商铺用电监测、智慧灯杆与广播、街区运营指挥中心大屏，以及二期施工期的临时监控和扬尘噪声监测。建议跟梧州市城投和骑楼城运营公司，从街区智慧化运营和消防提升两个方向切入，把设备嵌入运营方长期服务合同。</div>
+        <a href="http://zjt.gxzf.gov.cn/xwdt/btdt/t28373549.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">合浦县城老旧小区改造727户预中标 金额513万元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 广西公共资源交易平台</span>
+        </div>
+        <div class="news-abstract">合浦县城老旧小区改造项目（重）11月24日公示中标候选人，第一中标候选人为广西名珠建筑工程有限责任公司，投标报价513.1516万元，工期270日历天。项目覆盖金桂华庭小区和合浦县第七小学教师集资楼两个点位，共727户，建设内容包括拆除工程、建筑本体修缮、给排水改造、电气改造、篮球场改造、消防工程和场地附属工程。从安防视角看，这类县域老旧小区改造标包通常把弱电部分压缩在电气改造里，视频监控、单元门禁、道闸和消防设施往往只做最低配置，是典型的“可争取增量”场景。建议在施工阶段主动对接中标单位和合浦县住建局，就小区出入口人脸门禁、主干道视频、电动车集中充电棚监控与消防联动提出增补方案，走设计变更或业主自筹两条路径；同时把同一模式复制到北海、钦州方向的其他县域老旧小区标包。</div>
+        <a href="http://ggzy.jgswj.gxzf.gov.cn/gxggzy/projectDetails.html?categorynum=001001001004&infoid=d2fe3ff9-059c-4969-84c8-8303bfff8302" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西市政环卫监管一体化系统一期招标 预算409.92万元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 广西公共资源交易平台</span>
+        </div>
+        <div class="news-abstract">广西市政环卫监管一体化系统（一期）11月24日发布公开招标公告，预算总金额409.92万元、最高限价同为409.92万元，采购人为广西壮族自治区住房和城乡建设信息中心，招标文件获取时间为11月23日至30日，投标截止与开标时间为12月15日9时30分，通过广西政府采购云平台提交电子投标文件。这是自治区住建厅层面的城市管理信息化平台项目，一期重点在市政环卫业务的监管闭环，通常包含作业车辆与人员定位、清扫保洁与垃圾收运过程监管、考核评价与工单流转，并与城市运行管理服务平台对接。对安防厂商的机会是视频与AI能力输出：环卫车辆车载视频、垃圾中转站和公厕监控、渣土车与抛洒滴漏识别、道路积尘与暴露垃圾AI巡查、以及视频汇聚接入市级城管平台。建议以算法仓和视频接入模块作为分包切入，主标由软件集成商承接。</div>
+        <a href="http://gxggzy.gxzf.gov.cn/jyfw/jyfw_zfcg/zfcg_gkzb/gkzb_cggg/t28372287.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西消防工作“十五五”规划印发 智慧社区消防成硬要求</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-23</span>
+          <span class="source-tag">📍 广西壮族自治区人民政府门户网站</span>
+        </div>
+        <div class="news-abstract">自治区政府办公厅11月23日印发《广西消防工作“十五五”规划》（桂政办发〔2026〕84号），把消防工作融入平安社区创建和智慧社区建设，明确推广安装技防、物防设施，运用物联网、人工智能和大数据技术实施非现场监管，并提出推广应用智能化消防产品、以AI多模态识别实现早期火情预警，并部署高层建筑消防安全整治、电动自行车全链条整治。对安防厂商的直接意义是：消防不再只由消防工程商承接，视频、烟感、用电监测、消防通道占用识别、电动车入梯阻车、消防水系统压力监测都要接入统一的智慧消防与智慧社区平台。切入建议是抓三类业主：一是各市消防救援支队的非现场监管平台扩容，二是住建部门的完整社区和老旧小区改造标包里的消防物联网子系统，三是高层建筑和大型综合体的消防控制室联网改造，用“视频+物联”打包替代单点设备报价。</div>
+        <a href="http://www.gxzf.gov.cn/zwgk/zfxxgkzl_84988/fdzdgknr/ghxx/zxgh912/t28372890.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">南宁江南区“四好”建设推进 71个老旧小区完成改造</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-23</span>
+          <span class="source-tag">📍 南宁市江南区住房和城乡建设局</span>
+        </div>
+        <div class="news-abstract">《广西日报》南宁观察头条11月20日刊发、江南区住建局11月23日转载，报道江南区“好房子、好小区、好社区、好城区”四好建设进展。区住建局城市更新办公室主任谢智勇介绍，“十四五”期间江南区累计完成71个老旧小区改造、惠及1.8673万户居民，2025年投入3125万元完成6个老旧小区综合改造、惠及近2000户；依托超长期特别国债支持，已完成180台老旧电梯更新；荣和新城等老小区完成下水道疏通升级、路面沥青重铺、入户电梯加装和充电桩建设。新建端以白沙半岛安置地块为“好房子”示范点，按《南宁市好房子技术导则》建设，住建部曾到场观摩。安防落点在于老旧电梯更新配套的电梯物联网与轿厢监控、充电桩棚消防监控、以及“好小区”评价体系中的视频门禁与高空抛物监测。建议对接江南区住建局和盛都、建发等平台公司。</div>
+        <a href="http://www.nnjn.gov.cn/zl/nnsjnqzfhcxjsj/gzdt_35750/t6771978.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">中国铁塔广西分公司新办公楼智能化系统中标结果公示</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-23</span>
+          <span class="source-tag">📍 电力招标网</span>
+        </div>
+        <div class="news-abstract">中国铁塔广西分公司新办公楼智能化系统建设项目（第二次）11月23日公示中标结果，招标代理为公诚管理咨询有限公司，项目此前于11月10日完成中标候选人公示。从候选人公示信息看，本项目划分为机房、网络、楼宇智能化三个分项（标段），采用综合评估法评标，是典型的办公楼整体智能化打包项目，而不是单一的弱电分包。这类项目的价值在于可以一次性覆盖机房建设（含精密空调、UPS、动环监控、机柜与布线）、网络（有线无线、网络安全）和楼宇智能化（视频监控、门禁一卡通、访客、停车、会议、能耗、消防联动、BA）三大板块。对集成商的启示是：运营商和央企自建办公楼倾向“总包式智能化”，需要提前介入设计阶段做技术方案，单纯投标很难胜出。建议梳理广西区内央企、运营商、金融、能源类企业的在建办公楼清单，在设计院阶段就介入。</div>
+        <a href="https://m.dlzb.com/37-0-42916932-1.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="divider"></div>
+    本简报由海康威视广西区域行业经理整理<br>
+    数据来源：各级政府官网、行业媒体、政府采购平台<br>
+    仅供内部参考，不构成投资或项目决策依据
+  </div>
+
+  <div class="nav-bottom">
+    <a href="#top">↑ 顶部</a>
+    <a href="https://raymixuan.github.io/page/briefing-dichan-1123-1129.html">地产</a>
+    <a href="https://raymixuan.github.io/page/briefing-dianli-1123-1129.html">电力</a>
+    <a href="https://raymixuan.github.io/page/briefing-jiaoyu-1123-1129.html">教育</a>
+    <a href="https://raymixuan.github.io/page/briefing-gongan-1123-1129.html">公安</a>
+  </div>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+  a.addEventListener('click', function(e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+// 标记当前激活的底部导航
+var currentPage = location.pathname.split('/').pop();
+document.querySelectorAll('.nav-bottom a').forEach(function(a) {
+  var href = a.getAttribute('href');
+  if (href.indexOf(currentPage) !== -1 && href !== '#top') {
+    a.classList.add('active');
+  }
+});
+</script>
+</body>
+</html>
