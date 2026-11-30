@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#1a56db">
+<title>电子电器 · 广西行业双周简报 | 2026.11.23-11.29</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+    background: #f5f7fa;
+    color: #1a1a2e;
+    line-height: 1.6;
+    font-size: 15px;
+    -webkit-font-smoothing: antialiased;
+    padding-bottom: 60px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1a56db 0%, #3b82f6 50%, #60a5fa 100%);
+    color: #fff;
+    padding: 28px 20px 32px;
+    position: relative;
+    overflow: hidden;
+  }
+  .header::before {
+    content: '';
+    position: absolute;
+    top: -50%; right: -20%;
+    width: 300px; height: 300px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 50%;
+  }
+  .header::after {
+    content: '';
+    position: absolute;
+    bottom: -30%; left: -10%;
+    width: 200px; height: 200px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 50%;
+  }
+  .header .tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+    position: relative;
+    z-index: 1;
+  }
+  .header h1 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    position: relative;
+    z-index: 1;
+  }
+  .header .date {
+    font-size: 13px;
+    opacity: 0.85;
+    position: relative;
+    z-index: 1;
+  }
+  .header .source {
+    font-size: 12px;
+    opacity: 0.7;
+    margin-top: 8px;
+    position: relative;
+    z-index: 1;
+  }
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 14px;
+  }
+  .summary-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 18px;
+    margin-top: -16px;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 4px 20px rgba(26, 86, 219, 0.1);
+    margin-bottom: 20px;
+  }
+  .summary-card h2 {
+    font-size: 16px;
+    color: #1a56db;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .summary-card h2::before {
+    content: '';
+    width: 4px;
+    height: 16px;
+    background: linear-gradient(180deg, #1a56db, #60a5fa);
+    border-radius: 2px;
+  }
+  .summary-card p {
+    font-size: 14px;
+    color: #374151;
+    line-height: 1.75;
+    text-align: justify;
+  }
+  .news-list {
+    padding-bottom: 10px;
+  }
+  .news-item {
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  }
+  .news-item:active { transform: scale(0.98); transition: transform 0.1s; }
+  .news-item .news-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1a1a2e;
+    line-height: 1.5;
+    margin-bottom: 8px;
+  }
+  .news-item .news-meta {
+    display: flex;
+    gap: 12px;
+    font-size: 12px;
+    color: #9ca3af;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+  }
+  .news-item .news-meta .date-tag { color: #6b7280; }
+  .news-item .news-meta .source-tag { color: #1a56db; }
+  .news-item .news-abstract {
+    font-size: 13.5px;
+    color: #4b5563;
+    line-height: 1.7;
+    margin-bottom: 10px;
+  }
+  .news-item .news-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12.5px;
+    color: #3b82f6;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .news-item .news-link::after { content: '\2192'; font-size: 11px; }
+  .section-title {
+    font-size: 14px;
+    color: #6b7280;
+    font-weight: 600;
+    padding: 10px 4px 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .section-title .count {
+    background: #e0ecff;
+    color: #1a56db;
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-weight: 500;
+  }
+  .footer {
+    text-align: center;
+    padding: 20px 14px 30px;
+    font-size: 11px;
+    color: #9ca3af;
+    line-height: 1.8;
+  }
+  .footer .divider {
+    width: 40px;
+    height: 2px;
+    background: #e5e7eb;
+    margin: 0 auto 12px;
+    border-radius: 1px;
+  }
+  .nav-bottom {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(20px);
+    border-top: 1px solid #e5e7eb;
+    padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+    display: flex;
+    justify-content: space-around;
+    z-index: 100;
+  }
+  .nav-bottom a {
+    flex: 1;
+    text-align: center;
+    font-size: 11px;
+    color: #6b7280;
+    text-decoration: none;
+    padding: 4px 2px;
+  }
+  .nav-bottom a.active { color: #1a56db; font-weight: 600; }
+  @media (min-width: 600px) {
+    .nav-bottom { display: none; }
+    body { padding-bottom: 0; }
+  }
+</style>
+</head>
+<body id="top">
+  <div class="header">
+    <span class="tag">广西区域 · 双周简报</span>
+    <h1>电子电器行业要闻</h1>
+    <div class="date">2026年11月23日 — 11月29日</div>
+    <div class="source">海康威视广西行业经理视角 · 聚焦安防智能化机会</div>
+  </div>
+
+  <div class="container">
+    <div class="summary-card">
+      <h2>本期概览</h2>
+      <p>本期电子电器主线是重大项目落地与本地配套扩容。桂平市长安工业园区智能安防产品生产项目、智能制造生态链项目、AI智能电子项目即将12月投产，合计投资4.5亿元、总产值5.1亿元、新增岗位600余个，其中东大云智主产智能监控摄像机、太阳能储能设备与智慧台灯，年产150万至200万台。南宁方向，泰克半导体半导体存储产业研发制造基地环评受理，其DDR4/DDR5内存条填补广西最新一代半导体存储领域空白，自治区主席韦韬11月23日到厂调研；芯微半导体（南宁）半导体设备零部件项目拟获批；五象投资创新型信息产业基地一期总投资10.72亿元列入第二批重点推介项目。北海永星电子年产15亿只高精密薄膜芯片电阻器线已投产；桂林东衡光以不超过1.77亿元收购智能电子三轴手持稳定器产业化基地资产，扩产CPO/NPO无源内连光器件。柳州柳东新区人工智能终端产业园加速成形，南宁千亿电子信息产业园B41至B43楼栋改造同步采购。建议盯园区标准厂房交付节点，做厂区周界、车间视频、出入口人车管控与消控室大屏。</p>
+    </div>
+
+    <div class="section-title">
+      <span>📰 新闻速览</span>
+      <span class="count">12条</span>
+    </div>
+
+    <div class="news-list">
+            <div class="news-item">
+        <div class="news-title">桂平长安工业园区3个智造项目12月投产 合计投资4.5亿元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-29</span>
+          <span class="source-tag">📍 新浪财经（贵港日报转载）</span>
+        </div>
+        <div class="news-abstract">桂平市长安工业园区标准厂房内的智能安防产品生产项目、智能制造生态链项目、AI智能电子项目投产筹备有序推进。其中智能安防产品生产项目由东大云智（广西）科技投建，主产智能监控摄像机、太阳能储能设备、智慧台灯等，达产后年产各类电子产品150万至200万台；国芯（广西）智能科技主产AI聊天机器人，达产后年产30万台、年产值约1亿元、提供超300个岗位；AI智能电子项目布局人工智能应用软件、智能机器人、可穿戴设备、智能家居、蓝牙视听等赛道，达产后年产500万至800万台、年产值约1亿元。3个项目2025年11月28日签约，合计投资4.5亿元、总产值5.1亿元、新增岗位600余个。长安园区标准厂房总面积约14万平方米、12栋，已入驻14家企业。建议跟进厂房消防与安防配套、产线视觉检测需求。</div>
+        <a href="http://finance.sina.cn/2026-11-29/detail-inkakceq4337666.d.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">南宁五象投资创新型信息产业基地一期10.72亿元推介</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 南宁市发展和改革委员会</span>
+        </div>
+        <div class="news-abstract">南宁市发改委11月27日发布2026年第二批重点推介项目，其中五象投资创新型信息产业基地一期总投资107176万元（约10.72亿元），用地79.9亩，产业方向涵盖信息网络、新型电子元器件、封装测试、集成电路、网络信息安全、人工智能。同批推介还包括南宁（中国—东盟）数实产业融合发展平台1.29亿元、武鸣集疏运仓库5521万元、东盟经开区国门印象文旅综合体以及衡阳西路片区城中村改造多个地块。五象投资创新型信息产业基地已是泰克半导体等企业的落地载体，一期的推介意味着后续将进入土地供应和建设阶段。对安防的机会是园区级智能化整体打包：周界与出入口人车管控、楼宇自控与能耗、视频监控与算法仓、消控室与消防物联网、以及园区运营管理平台。建议对接五象新区管委会和南宁产投集团，在设计阶段介入。</div>
+        <a href="http://fgw.nanning.gov.cn/zwxxdt/tzgg/t6775952.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">北海永星电子年产15亿只薄膜芯片电阻器线投产</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 人民网广西频道（媒体转载）</span>
+        </div>
+        <div class="news-abstract">人民网“向海图强”系列报道11月27日披露，北海永星电子有限公司年产15亿只高精密薄膜芯片电阻器生产线已建成投产。薄膜芯片电阻器属于电子元器件中的基础被动元件，精度与一致性要求高，产线以自动化设备和在线检测为主。北海依托电子信息产业基础和临港条件，已形成显示、存储、元器件等门类集聚，永星电子这类项目的投产意味着北海电子信息产业链在被动元件环节补上一环。对安防与视觉的机会集中在三块：一是产线在线视觉检测（丝印偏移、电极缺陷、外观划伤），二是洁净车间与防静电区域的人员出入管控和更衣通道管理，三是成品编带包装的字符与数量识别追溯。建议通过北海市工信局和北海经开区管委会对接企业设备部门，以视觉检测替代人工目检作为切入点。</div>
+        <a href="http://m.toutiao.com/group/7712619094637298191/" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">柳东新区人工智能终端产业园加速成形</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-26</span>
+          <span class="source-tag">📍 柳州1号（媒体转载）</span>
+        </div>
+        <div class="news-abstract">柳州11月26日发布，柳东新区人工智能终端产业园加快建设，与北部（阳和）生态新区的机器人产业园形成双园格局，优必选万台级工业人形机器人超级智慧工厂已于2026年9月在柳州投产，按设计节拍每10分钟下线1台工业人形机器人、年规划产能超万台；柳州1至9月人工智能终端及机器人产业产值同比增长105.3%。人工智能终端产业园的定位是承载智能终端整机制造及配套，通常包含标准厂房、研发楼、检测中心和公共服务平台。对安防的落地场景包括：园区周界与人车出入口管控、厂房与研发楼分区门禁、产线与检测区视频、成品与物料仓储管控、以及园区级综合管理平台。建议对接柳东新区管委会和柳州东城集团，在园区智能化总平设计阶段介入，重点推园区平台与多租户管理能力。</div>
+        <a href="http://m.toutiao.com/group/7712272273733861931/" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西算力规模达8.59EFLOPS 词元工厂签2亿美元订单</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-26</span>
+          <span class="source-tag">📍 南宁五象新区规划建设管理委员会</span>
+        </div>
+        <div class="news-abstract">南宁五象新区11月26日刊发企业视角文章，披露广西算力规模已达8.59EFLOPS，其中智能算力8.15EFLOPS；润建股份建设运营的五象云谷词元工厂已实现每小时2000亿Token吞吐量，企业可按需调用算力，今年五象云谷已签订2亿美元Token出海订单。文章还提到应用侧落地情况：以曲尺人工智能开放平台为底座打造的崇左“边江智州”平台使城市治理更精准、相关执法效率提升3至4倍，南宁国际商事法庭的“骆儿”中国—东盟法律咨询服务人工智能体已投入使用，广西人工智能学院加快建设。这条信息对安防的意义在于算力与算法供给正在本地化，AI视频分析的算力成本和响应时延将进一步下降，边缘与中心的算力分工更可行。建议借本地算力资源做算法仓和视频大模型试点，把算力成本写进方案报价优势。</div>
+        <a href="http://nnwxxq.gxzf.gov.cn/xxfb/mtjj/t28383987.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">南宁千亿电子信息产业园B41等楼栋改造与广场工程采购</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 南宁城市建设投资集团</span>
+        </div>
+        <div class="news-abstract">南宁城投集团11月25日发布南宁市千亿电子信息产业园两项采购公告：一是B41楼栋南侧广场建设项目施工，项目编号建昶SG26-08-063，建设地点南宁市江南区，采购预算398.87万元，范围含南隧道改造、拆除、铺装、绿化、给排水和电气工程；二是B41、B42、B43楼栋外立面改造项目施工，同日发布最高响应限价通知，此前11月20日已发询比采购公告。千亿电子信息产业园是南宁电子信息产业的核心载体，本轮改造集中在外立面、广场、隧道和附属电气，属于园区品质提升和功能完善阶段。安防机会在于改造配套的增量：广场与隧道区域的视频监控、出入口人车识别、园区主干道卡口、照明与广播，以及外立面施工期的临时监控与高空作业安全监测。建议对接南宁建设发展集团和南宁城投，在广场与隧道改造标包中争取弱电增项。</div>
+        <a href="https://www.nnctjt.com/show-23-1654-1.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">南宁泰克半导体存储产业研发制造基地环评受理</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 南宁五象新区规划建设管理委员会</span>
+        </div>
+        <div class="news-abstract">南宁五象新区11月24日公示，半导体存储产业研发制造基地建设项目环境影响评价文件获受理，建设单位为南宁泰克半导体有限公司，建设地点位于五象投资创新型信息产业基地8号楼。该项目聚焦高端存储产品研发制造，企业DDR4及DDR5内存条性能达到业内顶尖水平，填补了广西在最新一代半导体存储领域的空白。环评受理意味着项目进入开工前的审批关键节点，后续将进入洁净厂房装修、设备搬入和产线调试阶段。半导体存储产线对生产环境的安防与管控要求明显高于一般电子厂：洁净车间门禁分级与人员轨迹、防静电与更衣通道管控、贵重物料与成品库的双人双锁视频存证、车间温湿度与颗粒物监测联动、以及厂区周界与消防重点区域监控。建议在设计阶段对接泰克半导体基建部门，从洁净厂房门禁与物料追溯切入。</div>
+        <a href="http://nnwxxq.gxzf.gov.cn/zfxxgk/fdzdgknr/xzxk/t28374672.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">韦韬南宁调研 泰克半导体DDR5填补广西空白</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 南宁市人民政府门户网站</span>
+        </div>
+        <div class="news-abstract">自治区主席韦韬11月23日到南宁市调研稳增长工作，重点了解人工智能及新一代信息技术产业、有色金属及关键金属材料产业发展情况。调研中明确，南宁泰克半导体有限公司致力于生产高端存储产品，DDR4及DDR5内存条性能达到业内顶尖水平，填补了广西在最新一代半导体存储领域方面的空白；韦韬希望企业加大在广西投资布局，做优做强主业，并要求南宁市做好服务保障。韦韬还走访了人工智能企业，了解词元工厂建设和出海、曲尺人工智能开放平台、AI赋能行业场景应用等情况，提出要用足用好国家政策、发挥龙头企业引领作用，加快打造具有区域竞争力的人工智能产业集聚区。这条信息的商机含义是存储与AI产业在广西获得省级层面资源倾斜，相关厂区建设和扩产将带动安防与智能化投入，建议把泰克半导体及其上下游配套企业列为重点客户跟踪。</div>
+        <a href="https://www.nanning.gov.cn/ywzx/nnyw/2026nzwdt/t6772796.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">芯微半导体（南宁）半导体设备零部件项目拟获批</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 南宁市江南区人民政府门户网站</span>
+        </div>
+        <div class="news-abstract">南宁经开区生态环境局11月24日公示建设项目环境影响评价文件拟批准情况，其中半导体设备零部件生产项目申请单位为芯微半导体（南宁）有限公司，环评编制单位为广西力恩环境科技有限公司，公示期5日，承诺办结时限3个工作日。芯微半导体（南宁）有限公司下设芯微电子装备（南宁）有限公司，注册于南宁市江南区友谊路南宁科际医药产业园，经营范围覆盖半导体器件专用设备、电力电子元器件、半导体分立器件、电子专用材料、特种陶瓷制品等的制造与销售。半导体设备零部件属于典型的精密制造场景，对车间洁净度、设备运行状态和物料管控要求高，安防与视觉需求集中在精密加工设备的在线视觉检测、车间人员与物料出入管控、以及设备数据采集与能耗监测。建议在项目开工前对接企业基建与设备部门，把视觉检测与车间管控方案前置。</div>
+        <a href="http://www.nnjn.gov.cn/xxgk/xxgkml/shgysyjslygk/hjbhly/jsxmhjyxpjsp/t6773570.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">桂林东衡光1.77亿元购厂扩产 主攻CPO/NPO光器件</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 证券时报（媒体转载）</span>
+        </div>
+        <div class="news-abstract">蘅东光（920045）11月23日晚公告，全资子公司桂林东衡光通讯技术有限公司拟使用自有资金及自筹资金，向桂林智神信息技术股份有限公司购买其“智能电子三轴手持稳定器产业化基地”对应的建筑物及配套设施、附着设备，预计交易含税总价不超过1.77亿元，交易对手承诺协议签署后2个月内完成资产过户移交。标的资产位于桂林市七星区，与桂林东衡光现有3处工厂距离较近，园区涵盖生产制造、员工住宿、餐厅、大型会议、管理办公与停车一体化功能，可独立运营。资产主要规划用于无源内连光器件生产制造，细分产品为CPO/NPO无源内连光器件及核心零部件，与桂林制造基地扩建三期募投项目形成互补。存量厂房改造通常会重做弱电：洁净车间门禁、车间视频与工序追溯、成品仓与贵重物料管控、园区周界与消防联动，建议对接企业行政基建部门。</div>
+        <a href="http://m.toutiao.com/group/7711491885411435051/" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">崇左临空经济协同区向东电子光学膜满产运行</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 广西壮族自治区工业和信息化厅</span>
+        </div>
+        <div class="news-abstract">自治区工信厅11月24日刊发崇左临空经济协同区工业发展报道，其中广西向东电子科技有限公司洁净车间内涂布生产线平稳运转，光学膜经辊轴展开后在质检工位逐段比对透光率与均匀度。该企业成立于2019年12月，是自治区层面统筹推进重大项目、自治区“双百双新”项目、自治区高新企业和专精特新中小企业，主产增亮膜、增光膜、扩散膜、反射膜等光学级保护膜，应用于手机、平板、车载、笔记本电脑及电子显示领域；在光学膜主业之外已延伸至光伏组件、储能电池、多功能储能电池等产品。协同区重点推进同仁路、雷卡标准厂房二期等32个项目建设。光学膜质检高度依赖视觉检测，透光率与均匀度比对正是机器视觉的典型应用，建议以在线视觉检测系统切入向东电子，并向协同区标准厂房项目推园区安防。</div>
+        <a href="http://gxt.gxzf.gov.cn/wzsy/zwdt/mtgz/t28372433.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">南宁五象算力超5700P 词元工厂建成投产</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-23</span>
+          <span class="source-tag">📍 南宁五象新区规划建设管理委员会</span>
+        </div>
+        <div class="news-abstract">南宁五象新区11月23日刊发人工智能发展观察，披露南宁已建成人工智能算力超5700P，其中五象云谷智算中心算力规模达5000P、为广西区域最大算力基地，国内率先实现商业化运营的“词元工厂”已在此建成投产；全市拥有超大型数据中心2个、大型数据中心2个，中国—东盟人工智能计算中心上线用户111家、算力填充率超80%，中国电信东盟国际信息园、中国移动（广西）数据中心协同联动。南宁先后获批国家数据产业集聚区建设试点、国家首批数据领域国际合作试点城市，入选国家数据局第二批数据标注先行先试城市。数据中心是安防的高价值场景：园区周界与车行人行管控、机房模块间门禁与双人认证、机柜与冷通道视频、动环与漏水监测、消防气体灭火联动、以及7×24小时值守的安防集成平台。建议对接五象云谷和运营商数据中心扩容项目。</div>
+        <a href="http://nnwxxq.gxzf.gov.cn/xxfb/dtzx/t28372926.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="divider"></div>
+    本简报由海康威视广西区域行业经理整理<br>
+    数据来源：各级政府官网、行业媒体、政府采购平台<br>
+    仅供内部参考，不构成投资或项目决策依据
+  </div>
+
+  <div class="nav-bottom">
+    <a href="#top">↑ 顶部</a>
+    <a href="https://raymixuan.github.io/page/briefing-dichan-1123-1129.html">地产</a>
+    <a href="https://raymixuan.github.io/page/briefing-dianli-1123-1129.html">电力</a>
+    <a href="https://raymixuan.github.io/page/briefing-jiaoyu-1123-1129.html">教育</a>
+    <a href="https://raymixuan.github.io/page/briefing-gongan-1123-1129.html">公安</a>
+  </div>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+  a.addEventListener('click', function(e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+// 标记当前激活的底部导航
+var currentPage = location.pathname.split('/').pop();
+document.querySelectorAll('.nav-bottom a').forEach(function(a) {
+  var href = a.getAttribute('href');
+  if (href.indexOf(currentPage) !== -1 && href !== '#top') {
+    a.classList.add('active');
+  }
+});
+</script>
+</body>
+</html>
