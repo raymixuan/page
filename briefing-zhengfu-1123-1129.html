@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#1a56db">
+<title>政府行业 · 广西行业双周简报 | 2026.11.23-11.29</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+    background: #f5f7fa;
+    color: #1a1a2e;
+    line-height: 1.6;
+    font-size: 15px;
+    -webkit-font-smoothing: antialiased;
+    padding-bottom: 60px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1a56db 0%, #3b82f6 50%, #60a5fa 100%);
+    color: #fff;
+    padding: 28px 20px 32px;
+    position: relative;
+    overflow: hidden;
+  }
+  .header::before {
+    content: '';
+    position: absolute;
+    top: -50%; right: -20%;
+    width: 300px; height: 300px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 50%;
+  }
+  .header::after {
+    content: '';
+    position: absolute;
+    bottom: -30%; left: -10%;
+    width: 200px; height: 200px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 50%;
+  }
+  .header .tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+    position: relative;
+    z-index: 1;
+  }
+  .header h1 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    position: relative;
+    z-index: 1;
+  }
+  .header .date {
+    font-size: 13px;
+    opacity: 0.85;
+    position: relative;
+    z-index: 1;
+  }
+  .header .source {
+    font-size: 12px;
+    opacity: 0.7;
+    margin-top: 8px;
+    position: relative;
+    z-index: 1;
+  }
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 14px;
+  }
+  .summary-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 18px;
+    margin-top: -16px;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 4px 20px rgba(26, 86, 219, 0.1);
+    margin-bottom: 20px;
+  }
+  .summary-card h2 {
+    font-size: 16px;
+    color: #1a56db;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .summary-card h2::before {
+    content: '';
+    width: 4px;
+    height: 16px;
+    background: linear-gradient(180deg, #1a56db, #60a5fa);
+    border-radius: 2px;
+  }
+  .summary-card p {
+    font-size: 14px;
+    color: #374151;
+    line-height: 1.75;
+    text-align: justify;
+  }
+  .news-list {
+    padding-bottom: 10px;
+  }
+  .news-item {
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  }
+  .news-item:active { transform: scale(0.98); transition: transform 0.1s; }
+  .news-item .news-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1a1a2e;
+    line-height: 1.5;
+    margin-bottom: 8px;
+  }
+  .news-item .news-meta {
+    display: flex;
+    gap: 12px;
+    font-size: 12px;
+    color: #9ca3af;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+  }
+  .news-item .news-meta .date-tag { color: #6b7280; }
+  .news-item .news-meta .source-tag { color: #1a56db; }
+  .news-item .news-abstract {
+    font-size: 13.5px;
+    color: #4b5563;
+    line-height: 1.7;
+    margin-bottom: 10px;
+  }
+  .news-item .news-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12.5px;
+    color: #3b82f6;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .news-item .news-link::after { content: '\2192'; font-size: 11px; }
+  .section-title {
+    font-size: 14px;
+    color: #6b7280;
+    font-weight: 600;
+    padding: 10px 4px 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .section-title .count {
+    background: #e0ecff;
+    color: #1a56db;
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-weight: 500;
+  }
+  .footer {
+    text-align: center;
+    padding: 20px 14px 30px;
+    font-size: 11px;
+    color: #9ca3af;
+    line-height: 1.8;
+  }
+  .footer .divider {
+    width: 40px;
+    height: 2px;
+    background: #e5e7eb;
+    margin: 0 auto 12px;
+    border-radius: 1px;
+  }
+  .nav-bottom {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(20px);
+    border-top: 1px solid #e5e7eb;
+    padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+    display: flex;
+    justify-content: space-around;
+    z-index: 100;
+  }
+  .nav-bottom a {
+    flex: 1;
+    text-align: center;
+    font-size: 11px;
+    color: #6b7280;
+    text-decoration: none;
+    padding: 4px 2px;
+  }
+  .nav-bottom a.active { color: #1a56db; font-weight: 600; }
+  @media (min-width: 600px) {
+    .nav-bottom { display: none; }
+    body { padding-bottom: 0; }
+  }
+</style>
+</head>
+<body id="top">
+  <div class="header">
+    <span class="tag">广西区域 · 双周简报</span>
+    <h1>政府行业行业要闻</h1>
+    <div class="date">2026年11月23日 — 11月29日</div>
+    <div class="source">海康威视广西行业经理视角 · 聚焦安防智能化机会</div>
+  </div>
+
+  <div class="container">
+    <div class="summary-card">
+      <h2>本期概览</h2>
+      <p>本周（11月23—29日）广西政府行业政策与项目双线并行。政策端连发两份文件：11月23日《广西消防工作“十五五”规划》（桂政办发〔2026〕84号）明确到2030年建成自治区、市、县三级一体化智慧消防监测预警平台；11月27日《广西全域消防安全监督管理实施办法》（桂政办发〔2026〕91号）要求乡镇（街道）推行“应消合一”、村（社区）建设应消一体综合救援服务站。项目端应急与水利最活跃：自治区应急管理厅854.234万元采购应急通信保障服务，自治区救灾物资储备中心813.3万元建设应急物资储备库一期；桂西北治旱龙江河谷灌区水锤监测及智能分析诊断系统2033.71万元招标，桂江防洪治理（74.93公里堤防、29座涵闸、30座泵站）启动勘察设计；贵港市森林防火阻隔系统第一批三标段合计约9462万元招标。另有市政环卫监管一体化一期409.92万元、南宁市民中心智能化大厅一期146.8万元成交、气象CTS3.0备份硬件312.082万元挂网。建议优先抓水利与应急两条线，并以消防规划争取市级试点。</p>
+    </div>
+
+    <div class="section-title">
+      <span>📰 新闻速览</span>
+      <span class="count">12条</span>
+    </div>
+
+    <div class="news-list">
+            <div class="news-item">
+        <div class="news-title">龙滩水库扩建工程项目建议书编制中标候选人公示</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 广西壮族自治区水利厅</span>
+        </div>
+        <div class="news-abstract">广西壮族自治区水利厅公示龙滩水库防洪能力提升工程（龙滩水库扩建工程）项目建议书编制服务项目（重）中标候选人，公示日期2026年11月27日。该项目此前已在自治区水利厅发布招标公告，此次为重新招标后的候选人公示，标志着红水河龙头水库扩建前期工作取得实质进展。扩建工程涉及大坝加高、泄洪设施改造和库区淹没处理，配套的水情测报、大坝安全监测、库区视频监控与防汛调度系统将同步升级，是广西水利智能化中长期最值得跟踪的超级工程之一。建议密切关注项目建议书批复后的可研和初步设计招标，把大坝安全监测自动化、库区周界视频与无人机巡查作为主要切入点提前布局。</div>
+        <a href="http://slt.gxzf.gov.cn/zfxxgk/xxgknr/zbtbxx/t28388115.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">南宁市民中心智能化大厅信息化一期146.8万元成交</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 全国公共资源交易平台（广西）</span>
+        </div>
+        <div class="news-abstract">南宁市政府集中采购中心关于南宁市民中心智能化大厅信息化建设（一期）项目及南宁市政务服务局信息化整体运维服务项目成交公告，11月27日在自治区公共资源交易平台公开，项目编号NNZC2026-C3-990647-NNSZ，成交金额146.8万元，成交供应商为广西秧田电子科技有限公司，成交供应商评审得分96.43分、评审价117.44万元，采购方式为竞争性磋商。项目把智能化大厅建设与全局信息化运维打包，是典型的“建设＋运维”一体化标包。安防与智能化落点包括大厅人流统计与热力分析、窗口行为规范AI识别、自助终端与排队叫号联动、机房与弱电间动环监控、视频监控与安防集成。建议后续跟进南宁市政务服务局运维续标与二期扩容。</div>
+        <a href="http://ggzy.jgswj.gxzf.gov.cn/gxggzy/projectDetails.html?categorynum=001002008003&infoid=2428e0c0-bebe-493f-87de-3b6de528f6fb" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西南流江防洪治理项目建议书编制服务招标</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-26</span>
+          <span class="source-tag">📍 广西壮族自治区水利厅</span>
+        </div>
+        <div class="news-abstract">广西壮族自治区水利厅发布广西南流江防洪治理项目建议书编制服务招标公告，公告日期2026年11月26日。南流江是桂东南独流入海河流，流域覆盖玉林、钦州、北海等地，历来是广西洪涝灾害高风险区域，此次启动项目建议书编制意味着工程正式进入立项程序的前期阶段。对安防智能化的关键意义在于：项目建议书阶段确定的监测预警体系框架，将直接决定后续初步设计中水情自动测报、河道视频监控、堤防巡查和防汛指挥系统的建设规模。建议在编制单位中标后主动对接，提供流域视频监控与水文监测站网的参考方案，争取把智能化内容写进可研和初设，避免后期只剩土建配套的被动局面。</div>
+        <a href="http://slt.gxzf.gov.cn/zfxxgk/xxgknr/zbtbxx/t28384360.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西应急管理厅854万元采购应急通信保障服务</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 中国政府采购网广西分网</span>
+        </div>
+        <div class="news-abstract">广西壮族自治区应急管理厅委托广西科联招标中心有限公司发布应急通信保障服务采购公告，预算854.234万元，是本周应急条线金额最大的服务类标包。项目面向全区灾害事故应急通信保障场景，需在断路断电断网条件下提供现场通信链路搭建、图像回传与指挥调度支撑，服务范围覆盖自治区本级及14个设区市。安防智能化落点集中在应急指挥大厅音视频调度、卫星与公网融合通信、单兵及车载图传、无人机图像接入，属于典型的“设备＋平台＋驻场运维”复合型标包。建议以应急指挥窄带宽带融合方案切入，重点体现与广西应急指挥网既有系统的互联互通能力，同时把14个设区市的备品备件库和响应时效写进服务承诺，形成区别于纯设备商的差异化优势。</div>
+        <a href="http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202611/t20261125_27756591.htm" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西应急物资储备库一期仓储配套813.3万元公开招标</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 广西公共资源交易中心</span>
+        </div>
+        <div class="news-abstract">广西壮族自治区救灾物资储备中心就广西应急物资储备库（一期工程）仓储及配套设施建设公开招标，项目编号GXZC2026-G1-003915-GXKL，预算813.3万元，采购数量1项，11月25日在自治区公共资源交易中心挂网，招标文件获取期至12月2日。项目是广西应急物资保障体系的核心节点工程，建设内容为救灾物资仓储及配套设施。安防落点非常清晰：库区周界入侵报警与视频监控全覆盖、出入口人车核验与道闸联动、库内温湿度与烟感联动、物资出入库扫码与货位管理、消防控制室联动。建议按“视频＋门禁＋环境监测＋仓储管理平台”一体化打包投标，并把与自治区应急管理厅物资调度系统的数据对接作为技术亮点，为二期扩容预留接口。</div>
+        <a href="http://gxggzy.gxzf.gov.cn/jyfw/jyfw_zfcg/zfcg_gkzb/gkzb_cggg/t28380433.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">贵港市森林防火阻隔系统第一批分三标段招标，合计约9462万元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 全国公共资源交易平台（广西·贵港）</span>
+        </div>
+        <div class="news-abstract">广西壮族自治区贵港市森林防火阻隔系统建设项目（第一批）施工招标，招标编号E4508002851004585001，业主为贵港市林业局，资金来自申请中央预算内投资及地方配套，出资比例100%。建设地点覆盖贵港市平天山林场、覃塘林场及覃塘区、桂平市等地，分三个标段实施，投资分别约1160.09万元、4069万元、4233万元，合计约9462万元，工期180至360天，内容为新建防火道路、圆管涵、回车场、错车道及交通安全设施。安防落点在于林火阻隔体系配套的视频瞭望、火源卡口和无人机巡护，虽不在本批施工标段内，但设计单位已进场，建议尽早对接贵港市林业局与设计院，把林火视频监控、瞭望塔和进山卡口写入后续配套标段。</div>
+        <a href="http://ggzy.jgswj.gxzf.gov.cn/gxggzy/projectDetails.html?categorynum=001001005001&infoid=5e8260fd-6d4a-494c-ba87-3a4ff5fc6605" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">合山市应急管理局发布采购意向：2辆消防车加一批救援装备，预算约206万元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 广西政府采购网</span>
+        </div>
+        <div class="news-abstract">合山市应急管理局通过广西政府采购网公开2026年11月至12月政府采购意向，其中代合山市消防救援局（合山市消防救援大队）采购2辆消防车，并采购消防员防护装备、灭火器材、绳索救援装备等消防装备器材一批，意向预算合计约206万元，预计12月进入正式采购环节。这是典型的县级应急消防装备补短板项目。安防落点在于消防车辆随车视频回传、车载北斗定位与指挥调度终端、救援现场单兵图传，以及大队指挥中心的接处警与视频会商配套。建议以车辆改装厂加通信集成商的联合体方式跟进，把车载图传和无人机侦察打包进装备清单，提高单项目合同价值并形成后续运维入口。</div>
+        <a href="http://www.ccgp-guangxi.gov.cn/site/detail?articleId=ryZaAlpPULF32wD7QFvP7A==&parentId=66485" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西桂江防洪治理项目勘察设计招标，74.93公里堤防启动</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 广西公共资源交易中心</span>
+        </div>
+        <div class="news-abstract">广西水利发展集团工程咨询有限公司发布广西桂江防洪治理项目勘察设计及相关专题编制服务招标公告，项目编号E4500002802006122，已由自治区发改委以桂发改农经〔2026〕412号批准建设，2026年6月已获可研批复。治理范围自兴安县火烧坪至梧州市钱鉴公园，治理长度74.93公里，其中桂林市36.34公里、昭平县8.58公里、梧州市30.01公里，支流回水段涉及甘棠江等13条河流22.63公里；建设内容为修建防洪堤49.474公里、新建护岸52.861公里、新建（改建）防洪排涝涵闸29座、排涝泵站30座，堤防建筑物级别最高1级，服务期暂定1460日历天。安防落点在于29座涵闸与30座泵站的无人值守、堤防沿线视频巡查和防汛指挥调度，建议在设计阶段就介入智能化专篇。</div>
+        <a href="http://gxggzy.gxzf.gov.cn/jyfw/jyfw_gcjs/slgc/zbgg_43231/t28379698.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">柳州市秋冬季大气污染防治攻坚监测项目64万元磋商</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 全国公共资源交易平台（广西·柳州）</span>
+        </div>
+        <div class="news-abstract">广西科文招标有限公司发布柳州市秋冬季大气污染防治攻坚监测项目竞争性磋商公告，项目编号LZZC2026-C3-990918-KWZB，预算总金额64万元，分三个标段：柳城县、融安县、柳南区21.7万元，鹿寨县、鱼峰区（含阳和工业新区）、柳东新区、城中区21.3万元，融水县、三江县、柳北区、北部生态新区、柳江区21万元，合同履约期4个月，响应文件提交截止2026年12月8日9时20分，三个标段均专门面向中小企业采购。内容为委托第三方对涉气排放企业开展颗粒物、二氧化硫、氮氧化物、VOCs等监督性监测。安防落点在于企业排放口视频监控与工况参数联动、监测数据防篡改与视频取证。建议以“监测＋视频取证”组合方案参与，提高数据可信度竞争力。</div>
+        <a href="https://ggzy.jgswj.gxzf.gov.cn/lzggzy/projectDetails.html?categorynum=001002008001&infoid=760e2fe2-72a9-47ef-b984-79fb93a03c95" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">桂西北治旱龙江河谷灌区水锤监测系统2033.71万元招标</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 全国公共资源交易平台（广西）</span>
+        </div>
+        <div class="news-abstract">桂西北治旱龙江河谷灌区工程水锤监测及智能分析诊断系统项目公开招标，预算2033.71万元，是本周广西水利信息化领域金额最大的单体标包。项目针对长距离、高扬程输水管道的水锤（水击）风险，需构建压力、流量、阀位等多参量在线监测网络和智能分析诊断平台，实现爆管预警、阀件异常识别与调度决策支持，直接关系灌区数十万亩灌溉供水安全。安防落点集中在泵站与阀室无人值守、管道沿线视频巡检、周界防护以及SCADA与视频联动。建议以“传感＋边缘计算＋诊断平台”整体方案切入，强调水锤波传播模型的算法积累与本地化调试能力，并把泵站视频、门禁纳入同一张运维网，做成水利行业可复制标杆。</div>
+        <a href="http://ggzy.jgswj.gxzf.gov.cn/gxggzy/projectDetails.html?categorynum=001001002006&infoid=9a4923de-beff-4c3e-bab0-c2bf8b64fa3b" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">崇左市森林防火阻隔系统进入监理招标，主体工程即将全面开工</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 全国公共资源交易平台（广西·崇左）</span>
+        </div>
+        <div class="news-abstract">崇左市林业局发布广西壮族自治区崇左市森林防火阻隔系统建设项目监理服务招标公告，监理服务期35个月，其中施工期（含施工准备期）11个月、缺陷责任期24个月，要求按公路工程施工监理规范设置一级监理机构。同期大新县、宁明县、龙州县三个标段陆续发布招标控制价公告，项目编号包括E4514002886003655、E4514002886003652等，说明崇左市森林防火阻隔系统已进入全面开工前最后阶段。安防落点在于林火阻隔带沿线的视频监控、瞭望塔、进山卡口和森林火险因子监测站。建议按“县标段＋市级平台”两层架构提前介入设计，绑定崇左市林业局森林防火指挥系统，避免只做土建配套。</div>
+        <a href="http://ggzy.jgswj.gxzf.gov.cn/czggzy/projectDetails.html?categorynum=001001005001&infoid=82df6b9f-3f60-4966-9c95-283b95c7025c" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西气象通信系统CTS3.0备份系统硬件购置312.082万元招标</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 中央政府采购网</span>
+        </div>
+        <div class="news-abstract">广西壮族自治区气象信息中心（广西壮族自治区气象档案馆）委托中央国家机关政府采购中心，就广西气象通信系统CTS3.0备份系统硬件购置采购项目公开招标，项目编号GC-HGX261391，预算金额及最高限价均为312.082万元，采购需求为全闪存储集群、机架式服务器、网络交换机，合同签订后30天内交货，投标截止及开标时间为2026年12月16日9时，通过国e采系统网上投标。该项目是气象通信系统容灾备份能力建设，直接关系全区气象观测数据传输的连续性。安防与IT基础设施落点在于机房机柜、UPS与精密空调配套、动环监控、机房视频与门禁，以及存储双活链路。建议联合存储原厂以整体容灾方案投标，并顺势承接气象大厦机房改造。</div>
+        <a href="https://www.zycg.gov.cn/freecms/site/zygjjgzfcgzx/ggxx/info/2026/b83a7a66-85c1-469b-8d2c-48315aff70f7.html?id=73b50754-e7e1-11f1-9615-fa163ee0ead6" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="divider"></div>
+    本简报由海康威视广西区域行业经理整理<br>
+    数据来源：各级政府官网、行业媒体、政府采购平台<br>
+    仅供内部参考，不构成投资或项目决策依据
+  </div>
+
+  <div class="nav-bottom">
+    <a href="#top">↑ 顶部</a>
+    <a href="https://raymixuan.github.io/page/briefing-dichan-1123-1129.html">地产</a>
+    <a href="https://raymixuan.github.io/page/briefing-dianli-1123-1129.html">电力</a>
+    <a href="https://raymixuan.github.io/page/briefing-jiaoyu-1123-1129.html">教育</a>
+    <a href="https://raymixuan.github.io/page/briefing-gongan-1123-1129.html">公安</a>
+  </div>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+  a.addEventListener('click', function(e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+// 标记当前激活的底部导航
+var currentPage = location.pathname.split('/').pop();
+document.querySelectorAll('.nav-bottom a').forEach(function(a) {
+  var href = a.getAttribute('href');
+  if (href.indexOf(currentPage) !== -1 && href !== '#top') {
+    a.classList.add('active');
+  }
+});
+</script>
+</body>
+</html>
