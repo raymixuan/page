@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#1a56db">
+<title>智慧商贸 · 广西行业双周简报 | 2026.11.23-11.29</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+    background: #f5f7fa;
+    color: #1a1a2e;
+    line-height: 1.6;
+    font-size: 15px;
+    -webkit-font-smoothing: antialiased;
+    padding-bottom: 60px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1a56db 0%, #3b82f6 50%, #60a5fa 100%);
+    color: #fff;
+    padding: 28px 20px 32px;
+    position: relative;
+    overflow: hidden;
+  }
+  .header::before {
+    content: '';
+    position: absolute;
+    top: -50%; right: -20%;
+    width: 300px; height: 300px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 50%;
+  }
+  .header::after {
+    content: '';
+    position: absolute;
+    bottom: -30%; left: -10%;
+    width: 200px; height: 200px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 50%;
+  }
+  .header .tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+    position: relative;
+    z-index: 1;
+  }
+  .header h1 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    position: relative;
+    z-index: 1;
+  }
+  .header .date {
+    font-size: 13px;
+    opacity: 0.85;
+    position: relative;
+    z-index: 1;
+  }
+  .header .source {
+    font-size: 12px;
+    opacity: 0.7;
+    margin-top: 8px;
+    position: relative;
+    z-index: 1;
+  }
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 14px;
+  }
+  .summary-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 18px;
+    margin-top: -16px;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 4px 20px rgba(26, 86, 219, 0.1);
+    margin-bottom: 20px;
+  }
+  .summary-card h2 {
+    font-size: 16px;
+    color: #1a56db;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .summary-card h2::before {
+    content: '';
+    width: 4px;
+    height: 16px;
+    background: linear-gradient(180deg, #1a56db, #60a5fa);
+    border-radius: 2px;
+  }
+  .summary-card p {
+    font-size: 14px;
+    color: #374151;
+    line-height: 1.75;
+    text-align: justify;
+  }
+  .news-list {
+    padding-bottom: 10px;
+  }
+  .news-item {
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  }
+  .news-item:active { transform: scale(0.98); transition: transform 0.1s; }
+  .news-item .news-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1a1a2e;
+    line-height: 1.5;
+    margin-bottom: 8px;
+  }
+  .news-item .news-meta {
+    display: flex;
+    gap: 12px;
+    font-size: 12px;
+    color: #9ca3af;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+  }
+  .news-item .news-meta .date-tag { color: #6b7280; }
+  .news-item .news-meta .source-tag { color: #1a56db; }
+  .news-item .news-abstract {
+    font-size: 13.5px;
+    color: #4b5563;
+    line-height: 1.7;
+    margin-bottom: 10px;
+  }
+  .news-item .news-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12.5px;
+    color: #3b82f6;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .news-item .news-link::after { content: '\2192'; font-size: 11px; }
+  .section-title {
+    font-size: 14px;
+    color: #6b7280;
+    font-weight: 600;
+    padding: 10px 4px 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .section-title .count {
+    background: #e0ecff;
+    color: #1a56db;
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-weight: 500;
+  }
+  .footer {
+    text-align: center;
+    padding: 20px 14px 30px;
+    font-size: 11px;
+    color: #9ca3af;
+    line-height: 1.8;
+  }
+  .footer .divider {
+    width: 40px;
+    height: 2px;
+    background: #e5e7eb;
+    margin: 0 auto 12px;
+    border-radius: 1px;
+  }
+  .nav-bottom {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(20px);
+    border-top: 1px solid #e5e7eb;
+    padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+    display: flex;
+    justify-content: space-around;
+    z-index: 100;
+  }
+  .nav-bottom a {
+    flex: 1;
+    text-align: center;
+    font-size: 11px;
+    color: #6b7280;
+    text-decoration: none;
+    padding: 4px 2px;
+  }
+  .nav-bottom a.active { color: #1a56db; font-weight: 600; }
+  @media (min-width: 600px) {
+    .nav-bottom { display: none; }
+    body { padding-bottom: 0; }
+  }
+</style>
+</head>
+<body id="top">
+  <div class="header">
+    <span class="tag">广西区域 · 双周简报</span>
+    <h1>智慧商贸行业要闻</h1>
+    <div class="date">2026年11月23日 — 11月29日</div>
+    <div class="source">海康威视广西行业经理视角 · 聚焦安防智能化机会</div>
+  </div>
+
+  <div class="container">
+    <div class="summary-card">
+      <h2>本期概览</h2>
+      <p>本期智慧商贸主线是资金、平台、口岸三线并进。最重的一条是南宁市商务局11月24日公示的现代商贸流通体系试点第一阶段验收结果，13个项目进入资金拨付环节，其中顺丰南宁货运枢纽物流分拨中心1500万元、吉祥中通智能分拣设备升级1342.67万元、药大智慧医药物流中心770.12万元，说明试点已从立项走到验收付款，后续批次的分拣线视觉、仓储监控、月台管理配套会跟着走。第二条重线是南宁人工智能低空物流应用中心一期，260亩、建筑面积8.9万平方米、估算价3.33亿元，预计2027年1月招标。政策面上自治区11月27日印发城市更新十五五规划，明确建350个一刻钟便民生活圈、发展无人数字终端、鼓励建智慧物业平台，给存量商业设施改造开了口子。口岸侧龙邦口岸3亿元跨境数字供应链工程进入招标计划、南宁综保区二期跨境电商监管中心投运、友谊关智慧口岸进入无人车实车实货测试，同步拉动卡口、查验、监控、围网需求。判断12月是参数植入和分包对接的窗口期，重点盯南宁商务局后续批次资金与2027年1月低空物流中心招标。</p>
+    </div>
+
+    <div class="section-title">
+      <span>📰 新闻速览</span>
+      <span class="count">11条</span>
+    </div>
+
+    <div class="news-list">
+            <div class="news-item">
+        <div class="news-title">友谊关智慧口岸完成第49次无人车测试 中方段跑通实车实货</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-29</span>
+          <span class="source-tag">📍 广西新闻网</span>
+        </div>
+        <div class="news-abstract">友谊关智慧口岸11月29日完成第49次无人驾驶运输车测试，中方段已跑通实车实货，越方一侧预计2027年10月建成，全线投用后南宁至河内可实现24小时直达，日通行能力可达4000多辆次。友谊关智慧口岸规划用地247亩、总投资10.62亿元，卡口通关时间从2至3分钟压缩到30秒内。项目自2020年7月启动快捷通关试点、2023年7月升级2.0版，2026年1月1日起对越南籍司乘实施备案刷脸通行，截至10月31日出入境车辆超100万辆次、同比增长18.5%。安防落点覆盖无人车通道的激光雷达与视频融合感知、卡口自动验放与车牌集装箱号识别、场区周界与电子围栏、指挥中心可视化调度。建议对接凭祥市和友谊关口岸管委会，抓越方建成前的系统联调与扩容窗口。</div>
+        <a href="http://news.gxnews.com.cn/staticpages/20261129/newgx6b0b82fc-22021194.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">龙邦口岸跨境数字供应链工程3亿元进入招标计划</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 采招网</span>
+        </div>
+        <div class="news-abstract">龙邦口岸沿边产业开放综合基础设施及跨境数字供应链工程11月27日发布招标计划，估算总投资约3亿元，建设内容包括海关智能通关系统、查验称重及地磅、充电桩70座，总建筑面积76331平方米，其中跨境电商基地23177平方米，冷链仓库用地38.68亩，预计2027年1月启动招标。龙邦口岸是广西对接越南的重要陆路通道，项目一次性把通关、查验、仓储、充电打包，属于典型的口岸加园区复合标的。安防落点覆盖口岸限定区域围网与周界、出入境卡口车牌人脸识别、查验场地视频与X光机联动、冷链库温湿度与门禁、充电站消防与视频监控、园区集控中心。建议尽早对接百色市和靖西市口岸主管部门及平台公司，从设计阶段介入，争取把智能通关与园区安防合并成一个包。</div>
+        <a href="https://m.bidcenter.com.cn/news-1-456300324.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">浦北陈皮产业溯源平台启用 区块链一物一码覆盖16家企业</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 钦州发布</span>
+        </div>
+        <div class="news-abstract">浦北陈皮产业溯源平台11月27日正式启用，采用区块链一物一码技术，首批16家企业通过认证，同步启用浦北陈皮智能公共仓。浦北大红柑种植面积超19万亩，2025年干果皮产量1.6万吨，全产业链产值突破80亿元，带动2万余户10万余人从业。溯源平台上线意味着从种植、加工、仓储到流通全环节要落地数据采集，安防与物联网落点包括公共仓温湿度与虫害监测、仓内视频与出入库门禁、加工车间环境与人员管理、包装线赋码与视觉复核以及对接监管部门的溯源数据接口。建议对接浦北县农业农村局和陈皮产业协会，抓智能公共仓二期扩容与乡镇初加工点标准化改造，用环境监测加视频加赋码的组合方案切入，重点提仓储环境数据与视频联动参数。</div>
+        <a href="http://m.toutiao.com/group/7712888069401231898/" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">中国—东盟商品汇聚中心汇集6000余种商品 凭祥冷链15秒通关</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 人民日报</span>
+        </div>
+        <div class="news-abstract">人民日报11月27日刊发《好物双向走 产业合作深》，报道凭祥友谊关口岸冷链通关最快15秒放行，中国—东盟商品汇聚中心已汇集6000余种东盟商品，防城港北部湾国际生鲜冷链园区实现榴莲零下45摄氏度速冻、零下18摄氏度运输，入驻企业金榜耀海去年销售额突破1亿元。前三季度广西对东盟进出口3270.9亿元、同比增长5.1%，东盟连续26年保持广西第一大贸易伙伴。冷链与口岸场景的安防落点包括冷库温度与门禁联动、装卸月台视频与车辆调度、口岸查验通道快速验放设备、商品溯源与仓储管理系统对接。建议对接凭祥产业园、中国—东盟商品汇聚中心运营方和防城港冷链园区业主，抓冷链二期扩建与汇聚中心数字化升级，用冷链环境监测加月台视频加溯源方案切入。</div>
+        <a href="http://cpc.people.com.cn/n1/2026/1127/c64387-40841323.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">忻城县5座乡镇农贸市场提升改造EPC招标 概算2463.14万元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-26</span>
+          <span class="source-tag">📍 广西公共资源交易平台</span>
+        </div>
+        <div class="news-abstract">忻城县乡镇农贸市场提升改造工程（EPC）11月26日发布招标公告，概算2463.14万元，覆盖古蓬镇、大塘镇、红渡镇3个乡镇共5座农贸市场，用地10800.20平方米折16.20亩，其中大塘镇街上市场4062.81平方米、大塘镇工商所旁市场2858.16平方米为拆除重建，红渡镇红渡街市场一、二各1800平方米为提升改造，古蓬镇猪仔行市场279.23平方米，工期365天，招标人为广西欣旺资产运营有限公司。农贸市场改造的标准配置含视频监控全覆盖、食品安全快检室、溯源电子秤与交易数据采集、消防联动、人流统计与信息发布屏。建议走EPC总包的弱电分包，在方案阶段植入监控加溯源秤加快检加消防的四合一清单，重点对接广西欣旺资产运营有限公司和设计牵头方，把溯源秤数据接口写进技术要求。</div>
+        <a href="http://ggzy.jgswj.gxzf.gov.cn/gxggzy/projectDetails.html?categorynum=001001001001&infoid=937dd13a-f103-4a03-942c-3f4939946e63" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">南宁国际会展中心智能寄存柜招募联营 8个点位3年合作期</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 南宁国际会展中心</span>
+        </div>
+        <div class="news-abstract">南宁国际会展中心11月25日发布智能寄存柜联营合作服务商招募公告，在A区负一层商业中心、B1、B2、D2、D4展厅、D区游客中心、E区4.1号门和4.2号门共8个点位布放智能寄存柜，合作期3年，存量柜体8组，采用联营分成模式，报名时间为11月26日至11月30日。会展中心年承接东博会等大型展会，人流高峰集中、安检与寄存压力大，智能寄存柜自带人脸或扫码身份核验、柜内视频监控、异常开启报警、后台数据看板等能力，可与场馆现有安防平台和客流统计打通。建议不要只盯柜体硬件，从寄存加安检加客流一体化切入，对接会展中心运营部与安保部，抓11月30日报名截止前的方案沟通窗口，用柜体自带摄像与平台对接做差异化，并留意后续展厅改造的监控补点。</div>
+        <a href="https://www.nicec.cn/html/2026/qtgg_1125/4412.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">南宁人工智能低空物流应用中心一期招标计划 估算3.33亿元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 广西公共资源交易平台</span>
+        </div>
+        <div class="news-abstract">南宁人工智能低空物流应用中心（一期）工程11月25日公布招标计划，招标人为广西交投低空物流有限公司，一期用地260亩，总建筑面积约8.9万平方米，其中高速智运平台约2.8万平方米含运营中心、裙房、人防地下室，高速干线物流运营中心约6.1万平方米含零担综合仓、电商仓、跨境集拼仓、宿舍楼，合同估算价约33334.50万元，预计2027年1月招标。这是广西首个以低空物流为主题的综合性枢纽，园区侧必然配套周界防护、出入口车牌与人脸门禁、库区视频与AI行为分析、无人机起降点监控与空域感知、消防烟感联动、园区指挥中心大屏。建议提前接触广西交投低空物流有限公司，在2027年1月招标前完成技术交流与参数建议，重点打低空加地面一体化的园区安防架构。</div>
+        <a href="http://ggzy.jgswj.gxzf.gov.cn/nnggzy/projectDetails.html?categorynum=001001001006&infoid=cc423a9d-3bfb-4b12-b342-8b3622a4d9e9" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">南宁商贸流通试点第一阶段验收公示 13个项目拟获拨付资金</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 南宁市商务局</span>
+        </div>
+        <div class="news-abstract">南宁市商务局11月24日公示现代商贸流通体系试点建设项目第一阶段验收结果及拟拨付资金，13个项目通过验收进入资金拨付环节。其中广西顺丰南宁货运枢纽物流分拨中心拟获1500万元，广西吉祥中通智能分拣设备升级改造1342.67万元，广西药大智慧医药物流中心770.12万元，邕之泰冷链物流基地391.86万元，梦之岛水晶城百货147.57万元。这批项目已建成待复核，安防落点集中在分拨中心月台与库区的视频监控与AI越界识别、自动分拣线视觉读码、冷链库温湿度与门禁联动、医药仓储电子监管码与阴凉库环境监测。建议走业主运营提升与技改预算，直接对接顺丰、中通、药大三家在邕运营主体，抓验收整改补建与二期扩容节点，用分拣线视觉加库区周界加冷链环境打包提参数。</div>
+        <a href="https://nnsw.nanning.gov.cn/tzgg/t6773867.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">钦州港口岸获评中西部首个国际卫生港口 智慧湾系统提效25%</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 央视财经</span>
+        </div>
+        <div class="news-abstract">钦州港口岸近日获评中西部地区首个国际卫生港口，评审中钦州创新打造西部沿海首个智慧湾智能监控指挥调度系统，打通海关、港口、海事、船方数据，集疏运效率提升25%，同步推行智慧电讯检疫实现7乘24小时不间断作业，船舶靠泊等待时间缩减30%以上，单船平均节约超10小时。这套系统的核心是把视频监控、船舶动态、货物信息、人员进出整合到一个指挥调度平台，安防落点包括码头前沿高清视频与AI行为识别、船岸界面人员与车辆管控、检疫通道红外测温与健康申报核验、指挥中心大屏与联动处置。建议对接钦州港片区管委会和北部湾港钦州码头公司，抓国际卫生港口后续常态化能力补强与扩面，用口岸视频加检疫加指挥调度的一体化方案切入。</div>
+        <a href="http://m.toutiao.com/group/7711541030437061170/" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">南宁综合保税区二期跨境电商监管中心投运 首单直发东盟</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-23</span>
+          <span class="source-tag">📍 南宁市人民政府门户网站</span>
+        </div>
+        <div class="news-abstract">南宁综合保税区（二期）跨境电商监管中心11月19日正式投入运营并完成首单跨境电商出口业务，由南宁交投集团下属产城集团投资建设，配套标准化专业查验场地和智能化通关监管设备，覆盖跨境电商货物查验、监管、转关、集散全链条。首单货物经海关查验后转运南宁吴圩国际机场空运直发东盟，实现外地集货、园区查验、空港出海的闭环，全程物流信息溯源可查、动态可监控。安防落点包括查验区高清视频与作业录像存证、卡口车牌与集装箱号识别、围网周界报警、监管场所门禁与人员定位、通关数据与视频联动追溯。建议对接南宁交投产城集团和邕州海关，抓二期后续智能化补建与三期规划，用视频加卡口加围网加数据追溯的一体化方案提参数。</div>
+        <a href="https://www.nanning.gov.cn/zt/rdzt/kdgsp/dwkfzx/t6772162.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">昭平县京东云仓投运 系京东物流广西首个智慧云仓</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-23</span>
+          <span class="source-tag">📍 贺州日报</span>
+        </div>
+        <div class="news-abstract">昭平县京东云仓11月投入运营，是京东物流在广西布局的首个智慧云仓，厂房面积1500平方米，由中航集团帮扶援建、将军峰集团建设运营，已吸引17家县域企业入驻、6家快递公司签约，日处理单品订单能力达10000单，中航采购平台2026年度订单7.68万单、金额3922万元、20.64万件，发货成本下降10%以上。云仓的安防需求集中在库区视频监控与拣货路径AI分析、出入口门禁与月台车辆管理、消防烟感与喷淋联动、包裹扫码与出库复核以及对接京东WMS的数据接口。建议对接将军峰集团和昭平县电商主管部门，从县域云仓标准化安防包切入，重点解决多企业共用仓的分区权限与视频存证，同时留意中航集团帮扶资金后续批次的同类项目。</div>
+        <a href="https://m.weibo.cn/detail/5368347376223920" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="divider"></div>
+    本简报由海康威视广西区域行业经理整理<br>
+    数据来源：各级政府官网、行业媒体、政府采购平台<br>
+    仅供内部参考，不构成投资或项目决策依据
+  </div>
+
+  <div class="nav-bottom">
+    <a href="#top">↑ 顶部</a>
+    <a href="https://raymixuan.github.io/page/briefing-dichan-1123-1129.html">地产</a>
+    <a href="https://raymixuan.github.io/page/briefing-dianli-1123-1129.html">电力</a>
+    <a href="https://raymixuan.github.io/page/briefing-jiaoyu-1123-1129.html">教育</a>
+    <a href="https://raymixuan.github.io/page/briefing-gongan-1123-1129.html">公安</a>
+  </div>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+  a.addEventListener('click', function(e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+// 标记当前激活的底部导航
+var currentPage = location.pathname.split('/').pop();
+document.querySelectorAll('.nav-bottom a').forEach(function(a) {
+  var href = a.getAttribute('href');
+  if (href.indexOf(currentPage) !== -1 && href !== '#top') {
+    a.classList.add('active');
+  }
+});
+</script>
+</body>
+</html>
