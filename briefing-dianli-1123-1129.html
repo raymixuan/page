@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#1a56db">
+<title>电力央企 · 广西行业双周简报 | 2026.11.23-11.29</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+    background: #f5f7fa;
+    color: #1a1a2e;
+    line-height: 1.6;
+    font-size: 15px;
+    -webkit-font-smoothing: antialiased;
+    padding-bottom: 60px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1a56db 0%, #3b82f6 50%, #60a5fa 100%);
+    color: #fff;
+    padding: 28px 20px 32px;
+    position: relative;
+    overflow: hidden;
+  }
+  .header::before {
+    content: '';
+    position: absolute;
+    top: -50%; right: -20%;
+    width: 300px; height: 300px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 50%;
+  }
+  .header::after {
+    content: '';
+    position: absolute;
+    bottom: -30%; left: -10%;
+    width: 200px; height: 200px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 50%;
+  }
+  .header .tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+    position: relative;
+    z-index: 1;
+  }
+  .header h1 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    position: relative;
+    z-index: 1;
+  }
+  .header .date {
+    font-size: 13px;
+    opacity: 0.85;
+    position: relative;
+    z-index: 1;
+  }
+  .header .source {
+    font-size: 12px;
+    opacity: 0.7;
+    margin-top: 8px;
+    position: relative;
+    z-index: 1;
+  }
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 14px;
+  }
+  .summary-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 18px;
+    margin-top: -16px;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 4px 20px rgba(26, 86, 219, 0.1);
+    margin-bottom: 20px;
+  }
+  .summary-card h2 {
+    font-size: 16px;
+    color: #1a56db;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .summary-card h2::before {
+    content: '';
+    width: 4px;
+    height: 16px;
+    background: linear-gradient(180deg, #1a56db, #60a5fa);
+    border-radius: 2px;
+  }
+  .summary-card p {
+    font-size: 14px;
+    color: #374151;
+    line-height: 1.75;
+    text-align: justify;
+  }
+  .news-list {
+    padding-bottom: 10px;
+  }
+  .news-item {
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  }
+  .news-item:active { transform: scale(0.98); transition: transform 0.1s; }
+  .news-item .news-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1a1a2e;
+    line-height: 1.5;
+    margin-bottom: 8px;
+  }
+  .news-item .news-meta {
+    display: flex;
+    gap: 12px;
+    font-size: 12px;
+    color: #9ca3af;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+  }
+  .news-item .news-meta .date-tag { color: #6b7280; }
+  .news-item .news-meta .source-tag { color: #1a56db; }
+  .news-item .news-abstract {
+    font-size: 13.5px;
+    color: #4b5563;
+    line-height: 1.7;
+    margin-bottom: 10px;
+  }
+  .news-item .news-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12.5px;
+    color: #3b82f6;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .news-item .news-link::after { content: '\2192'; font-size: 11px; }
+  .section-title {
+    font-size: 14px;
+    color: #6b7280;
+    font-weight: 600;
+    padding: 10px 4px 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .section-title .count {
+    background: #e0ecff;
+    color: #1a56db;
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-weight: 500;
+  }
+  .footer {
+    text-align: center;
+    padding: 20px 14px 30px;
+    font-size: 11px;
+    color: #9ca3af;
+    line-height: 1.8;
+  }
+  .footer .divider {
+    width: 40px;
+    height: 2px;
+    background: #e5e7eb;
+    margin: 0 auto 12px;
+    border-radius: 1px;
+  }
+  .nav-bottom {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(20px);
+    border-top: 1px solid #e5e7eb;
+    padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+    display: flex;
+    justify-content: space-around;
+    z-index: 100;
+  }
+  .nav-bottom a {
+    flex: 1;
+    text-align: center;
+    font-size: 11px;
+    color: #6b7280;
+    text-decoration: none;
+    padding: 4px 2px;
+  }
+  .nav-bottom a.active { color: #1a56db; font-weight: 600; }
+  @media (min-width: 600px) {
+    .nav-bottom { display: none; }
+    body { padding-bottom: 0; }
+  }
+</style>
+</head>
+<body id="top">
+  <div class="header">
+    <span class="tag">广西区域 · 双周简报</span>
+    <h1>电力央企行业要闻</h1>
+    <div class="date">2026年11月23日 — 11月29日</div>
+    <div class="source">海康威视广西行业经理视角 · 聚焦安防智能化机会</div>
+  </div>
+
+  <div class="container">
+    <div class="summary-card">
+      <h2>本期概览</h2>
+      <p>本期电力央企板块是抽蓄集群、配网数智化、新能源并网三线共振。最重的一条是11月24日广西日报刊发的抽水蓄能电站群三本账，九座抽蓄装机1140万千瓦、总投资超700亿元；南宁抽蓄2025年12月29日全面投产，截至2026年10月底累计启动2036次、发电6.218亿千瓦时、综合效率81.14%；钦州抽蓄1500多名建设者在70多个工作面作业。第二条是11月26日桂林抽蓄下水库工程中标候选人公示，中国水利水电第十六工程局报价6.79亿元，标志桂北抽蓄进入主体土建高峰。第三条是配网数智化，钦州新区供电局11月25日完成无人机固定机巢安装调试，涠洲岛已布8座全自动机巢、60余条航线、累计巡飞5560小时2750公里；11月23日自治区政府网披露广西电网投入1.66亿元开展409个主配网防涝改造。柳梧铁路盘石牵引站110千伏外供工程5501万元投运，是可复制的无人值守样板。判断12月抽蓄机电安装、二次系统、消防与工业视频，以及配网机巢与终端都可提前锁标段。</p>
+    </div>
+
+    <div class="section-title">
+      <span>📰 新闻速览</span>
+      <span class="count">12条</span>
+    </div>
+
+    <div class="news-list">
+            <div class="news-item">
+        <div class="news-title">黔电送粤500千伏施贤线抗冰加固改造提前完工</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 新华网广西频道</span>
+        </div>
+        <div class="news-abstract">南方电网超高压输电公司11月26日宣布，历经3年建设的西电东送北通道500千伏施贤线抗冰加固改造工程提前4天完工。该线路2008年7月投运，是黔电送粤骨干线路，同时保障桂北、贵州黎平等地区供电。工程涉及40余公里输电线路，累计新建杆塔105基、加固杆塔6基，线路设计覆冰厚度由15毫米提升至30至40毫米，极端重冰区按60毫米验算，设防标准达南方电网所辖线路最高水平；同时在广西桂林、贵州黎平两座变电站各新增一套直流融冰装置，桂林站容量为上下25千伏、250兆瓦。施工中应用重载无人机、履带运输车转运物资，推行机械化智能化施工。安防落点包括线路在线监测与覆冰预警、杆塔倾斜与微气象监测、变电站融冰装置监控、无人机巡检。建议对接南方电网超高压输电公司项目中心，抓线路在线监测装置与融冰站监控的补装。</div>
+        <a href="http://gx.news.cn/20261127/e838fc8605ae4a6fb814801792a42736/c.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">钦州抽水蓄能电站工程信息化建设研究中标 金额386万元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 广西招标网</span>
+        </div>
+        <div class="news-abstract">广西钦州抽水蓄能电站工程信息化建设研究的第三方机构采购11月27日公布中标结果，中标金额386万元，中标供应商为中国能源建设集团广西电力设计研究院有限公司。该项目是抽蓄电站建设期信息化的顶层设计，通常涵盖智慧工地、进度与质量管理、安全监测、视频监控与人员定位、BIM与数字孪生以及投产后的集控与运维系统规划。钦州抽蓄目前有1500多名建设者在70多个工作面同时作业，投产后将促进沿海核电、陆上风电、光伏和海上风电消纳。信息化研究成果落地后，智慧工地与工业视频、人员定位、塔吊与边坡监测等会成为具体采购包。建议跟进中标单位中能建广西院的方案进度，在其信息化总体架构下争取视频监控、人员定位、智慧工地终端等分包，同时与业主安环部建立技术交流。</div>
+        <a href="https://gx.bidcenter.com.cn/zhaobiao/zbkeyw-29341-450700-4-100.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">三峡能源天峨交连岭风电场二期150兆瓦全容量并网</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-26</span>
+          <span class="source-tag">📍 中国三峡集团</span>
+        </div>
+        <div class="news-abstract">三峡能源广西天峨交连岭风电场二期工程11月24日实现全容量并网发电，位于河池市天峨县向阳镇和下老乡境内，总装机150兆瓦，安装4台6.25兆瓦和25台5.0兆瓦风电机组，新建一座220千伏升压站，同步配套储能设施，采用风电加储能协同运行模式，与一期共用送出线路。全容量并网后预计年上网电量2.96亿千瓦时，相当于年节约标准煤约9.24万吨、减少二氧化碳排放约25.16万吨。高山风电场的安防与智能化落点包括风机塔筒与箱变视频监控、升压站周界与门禁、风机消防与振动监测、无人机自动巡检机巢以及场站远程集控。建议对接三峡能源广西分公司和升压站EPC，抓后续场站的无人值守改造与机巢布点，同时留意配套储能站的消防与视频需求。</div>
+        <a href="http://m.toutiao.com/group/7712405623014539818/" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">桂林抽水蓄能电站下水库工程中标候选人公示 报价6.79亿元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-26</span>
+          <span class="source-tag">📍 企查查企业公告</span>
+        </div>
+        <div class="news-abstract">广西龙胜源胜水力发电有限公司11月26日公示桂林抽水蓄能电站下水库工程中标候选人，第一候选人为中国水利水电第十六工程局有限公司，投标报价678977779.8元约6.79亿元。桂林抽蓄位于龙胜各族自治县，此前上水库工程、输水发电系统工程已陆续招标，机组及其附属设备采购也于11月5日发布答疑纪要，安全监测标由国电南瑞以1797.78万元中标。下水库开工后，项目将全面进入主体土建与机电安装并行阶段。安防与智能化落点包括施工期营地与作业面视频监控、隧洞人员定位与门禁、大坝安全监测与边坡位移监测、施工用电与消防监控以及后续电站的集控与工业视频。建议对接广西龙胜源胜水力发电有限公司和水电十六局，从施工期安全监控包切入，再向电站永久安防延伸。</div>
+        <a href="https://www.qcc.com/ctenderlist/2f037abe7e5e9610e96b6adc353f7417" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">钦州新区供电局完成无人机固定机巢安装调试</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 金台资讯</span>
+        </div>
+        <div class="news-abstract">南方电网广西钦州新区供电局近日在黄屋屯供电所、大寺供电所完成无人机固定机巢安装调试，标志该区域配网巡检进入无人化、智能化、常态化阶段。机巢集自动起降、智能充电、数据传输、远程控制于一体，依托机巡云盘系统实现一键起飞、自主巡检、自动返航、实时回传闭环；工作人员在系统下达指令后，无人机即按预设航线对配电线路、杆塔、台区开展精细化巡检，缺陷照片与预警信息同步推送至供电所，形成指令下达、自主巡检、数据回传、研判处置的链条。该局下一步将构建机巢加网格加平台的立体巡检体系。建议直接对接钦州新区供电局，机巢本身涉及通信、供电、防雷、视频监控与平台对接，可作为机巢加边缘算力加平台的整体方案切入点并向其他供电局复制。</div>
+        <a href="http://m.toutiao.com/group/7712018070067233299/" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西抽水蓄能电站群三本账 九座电站装机1140万千瓦</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 新华网广西频道/广西日报</span>
+        </div>
+        <div class="news-abstract">广西日报11月24日刊发《藏水于山 蓄绿于网——广西抽水蓄能电站群的三本账》，披露广西九座抽水蓄能电站装机容量达1140万千瓦、总投资超700亿元。南宁抽水蓄能电站2025年12月29日全面投产，实现广西抽蓄零的突破，截至2026年10月底机组累计启动2036次、总发电量6.218亿千瓦时、总抽水电量7.823亿千瓦时、综合效率81.14%；玉林抽蓄总投资83.6亿元、拉动上下游超180亿元、投产后年创税1亿元；钦州抽蓄1500多名建设者在70多个工作面作业。抽蓄站安防落点包括上下水库周界与水域监控、地下厂房门禁与人员定位、大坝安全监测、消防与气体探测、集控中心大屏。建议按一站一策对接南网储能和各项目业主，抓机电安装期的工业视频与门禁配套。</div>
+        <a href="http://gx.news.cn/20261124/30c234e5a87d4632b7b6319803fe4d91/c.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">涠洲岛跨海联网数智能源融合入选国家能源局典型案例</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 经济参考网</span>
+        </div>
+        <div class="news-abstract">南方电网广西电网公司跨海电力互通数智能源融合案例近日入选国家能源局现代化用电营商环境三个一批建设典型案例。今年3月北部湾首个220千伏跨海联网工程投运后，涠洲岛供电能力从3.5万千瓦升至16.1万千瓦、提升4倍，平均停电时间同比下降89.4%，10千伏配网故障隔离自愈控制在10秒以内。岛内近20公里电缆下地，6座智能环网开关站、74个台区完成智能化改造，10千伏双环网具备自愈能力；配套4.61兆瓦分布式光伏与19.2兆瓦时储能，累计发电1910万千瓦时、碳减排超4.3万吨。全岛布8座全自动无人机机巢、60余条航线，累计巡飞5560小时2750公里、处理隐患3673个，并建成输变配一体化三维数字孪生平台和海缆高精度预警系统。建议对接北海供电局，抓机巢扩面、海缆预警和数字孪生平台的三期建设。</div>
+        <a href="http://m.toutiao.com/group/7711589750548726326/" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">武鸣太平风电场100兆瓦全容量并网 风光水储多能互补成型</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 新华网</span>
+        </div>
+        <div class="news-abstract">新华网11月24日报道，位于南宁市武鸣区太平镇的太平风电场16台风机沿山脊排开，总装机100兆瓦、单机6.25兆瓦，于今年11月实现全容量并网发电，由广西南宁陆海新能源投资有限公司开发，总投资6.5亿元，理论年发电量2.1亿千瓦时，投产后预计年产值6000万元、年贡献税收超400万元。武鸣区正构建风光水储多能互补体系：南宁抽水蓄能电站总装机120万千瓦、年均消纳清洁能源25亿千瓦时；双桥镇伏林村的钠离子电池储能电站是全国首个大容量钠离子化学储能电站，规模50兆瓦时、能量转换效率超92%。截至2025年底武鸣区已并网新能源装机165万千瓦。风电场安防落点包括风机与箱变视频、升压站周界门禁、消防与振动监测、无人机巡检。建议对接陆海新能源与武鸣区发改局，抓风光水储各站的集中监控与运维平台。</div>
+        <a href="https://www.gx.news.cn/20261124/8b3bf1548c6f417f8a4cd36ae12302b9/c.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">500千伏珠龙甲线龙美甲线竣工验收 玉林龙景站主供电源就位</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-23</span>
+          <span class="source-tag">📍 南方电网广西电网</span>
+        </div>
+        <div class="news-abstract">500千伏珠龙甲线、龙美甲线近日完成竣工验收，投运后将作为玉林500千伏龙景站主供电源，补齐玉林南部500千伏网架短板。南方电网广西玉林供电局以空地一体模式协同开展无人机巡检、人工登塔、高空走线，验收效率较传统人工作业提升50%。龙景站投运后玉林南部将形成以500千伏为支撑的网架结构，配套的二次系统、通信、在线监测同步建设。安防与智能化落点包括变电站周界防护与电子围栏、主变与GIS室视频监控及红外测温、智能巡检机器人与无人机机巢、调度数据网与网络安全防护。建议对接玉林供电局基建与运检部门，抓龙景站投运后的智能巡检机器人、机巢与周界补点，同时留意玉林抽蓄接入带来的配套变电站扩建。</div>
+        <a href="https://m.weibo.cn/detail/5368492565730663" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">柳梧铁路盘石牵引站110千伏外部供电工程投运 投资5501万元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-23</span>
+          <span class="source-tag">📍 人民网广西频道</span>
+        </div>
+        <div class="news-abstract">11月14日21时13分，随着110千伏彩盘牵线充电三次正常，柳广铁路盘石牵引站110千伏外部供电工程正式投运，为自治区重大项目柳梧铁路广西段年内通车提供电力支撑。该工程由南方电网广西贵港供电局承担建设，总投资5501万元，新建110千伏线路47.4公里。柳梧铁路在贵港设桂平北站、平南北站，均为客货共用，配套110千伏盘石牵引站。牵引站属于铁路与电网的交界面，安防落点包括牵引站周界与门禁、主变与开关柜室视频监控及红外测温、接触网隔离开关监控以及铁路与电网两侧的调度数据互联。建议对接贵港供电局与柳梧铁路公司，抓沿线牵引站与配电所的无人值守改造，用周界加视频加环境监测的标准化包复制到其他牵引站。</div>
+        <a href="http://gx.people.com.cn/n2/2026/1123/c347802-41758054.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">35千伏横州市镇安镇龙站增容改造工程投运 惠及三个乡镇</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-23</span>
+          <span class="source-tag">📍 人民网广西频道</span>
+        </div>
+        <div class="news-abstract">11月14日，35千伏横州市镇安（镇龙）站增容改造工程完成全部投产试验正式投运，该站位于南宁横州市镇龙乡，是镇龙乡灾后电网补强的重点民生工程，由南方电网广西南宁供电局实施，工程全部试验一次性通过。改造后镇龙乡、校椅镇、云表镇等区域供电能力大幅提升，片区电网防范洪涝、地质灾害水平增强。项目背景是今年7月台风美莎克期间镇龙乡遭遇洪涝，电网设备受强烈冲击。灾后重建类变电站改造通常同步配套站内视频监控、周界报警、环境监测、消防报警与远程巡视终端。建议对接南宁供电局基建与配电管理部，抓灾后重建批次的变电站智能化配套，用小站标准化智能辅控方案切入，单站投资小但数量多、可批量复制。</div>
+        <a href="http://gx.people.com.cn/n2/2026/1123/c347802-41758688.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西投入1.66亿元改造岩溶内涝区电网 落地409个项目</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-23</span>
+          <span class="source-tag">📍 广西壮族自治区人民政府门户网站</span>
+        </div>
+        <div class="news-abstract">自治区政府门户网站11月23日转载广西日报报道，2025年至今南方电网广西电网公司共投入1.66亿元，对百色、河池、崇左等岩溶内涝区域开展409个主网、配网项目防涝改造，涉及各电压等级线路超490千米；其中百色网区完成投资6959.8万元、投产249个项目、抬高迁移变压器159台、新建改造线路250多千米。改造按躲、抬、分三字法实施，配套的神经系统同步迭代：线路开关加装配电自动化终端，故障段秒级定位自动隔离、非故障段分钟级转供复电；无人机及机巢按既定路线自动巡检，通过输电人工智能大模型大瓦特CV精准识别隐患；数据实时汇到百色供电局生产指挥中心，线路台区运行数据、流域雨情、卫星云图一屏汇聚。建议对接广西电网生产技术部与百色供电局，抓配电自动化终端、机巢、AI识别算法和指挥中心大屏的后续批次。</div>
+        <a href="http://www.gxzf.gov.cn/gxyw/t28366458.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="divider"></div>
+    本简报由海康威视广西区域行业经理整理<br>
+    数据来源：各级政府官网、行业媒体、政府采购平台<br>
+    仅供内部参考，不构成投资或项目决策依据
+  </div>
+
+  <div class="nav-bottom">
+    <a href="#top">↑ 顶部</a>
+    <a href="https://raymixuan.github.io/page/briefing-dichan-1123-1129.html">地产</a>
+    <a href="https://raymixuan.github.io/page/briefing-dianli-1123-1129.html">电力</a>
+    <a href="https://raymixuan.github.io/page/briefing-jiaoyu-1123-1129.html">教育</a>
+    <a href="https://raymixuan.github.io/page/briefing-gongan-1123-1129.html">公安</a>
+  </div>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+  a.addEventListener('click', function(e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+// 标记当前激活的底部导航
+var currentPage = location.pathname.split('/').pop();
+document.querySelectorAll('.nav-bottom a').forEach(function(a) {
+  var href = a.getAttribute('href');
+  if (href.indexOf(currentPage) !== -1 && href !== '#top') {
+    a.classList.add('active');
+  }
+});
+</script>
+</body>
+</html>
