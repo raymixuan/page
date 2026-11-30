@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#1a56db">
+<title>运营商 · 广西行业双周简报 | 2026.11.23-11.29</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+    background: #f5f7fa;
+    color: #1a1a2e;
+    line-height: 1.6;
+    font-size: 15px;
+    -webkit-font-smoothing: antialiased;
+    padding-bottom: 60px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1a56db 0%, #3b82f6 50%, #60a5fa 100%);
+    color: #fff;
+    padding: 28px 20px 32px;
+    position: relative;
+    overflow: hidden;
+  }
+  .header::before {
+    content: '';
+    position: absolute;
+    top: -50%; right: -20%;
+    width: 300px; height: 300px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 50%;
+  }
+  .header::after {
+    content: '';
+    position: absolute;
+    bottom: -30%; left: -10%;
+    width: 200px; height: 200px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 50%;
+  }
+  .header .tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+    position: relative;
+    z-index: 1;
+  }
+  .header h1 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    position: relative;
+    z-index: 1;
+  }
+  .header .date {
+    font-size: 13px;
+    opacity: 0.85;
+    position: relative;
+    z-index: 1;
+  }
+  .header .source {
+    font-size: 12px;
+    opacity: 0.7;
+    margin-top: 8px;
+    position: relative;
+    z-index: 1;
+  }
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 14px;
+  }
+  .summary-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 18px;
+    margin-top: -16px;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 4px 20px rgba(26, 86, 219, 0.1);
+    margin-bottom: 20px;
+  }
+  .summary-card h2 {
+    font-size: 16px;
+    color: #1a56db;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .summary-card h2::before {
+    content: '';
+    width: 4px;
+    height: 16px;
+    background: linear-gradient(180deg, #1a56db, #60a5fa);
+    border-radius: 2px;
+  }
+  .summary-card p {
+    font-size: 14px;
+    color: #374151;
+    line-height: 1.75;
+    text-align: justify;
+  }
+  .news-list {
+    padding-bottom: 10px;
+  }
+  .news-item {
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  }
+  .news-item:active { transform: scale(0.98); transition: transform 0.1s; }
+  .news-item .news-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1a1a2e;
+    line-height: 1.5;
+    margin-bottom: 8px;
+  }
+  .news-item .news-meta {
+    display: flex;
+    gap: 12px;
+    font-size: 12px;
+    color: #9ca3af;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+  }
+  .news-item .news-meta .date-tag { color: #6b7280; }
+  .news-item .news-meta .source-tag { color: #1a56db; }
+  .news-item .news-abstract {
+    font-size: 13.5px;
+    color: #4b5563;
+    line-height: 1.7;
+    margin-bottom: 10px;
+  }
+  .news-item .news-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12.5px;
+    color: #3b82f6;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .news-item .news-link::after { content: '\2192'; font-size: 11px; }
+  .section-title {
+    font-size: 14px;
+    color: #6b7280;
+    font-weight: 600;
+    padding: 10px 4px 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .section-title .count {
+    background: #e0ecff;
+    color: #1a56db;
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-weight: 500;
+  }
+  .footer {
+    text-align: center;
+    padding: 20px 14px 30px;
+    font-size: 11px;
+    color: #9ca3af;
+    line-height: 1.8;
+  }
+  .footer .divider {
+    width: 40px;
+    height: 2px;
+    background: #e5e7eb;
+    margin: 0 auto 12px;
+    border-radius: 1px;
+  }
+  .nav-bottom {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(20px);
+    border-top: 1px solid #e5e7eb;
+    padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+    display: flex;
+    justify-content: space-around;
+    z-index: 100;
+  }
+  .nav-bottom a {
+    flex: 1;
+    text-align: center;
+    font-size: 11px;
+    color: #6b7280;
+    text-decoration: none;
+    padding: 4px 2px;
+  }
+  .nav-bottom a.active { color: #1a56db; font-weight: 600; }
+  @media (min-width: 600px) {
+    .nav-bottom { display: none; }
+    body { padding-bottom: 0; }
+  }
+</style>
+</head>
+<body id="top">
+  <div class="header">
+    <span class="tag">广西区域 · 双周简报</span>
+    <h1>运营商行业要闻</h1>
+    <div class="date">2026年11月23日 — 11月29日</div>
+    <div class="source">海康威视广西行业经理视角 · 聚焦安防智能化机会</div>
+  </div>
+
+  <div class="container">
+    <div class="summary-card">
+      <h2>本期概览</h2>
+      <p>本周（11月23—29日）广西运营商板块呈现大集采开标、政企DICT密集落地、算力基建加速三条主线。集采方面，中国电信广西公司2027—2028年度通信建设工程及维护类施工服务区管项目招标，预算24936万元（不含税）；中国移动2025—2027年通信设计与可研集中补充采购（广西）11月28日公示候选人，标包1无线网（5G）首名为中国移动通信集团设计院，折扣系数49%。政企DICT方面，中国电信崇左分公司信息化管护施工服务93.53万元、百色分公司田东政企网络安全集成设备34.51万元相继挂网；中国移动柳州分公司以352.8575万元中标柳南区教育局校园安全监管服务，是运营商承接安防项目最典型案例。铁塔体系活跃：智联广西全区统管信息化网络安全检测服务（标段2）成交、铁塔能源防城港机房动环优化预公示、百色信息采集智能分析系统设备预公示、百色综合布线由广西通信产业服务成交。算力侧广西移动智算中心落地百色，中国—东盟红水河新能源数据中心规划7500机柜、一期500个智算机柜1025P。</p>
+    </div>
+
+    <div class="section-title">
+      <span>📰 新闻速览</span>
+      <span class="count">14条</span>
+    </div>
+
+    <div class="news-list">
+            <div class="news-item">
+        <div class="news-title">中国电信崇左分公司政企客户信息化管护项目施工服务93.53万元询比</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-29</span>
+          <span class="source-tag">📍 全国公共资源交易平台</span>
+        </div>
+        <div class="news-abstract">2026年中国电信崇左分公司政企客户信息化管护项目施工服务采购项目发布询比公告，项目编号GXCGXM202611270041001001，采购人为中国电信股份有限公司崇左分公司，代理机构为公诚管理咨询有限公司，采购预算935337.64元（不含税），最高响应总价限价同为93.53万元，承包方式为包工包料，施工工期自发出派工单之日起30个日历日内竣工，保修期24个月。要求供应商具备通信工程施工总承包叁级及以上资质和安全生产许可证，近三年综合布线或通信线路施工有效业绩累计100万元及以上，并配备A/B/C三类安全生产考核合格证书人员、4名持电工证与高处作业证的施工人员及1辆货车。安防落点在于政企客户机房、弱电井、综合布线与视频监控点位施工。建议以本地化施工队伍＋规范化安全管理体系作为响应重点。</div>
+        <a href="https://www.ggzy.gov.cn/information/deal/html/a/0067/0101/20261129/00672b5125feac614ed2bdd831f04848df46.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">中国移动2025—2027年通信设计与可研集中补充采购（广西）公示中标候选人</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-28</span>
+          <span class="source-tag">📍 全国公共资源交易平台</span>
+        </div>
+        <div class="news-abstract">中国移动2025年至2027年通信工程设计与可行性研究集中补充采购项目（广西）于2026年11月26日9时30分开标，11月28日公示中标候选人。标包1为无线网（5G），第一名中标候选人为中国移动通信集团设计院有限公司，投标报价折扣系数49%，工期自合同签订之日至2027年3月31日，持有电子通信广电行业（通信工程）甲级设计资质（证书编号A111008xxx），拟中标份额详见公告附件；华信咨询设计研究院有限公司亦为中标候选单位。该项目决定未来两年广西5G及后续网络的设计口径，直接影响站址、机房、配套电源与传输的建设规模。安防与配套落点在于机房动环、站点视频监控、智能门禁与能耗管理。建议设计阶段即介入，把站点智能运维纳入设计标准。</div>
+        <a href="https://www.ggzy.gov.cn/information/deal/html/a/0067/0104/20261129/0067c3e794c012df4455acfacd3d1983f212.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">铁塔智联广西分公司全区统管信息化建设项目网络安全检测服务（标段2）成交</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 中国铁塔电子采购平台</span>
+        </div>
+        <div class="news-abstract">铁塔智联广西分公司2026年全区统管信息化建设项目网络安全检测服务采购项目（标段2）成交结果公示，项目编号HXGX-2026-TTxxx，信息发布时间2026年11月27日。该项目面向铁塔智联在广西全区统管的信息化系统开展网络安全检测，属于铁塔从“通信基础设施提供商”向“数字基础设施服务商”转型过程中的安全合规配套。安防与安全落点包括信息化系统等保测评配合、渗透测试与漏洞整改、视频监控与物联网平台的安全加固、数据分类分级。建议具备等保测评合作资源或安全服务资质的集成商跟进标段1及后续年度框架，把安全检测与视频专网安全运维打包，形成持续性收入。</div>
+        <a href="https://ebid.chinatowercom.cn/zgtt/gggs/003004/20261127/2d7f6827-43e1-4bab-895f-25f13d708281.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">中国铁塔南宁分公司某单位移动设备流量服务采购成交结果公示</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 中国铁塔电子采购平台</span>
+        </div>
+        <div class="news-abstract">中国铁塔南宁分公司2026年某单位移动设备流量服务采购项目成交结果公示，谈判编号FA-450100-2026111017413xxx，信息发布时间2026年11月27日，阅读次数227次。项目为铁塔面向行业客户提供的移动设备流量服务，属于铁塔智联业务中“连接＋终端”型产品的典型形态，通常与执法记录仪、单兵终端、车载终端、移动视频回传等场景配套。安防落点在于移动视频终端的流量池管理与专网接入，涉及执法记录仪、移动布控球、无人机图传等设备的联网与回传。建议在同类项目中以“终端＋流量＋平台”一体化方式参与，把设备管理平台作为长期粘性入口，避免只做一次性流量转售。</div>
+        <a href="https://ebid.chinatowercom.cn/zgtt/gggs/003004/20261127/1ad58c0b-ebd8-4bd8-861a-bb86b2bb1175.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">中国电信广西2027—2028年度区管施工服务招标，预算2.4936亿元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-26</span>
+          <span class="source-tag">📍 电力招标网</span>
+        </div>
+        <div class="news-abstract">中国电信股份有限公司广西分公司发布中国电信广西公司通信建设工程及维护类施工服务（2027—2028年度）区管项目招标公告，招标编号ZJZB-2026-26376，采购预算24936万元（不含税价），为集中招标项目，服务范围覆盖广西区内14个地市的通信建设工程及维护类施工服务，合同有效期至2028年12月31日或执行完额度，质量标准为验收合格或优良，计划工期按集团标准工期或合同约定完成。这是未来两年广西通信施工市场体量最大的框架标，中标单位将直接获得电信在广西的基站、管线、室分及维护类施工份额。安防落点在于施工过程中的现场安全监控、高空作业AI识别、施工影像留存与远程验收。建议有施工能力的集成商与安防厂商联合体参与，用智慧工地与安全监管能力提升评分。</div>
+        <a href="https://m.dlzb.com/23-0-71722386-1.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">中国移动柳州分公司352.86万元中标柳南区教育局校园安全监管服务</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-26</span>
+          <span class="source-tag">📍 启信宝</span>
+        </div>
+        <div class="news-abstract">柳州市柳南区教育局校园安全监管服务项目合同公告发布，中标供应商为中国移动通信集团广西有限公司柳州分公司，中标金额352.8575万元，采购内容包含监控立杆、室外视频监控服务、室内视频监控服务、视频监控平台服务、监控显示服务、监控终端服务、系统安装集成服务、录像查看服务及运维服务，业务类别标注为弱电安防。这是本周运营商承接安防类项目最典型的案例，采用“服务化采购”方式把前端点位、平台、显示与运维打包，运营商以总包身份出现、设备厂商作为分包。安防落点覆盖校园出入口、操场、食堂、走廊等全场景视频监控及平台级联。建议以设备与平台供应商身份绑定移动柳州，同时关注柳州市其他城区教育局同类项目的复制机会。</div>
+        <a href="https://m.qixin.com/bidding/efe9368f-1402-4fc2-9640-add3a908ae37" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">铁塔防城港市分公司某县机房蓄电池续航保障及机房改造成交候选公示</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-26</span>
+          <span class="source-tag">📍 中国铁塔电子采购平台</span>
+        </div>
+        <div class="news-abstract">中国铁塔股份有限公司防城港市分公司2026年某县机房蓄电池续航保障及机房改造项目成交候选供应商结果公示，公示期自2026年11月26日起，公告同步在中国招标投标公共服务平台、中国铁塔在线商务平台和中国铁塔电子采购平台发布。项目属于铁塔存量机房整治类，核心是蓄电池续航能力补强与机房物理环境改造，涉及电池组更换、配电改造、空调与通风、消防设施和动环监控恢复。安防落点在于机房视频监控、门禁与烟感温感联动、动环告警上传至铁塔监控中心。建议以“机房整治＋动环监控”打包方式参与，把改造后的动环数据接入作为差异化服务，顺势承接后续运维。</div>
+        <a href="https://ebid.chinatowercom.cn/zgtt/gggs/003003/20261126/ccd9df9b-311f-4482-8be1-d33461557dc8.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">中国移动广西公司智算中心落地百色，全区边缘算力实现100%覆盖</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-26</span>
+          <span class="source-tag">📍 人民邮电报（新浪财经转载）</span>
+        </div>
+        <div class="news-abstract">人民邮电报报道中国移动广西公司智算中心建设情况：项目2025年10月启动，经过对全区各市现场勘查和机房条件核查，最终选址百色，在革命老区打下广西智算建设的第一根桩。项目采用“通智一体”方案，把智算能力融入原有边缘云资源池，共机楼、共享网络、共享安全，直接节省建设成本300万元，并引入新一代无损网络传输技术使数据转发效率提升2.4倍。目前广西移动已建成区域规模最大的自主可控智算中心，全区边缘算力实现100%覆盖，支撑面向东南亚的跨语言AI平台和低空数智应急平台，在洪涝灾害一线支撑应急指挥与灾情侦察。安防与算力落点包括智算中心机房动环、气体消防、周界与门禁、低空无人机机巢与应急指挥系统。建议围绕智算中心配套与低空应急两条线跟进。</div>
+        <a href="https://finance.sina.com.cn/roll/2026-11-26/doc-inizzftt3815215.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">中国—东盟红水河新能源数据中心规划7500机柜，一期500个智算机柜1025P</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-26</span>
+          <span class="source-tag">📍 今日头条（转广西国资委）</span>
+        </div>
+        <div class="news-abstract">广西国资委披露，截至9月末自治区国资委监管企业资产总额3.3万亿元、同比增长11.1%。其中由来宾红水河畔的中国—东盟红水河新能源数据中心1号楼已封顶、2、3号楼加紧建设，依托约15亿元投资和桥巩水电站绿电，打造广西绿色算力新高地；项目规划7500多个标准机柜，一期500个智算机柜、算力1025P，约相当于50万台高性能计算机的算力。同期贺州广投抽水蓄能电站9月29日开工、总投资约83亿元。安防与智能化落点集中在数据中心园区周界、机房门禁与生物识别、气体消防与极早期烟雾探测、机房动环与DCIM、绿电与储能监控。建议以数据中心整体安防＋动环总包思路切入，重点把握一期500个机柜投运前的配套窗口期。</div>
+        <a href="http://m.toutiao.com/group/7712275111159562778/" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">铁塔百色市分公司信息采集智能分析系统设备采购预公示</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 中国铁塔电子采购平台</span>
+        </div>
+        <div class="news-abstract">中国铁塔百色市分公司2026年信息采集智能分析系统设备采购项目发布采购文件预公示，信息时间2026年11月25日，通过中国铁塔电子采购平台公开征集意见。项目属于铁塔智联业务范畴，核心是信息采集与智能分析系统设备，服务于百色市行业客户的视频采集、数据汇聚与智能分析需求，是铁塔从站址资源向“视频＋算法＋平台”变现的重要尝试。安防落点高度契合：前端视频采集设备、边缘智能分析盒、视频汇聚平台、算法仓与行业应用。建议以“边缘算力＋算法”方案参与，重点突出在铁塔站址上快速部署高点监控、秸秆禁烧、矿山监管、河道采砂等场景的能力，形成可复制的智联产品包。</div>
+        <a href="https://ebid.chinatowercom.cn/zgtt/gggs/003005/20261125/2125484401214210050.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">铁塔广西百色政企客户网络通讯工程综合布线服务成交，广西通信产业服务中标</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 移动通信网招投标</span>
+        </div>
+        <div class="news-abstract">中国铁塔广西分公司2026年百色政企客户网络通讯工程综合布线服务采购项目成交结果公示，招标编号JGGS450001202611250000001，采购人为中国铁塔股份有限公司广西壮族自治区分公司，业务分类为工程，成交候选人为广西壮族自治区通信产业服务有限公司。项目聚焦百色政企客户网络综合布线，属于铁塔依托站址资源拓展政企数字化基建的关键环节，具体成交金额未在公示中披露。安防与智能化落点包括政企客户机房综合布线、弱电井整理、机柜与配线架安装、网络点位与视频监控点位共缆敷设。建议综合布线服务商与安防集成商形成联合体，把布线与监控点位施工一次进场完成，降低客户协调成本。</div>
+        <a href="https://www.mscbsc.com/bidding-149274.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">铁塔能源广西分公司防城港某机房动环系统优化升级维护服务预公示</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 中国铁塔电子采购平台</span>
+        </div>
+        <div class="news-abstract">铁塔能源有限公司广西分公司发布2026年防城港市某机房动环系统优化升级维护服务采购项目采购文件预公示，信息时间2026年11月24日，意见征集期至11月27日。采购需求为一套机房动环系统优化升级检测维护服务，包括传感器检测校准、告警联动测试、采集精度比对测试、链路与网络检测、年度系统健康评估，以及制冷系统、风路系统、加湿除湿单元、监控通讯等系统性设备维护，不划分标段、成交供应商1家、份额100%，预计2026年11月实施。要求涉及特种作业人员持应急管理部门核发的有效操作证，且自2023年起至少具备1份动环监控设备维护或维修类业绩。安防落点直指机房动环监控与告警联动。建议有动环运维经验的本地服务商重点跟进。</div>
+        <a href="https://ebid.chinatowercom.cn/zgtt/gggs/003005/20261124/2125237812332347394.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">中国电信百色分公司田东政企客户网络安全集成设备采购34.51万元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-23</span>
+          <span class="source-tag">📍 全国公共资源交易平台</span>
+        </div>
+        <div class="news-abstract">2026年中国电信百色分公司田东政企客户网络安全集成设备采购项目发布询比公告，标段编号GXCGXM202611180036001001，采购人为中国电信股份有限公司百色分公司，代理机构为广西壮族自治区通信产业服务有限公司，项目总规模345132.74元（不含税），不划分标包，成交供应商1家、份额100%，交货地点为百色市田东县，合同签订后30个日历日内运达并安装调测完成，质保期36个月，评估产品品类为CP01720系统集成服务。要求代理商须为核心产品（服务器区防火墙、外网出口防火墙、堡垒机、安全隔离网闸、日志审计、防病毒软件）的代理商或制造商，核心交换机须具备工信部进网许可证。安防落点在于政务网络边界防护与安全运营。建议以安全产品代理资质＋等保合规方案切入，绑定电信系渠道。</div>
+        <a href="https://www.ggzy.gov.cn/information/deal/html/a/0067/0101/20261123/00676becb8e48fd14e45b3b3b52bc092085d.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">中国联通防城港市分公司监控设施修复技术服务询比采购</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-23</span>
+          <span class="source-tag">📍 采购与招标网</span>
+        </div>
+        <div class="news-abstract">2026年中国联通防城港市分公司监控设施修复技术服务询比采购项目发布询比采购公告，发布时间2026年11月23日，采购类型为标准订单（单次采购），采购清单物料为监控设备修复技术服务1项，价格类型为固定价，报价要求含税并包含运费，不允许对部分物料报价、不允许供应商变更报价数量，发票要求为增值税专用发票。项目本质是对联通自有及代维监控设施的故障修复与技术保障服务，属于运营商内部运维外包。安防落点直接对应视频监控前端设备维修、线路故障排查、平台接入恢复与图像质量整治。建议具备监控设备原厂配件渠道和快速响应能力的本地服务商参与，同时借机摸清联通在防城港的监控点位资产分布。</div>
+        <a href="https://m.chinabidding.cn/zbgg/U-vzK9zrm.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="divider"></div>
+    本简报由海康威视广西区域行业经理整理<br>
+    数据来源：各级政府官网、行业媒体、政府采购平台<br>
+    仅供内部参考，不构成投资或项目决策依据
+  </div>
+
+  <div class="nav-bottom">
+    <a href="#top">↑ 顶部</a>
+    <a href="https://raymixuan.github.io/page/briefing-dichan-1123-1129.html">地产</a>
+    <a href="https://raymixuan.github.io/page/briefing-dianli-1123-1129.html">电力</a>
+    <a href="https://raymixuan.github.io/page/briefing-jiaoyu-1123-1129.html">教育</a>
+    <a href="https://raymixuan.github.io/page/briefing-gongan-1123-1129.html">公安</a>
+  </div>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+  a.addEventListener('click', function(e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+// 标记当前激活的底部导航
+var currentPage = location.pathname.split('/').pop();
+document.querySelectorAll('.nav-bottom a').forEach(function(a) {
+  var href = a.getAttribute('href');
+  if (href.indexOf(currentPage) !== -1 && href !== '#top') {
+    a.classList.add('active');
+  }
+});
+</script>
+</body>
+</html>
