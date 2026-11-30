@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#1a56db">
+<title>交通行业 · 广西行业双周简报 | 2026.11.23-11.29</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+    background: #f5f7fa;
+    color: #1a1a2e;
+    line-height: 1.6;
+    font-size: 15px;
+    -webkit-font-smoothing: antialiased;
+    padding-bottom: 60px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1a56db 0%, #3b82f6 50%, #60a5fa 100%);
+    color: #fff;
+    padding: 28px 20px 32px;
+    position: relative;
+    overflow: hidden;
+  }
+  .header::before {
+    content: '';
+    position: absolute;
+    top: -50%; right: -20%;
+    width: 300px; height: 300px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 50%;
+  }
+  .header::after {
+    content: '';
+    position: absolute;
+    bottom: -30%; left: -10%;
+    width: 200px; height: 200px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 50%;
+  }
+  .header .tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+    position: relative;
+    z-index: 1;
+  }
+  .header h1 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    position: relative;
+    z-index: 1;
+  }
+  .header .date {
+    font-size: 13px;
+    opacity: 0.85;
+    position: relative;
+    z-index: 1;
+  }
+  .header .source {
+    font-size: 12px;
+    opacity: 0.7;
+    margin-top: 8px;
+    position: relative;
+    z-index: 1;
+  }
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 14px;
+  }
+  .summary-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 18px;
+    margin-top: -16px;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 4px 20px rgba(26, 86, 219, 0.1);
+    margin-bottom: 20px;
+  }
+  .summary-card h2 {
+    font-size: 16px;
+    color: #1a56db;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .summary-card h2::before {
+    content: '';
+    width: 4px;
+    height: 16px;
+    background: linear-gradient(180deg, #1a56db, #60a5fa);
+    border-radius: 2px;
+  }
+  .summary-card p {
+    font-size: 14px;
+    color: #374151;
+    line-height: 1.75;
+    text-align: justify;
+  }
+  .news-list {
+    padding-bottom: 10px;
+  }
+  .news-item {
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  }
+  .news-item:active { transform: scale(0.98); transition: transform 0.1s; }
+  .news-item .news-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1a1a2e;
+    line-height: 1.5;
+    margin-bottom: 8px;
+  }
+  .news-item .news-meta {
+    display: flex;
+    gap: 12px;
+    font-size: 12px;
+    color: #9ca3af;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+  }
+  .news-item .news-meta .date-tag { color: #6b7280; }
+  .news-item .news-meta .source-tag { color: #1a56db; }
+  .news-item .news-abstract {
+    font-size: 13.5px;
+    color: #4b5563;
+    line-height: 1.7;
+    margin-bottom: 10px;
+  }
+  .news-item .news-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12.5px;
+    color: #3b82f6;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .news-item .news-link::after { content: '\2192'; font-size: 11px; }
+  .section-title {
+    font-size: 14px;
+    color: #6b7280;
+    font-weight: 600;
+    padding: 10px 4px 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .section-title .count {
+    background: #e0ecff;
+    color: #1a56db;
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-weight: 500;
+  }
+  .footer {
+    text-align: center;
+    padding: 20px 14px 30px;
+    font-size: 11px;
+    color: #9ca3af;
+    line-height: 1.8;
+  }
+  .footer .divider {
+    width: 40px;
+    height: 2px;
+    background: #e5e7eb;
+    margin: 0 auto 12px;
+    border-radius: 1px;
+  }
+  .nav-bottom {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(20px);
+    border-top: 1px solid #e5e7eb;
+    padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+    display: flex;
+    justify-content: space-around;
+    z-index: 100;
+  }
+  .nav-bottom a {
+    flex: 1;
+    text-align: center;
+    font-size: 11px;
+    color: #6b7280;
+    text-decoration: none;
+    padding: 4px 2px;
+  }
+  .nav-bottom a.active { color: #1a56db; font-weight: 600; }
+  @media (min-width: 600px) {
+    .nav-bottom { display: none; }
+    body { padding-bottom: 0; }
+  }
+</style>
+</head>
+<body id="top">
+  <div class="header">
+    <span class="tag">广西区域 · 双周简报</span>
+    <h1>交通行业行业要闻</h1>
+    <div class="date">2026年11月23日 — 11月29日</div>
+    <div class="source">海康威视广西行业经理视角 · 聚焦安防智能化机会</div>
+  </div>
+
+  <div class="container">
+    <div class="summary-card">
+      <h2>本期概览</h2>
+      <p>交通条线本周是铁路冲刺验收、公路扩容收尾、水运低空起步三条线并行。铁路方面，柳梧铁路11月28日开启动态检测，238.167公里、时速160公里的国铁Ⅰ级双线电气化客货共线铁路进入验收关键期；南珠高铁岑溪东至桂粤省界段11月28日架设首孔箱梁、11月27日文思隧道贯通；合湛高铁全线最长跨海大桥11月23日开始架梁。三个项目陆续转入站后工程与四电施工，沿线机房动环、隧道洞口与桥梁视频监控、结构健康监测是明确的机电配套需求。公路方面，荔玉路共线段扩容工程11月25日沥青摊铺收官冲刺通车，车道翻倍意味着监控、ETC门架、情报板同步重构；国道359线大渠路11月23日开工；思防高速11月23日通过竣工验收，63.579公里、桥隧比47.86%的隧道群进入运营期机电运维。水运与低空是新变量：百色水利枢纽通航设施全速推进，广西内河首艘电动新能源巡标船11月26日交付，11月28日北海合浦至涠洲岛低空物流支线首飞。建议按铁路站后机电、高速扩容机电、水运与低空新场景三条线分头对接。</p>
+    </div>
+
+    <div class="section-title">
+      <span>📰 新闻速览</span>
+      <span class="count">12条</span>
+    </div>
+
+    <div class="news-list">
+            <div class="news-item">
+        <div class="news-title">柳梧铁路开启动态检测，进入工程验收关键阶段</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-28</span>
+          <span class="source-tag">📍 央视网</span>
+        </div>
+        <div class="news-abstract">11月28日8时10分，检测列车从武宣站驶出，柳州至梧州铁路正式开启动态检测，进入工程验收关键阶段。柳梧铁路正线全长238.167公里，设计时速160公里，为国铁Ⅰ级双线电气化客货共线铁路，途经柳州、来宾、贵港、梧州四市。动态检测是铁路开通前最后的技术关口，涵盖轨道几何、接触网、通信信号、防灾监测等系统的综合验证。对安防与机电供应商而言，柳梧铁路进入验收阶段意味着沿线站点安防体系已基本建成，接下来的机会集中在三块：一是站房及站台的视频监控、周界入侵报警、门禁与安检设备的联调与补盲；二是沿线通信、信号机房的动环监控与环境安全；三是货场、装卸区的车辆与人员管控。建议紧盯验收整改清单，承接遗留问题整改与运营期运维服务。</div>
+        <a href="https://news.cctv.com/2026/11/28/ARTIoVFRYm42SP83PiMBiKVe261128.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">南珠高铁岑溪东至桂粤省界段首孔箱梁架设成功</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-28</span>
+          <span class="source-tag">📍 广西交通投资集团</span>
+        </div>
+        <div class="news-abstract">广西交通投资集团11月28日发布，南珠高铁岑溪东至桂粤省界段首孔箱梁成功架设，标志着该段由下部结构施工转入上部结构施工阶段。南珠高铁是广西对接粤港澳大湾区的高铁通道，岑溪东至桂粤省界段是全线贯通的关键卡口段；该段文思隧道已于11月27日顺利贯通，桥隧工程同步突破。对安防供应商而言，高铁项目在架梁、铺轨、四电施工阶段会陆续启动站后工程招标，其中通信信号、电力变配电、防灾安全监控三大系统与安防高度相关：沿线基站与中继站的周界报警、机房动环、隧道洞口与疏散通道的视频监控、桥梁异物侵限监测都需要专业设备。建议以隧道与桥梁的结构监测、洞口视频监控为切入点，提前布局站后工程。</div>
+        <a href="http://gxjttzjt.com/contents/14/22541.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西海岛低空物流支线完成首飞，合浦至涠洲岛航线启航</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-28</span>
+          <span class="source-tag">📍 广西交通投资集团</span>
+        </div>
+        <div class="news-abstract">广西交通投资集团11月28日发布，广西海岛低空物流支线完成首飞，北海合浦至涠洲岛低空航线正式启航。该航线打通了海岛物资运输的空中通道，主要承运生鲜、药品、邮件等时效性物资，是广西低空经济在物流领域的标志性落地。低空物流航线的安全运行依赖一整套低空保障体系：一是起降点的场地安防，包括围界、视频监控、人员出入管控；二是飞行监控与调度平台，需要接入无人机运行识别、航迹追踪、气象与空域信息；三是反制与应急处置能力，在机场、港口等敏感区域周边部署侦测与反制设备；四是货物交接环节的视频记录与温控监测。建议以起降点安防加低空飞行监控平台的组合，参与广西低空经济基础设施的规模化布点。</div>
+        <a href="http://gxjttzjt.com/contents/1027/22539.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西内河首艘电动新能源巡标船交付使用</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-26</span>
+          <span class="source-tag">📍 广西交通运输厅</span>
+        </div>
+        <div class="news-abstract">广西壮族自治区交通运输厅11月26日发布，广西内河首艘电动新能源巡标船交付使用。巡标船用于航道标志的设置、维护与巡查，电动化改造后具有零排放、低噪音优势，适合内河航道日常养护作业。从安防与信息化角度看，航道养护装备升级会带动三类需求：一是船舶自身的导航与通信设备，包括AIS、雷达、VHF、视频监控与电子海图；二是航道视频监控与电子巡航系统，在重点航段、桥区、船闸引航道布设高清与热成像摄像机，实现航道通航状态远程巡查；三是养护作业的过程记录与指挥调度，涉及船载图传、作业轨迹回传和指挥中心接入。广西正推进智慧航道建设，建议以电子巡航加航道视频监控为切入点，与航道养护单位建立长期合作。</div>
+        <a href="http://jtt.gxzf.gov.cn/xwdt/zwxmtxx/t28382870.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">赤水铁路专用线单月运量创历史新高</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-26</span>
+          <span class="source-tag">📍 广西交通投资集团</span>
+        </div>
+        <div class="news-abstract">广西交通投资集团11月26日发布，赤水铁路专用线单月运量创历史新高。赤水铁路专用线是连接梧州赤水港区与洛湛铁路的疏港铁路，承担大宗货物集疏运功能，运量攀升反映港口与铁路联运效率提升。铁路专用线的安防需求集中在货运作业环节：一是货场与装卸区的视频监控，需覆盖装卸线、堆场、地磅、道口；二是道口安全防护，包括道口栏木、信号灯、来车预警与视频联动；三是货场周界防护与人员车辆出入管控，含车牌识别、地磅称重联动、货运单据核验；四是调度室的作业监控大屏与系统集成。随着运量增长，既有监控点位覆盖不足、道口安全压力上升的问题会集中暴露。建议以货场监控、道口安全、周界管控方案切入，同步提供运量增长后的系统扩容设计。</div>
+        <a href="http://gxjttzjt.com/contents/13/22521.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">荔玉路共线段扩容工程全线沥青摊铺收官</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 广西交通运输厅</span>
+        </div>
+        <div class="news-abstract">广西壮族自治区交通运输厅11月25日发布，荔浦至玉林高速公路共线段扩容工程全线沥青摊铺圆满收官，为主体工程完工和年内通车目标奠定基础。扩容工程将原有双向四车道拓宽为双向八车道，涉及路基拼宽、桥涵加固、路面重铺和交通工程配套。高速公路扩容项目的安防机会集中在机电与交通安全设施：一是全线监控系统重构，扩容后需重新布设摄像机、事件检测、气象与能见度监测；二是ETC门架与收费系统改造，车道数增加带来门架迁移与车道设备扩容；三是可变情报板、诱导屏与紧急电话的更新；四是服务区、养护工区的视频与停车诱导。建议以机电系统随扩容同步升级为切入点，重点关注即将启动的机电工程招标与通车前的联调联试。</div>
+        <a href="http://jtt.gxzf.gov.cn/xwdt/zwxmtxx/t28382739.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">百色水利枢纽通航设施工程建设全速推进</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 广西交通运输厅</span>
+        </div>
+        <div class="news-abstract">广西壮族自治区交通运输厅11月25日发布，百色水利枢纽通航设施工程建设全速推进。该工程是右江水运通道的关键节点，建成后将打通云南、广西通往珠三角的水运通道，主要建设内容包括船闸、升船机、引航道及配套工程。水运工程的安防与信息化需求具有鲜明特点：一是船闸与升船机区域的视频监控与周界防护，需覆盖闸首、闸室、引航道、上下游靠船墩；二是船舶动态监管，包括AIS基站、VHF通信、船舶识别与视频联动；三是通航调度指挥中心的大屏显示、坐席与网络系统；四是水工建筑物的结构安全监测，含变形、渗流、应力传感。建议以船闸智能监控、船舶动态监管、调度中心三合一方案对接，同时关注平陆运河等区内其他水运重大项目的同类需求。</div>
+        <a href="http://jtt.gxzf.gov.cn/xwdt/zwxmtxx/t28382718.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西交通投资集团深耕智能交通创新赋能交通强区</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 广西交通投资集团</span>
+        </div>
+        <div class="news-abstract">广西交通投资集团11月24日发布深耕智能交通创新、赋能交通强区建设专题报道，系统梳理集团在智能交通领域的技术布局与项目实践。作为广西高速公路建设运营的主力军，交投集团管理的高速公路里程占全区绝大部分，其智能交通创新方向直接决定区内高速公路机电与信息化项目的技术路线。从报道看，集团重点推进的方向包括高速公路视频云联网、隧道机电智能管控、自由流收费与ETC拓展、路网运行监测与事件检测，以及基于AI的视频分析应用。对安防供应商而言，交投集团及其下属的广西智能交通科技、广西计算中心等平台公司是高速公路机电项目的直接发包方。建议把交投集团的技术路线图作为产品规划依据，重点对接视频云联网、隧道机电管控和事件检测三类需求。</div>
+        <a href="http://gxjttzjt.com/contents/13/22517.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">钦州港口岸获评西部首个国际卫生港口</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 钦州发布</span>
+        </div>
+        <div class="news-abstract">钦州港口岸11月21日通过世界卫生组织测评，获评我国西部地区首个国际卫生港口，11月24日相关报道发布。创建过程中，钦州港建成智慧电讯检疫系统、无接触检疫通道、智慧湾智能调度平台，靠泊等待时间缩减30%以上；宏港码头建成海关三级运行监控中心，开发病媒生物监测电子地图，实现口岸公共卫生风险的可视化管控。这套体系本质上是视频监控、物联网感知与数据平台在口岸场景的深度应用：无接触检疫依赖红外测温、人脸识别、证件自动核验；智慧湾调度依赖AIS、视频与船舶动态数据融合；病媒生物监测电子地图则把监测点数据落图管理。建议以智慧口岸加卫生检疫智能化为方案模板，向钦州港、防城港、北海铁山港等口岸复制推广。</div>
+        <a href="https://m.sohu.com/a/1105909765_121106875/" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">合湛高铁全线最长跨海大桥开始架梁</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-23</span>
+          <span class="source-tag">📍 广西交通运输厅</span>
+        </div>
+        <div class="news-abstract">广西壮族自治区交通运输厅11月23日发布，合浦至湛江高铁全线最长跨海大桥开始架梁。合湛高铁是广西沿海高铁通道的重要组成部分，跨海大桥段施工难度大、海上作业窗口期短，架梁启动意味着桥梁工程进入上部结构施工高峰期。跨海大桥的安防与监测需求集中在四个方面：一是施工期的海上作业安全监控，包括船舶定位、人员落水预警、桥面吊装作业视频；二是桥梁健康监测系统，含应力、位移、振动、风速传感；三是运营期的桥梁防船撞预警、桥面交通事件检测、桥区视频全景监控；四是配套的通信与供电保障。建议以桥梁健康监测、桥区视频、防船撞预警的组合方案，对接合湛高铁与广西沿海其他跨海桥梁项目。</div>
+        <a href="http://jtt.gxzf.gov.cn/xwdt/zwxmtxx/t28374110.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">国道359线大渠路（大塘至那蒙段）开工建设</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-23</span>
+          <span class="source-tag">📍 广西交通运输厅</span>
+        </div>
+        <div class="news-abstract">广西壮族自治区交通运输厅11月23日发布，国道359线大渠路（大塘至那蒙段）开工建设。项目属普通国省道提级改造，涉及路基路面、桥涵、排水及交通安全设施建设。国省道新改建项目的安防需求集中在三块：一是沿线交通安全设施，包括标志标线、波形护栏、轮廓标、视线诱导设施；二是重点路段的安全监测与预警，如急弯陡坡、临水临崖、平交路口的支路哨兵、弯道预警、测速卡口；三是路网运行监测设施，包括交通量调查点、视频监控点、可变情报板，需接入自治区公路网运行监测平台。广西今年在国省道大力推广公路安全设施精细化提升，建议以安全设施加路网监测的打包方案参与，重点突出与自治区平台的联网接入能力。</div>
+        <a href="http://jtt.gxzf.gov.cn/xwdt/zwxmtxx/t28374139.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">思防高速通过竣工验收，63.579公里桥隧比47.86%</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-23</span>
+          <span class="source-tag">📍 广西新闻网</span>
+        </div>
+        <div class="news-abstract">广西新闻网11月23日报道，上思至防城港高速公路通过竣工验收。项目主线全长63.579公里，桥隧比47.86%，2023年10月建成通车，本次竣工验收标志着工程正式转入运营管养阶段。思防高速桥隧比接近一半，隧道群密集，运营期的安防与机电保障压力大：一是隧道机电系统，含照明、通风、消防、紧急电话、广播与视频监控，需按规范进行周期性检测与更新；二是隧道事件检测与交通诱导，包括车辆停驶、逆行、抛洒物识别与情报板联动；三是桥梁与高边坡的结构健康监测；四是全线视频云联网与路网运行监测接入。竣工验收后通常会启动机电系统缺陷责任期整改和运维招标，建议以隧道机电、事件检测、结构监测打包承接运营期服务。</div>
+        <a href="https://www.gxnews.com.cn/staticpages/20261123/newgx6b03f209-22018787.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="divider"></div>
+    本简报由海康威视广西区域行业经理整理<br>
+    数据来源：各级政府官网、行业媒体、政府采购平台<br>
+    仅供内部参考，不构成投资或项目决策依据
+  </div>
+
+  <div class="nav-bottom">
+    <a href="#top">↑ 顶部</a>
+    <a href="https://raymixuan.github.io/page/briefing-dichan-1123-1129.html">地产</a>
+    <a href="https://raymixuan.github.io/page/briefing-dianli-1123-1129.html">电力</a>
+    <a href="https://raymixuan.github.io/page/briefing-jiaoyu-1123-1129.html">教育</a>
+    <a href="https://raymixuan.github.io/page/briefing-gongan-1123-1129.html">公安</a>
+  </div>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+  a.addEventListener('click', function(e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+// 标记当前激活的底部导航
+var currentPage = location.pathname.split('/').pop();
+document.querySelectorAll('.nav-bottom a').forEach(function(a) {
+  var href = a.getAttribute('href');
+  if (href.indexOf(currentPage) !== -1 && href !== '#top') {
+    a.classList.add('active');
+  }
+});
+</script>
+</body>
+</html>
