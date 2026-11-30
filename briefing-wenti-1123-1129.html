@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#1a56db">
+<title>文体卫 · 广西行业双周简报 | 2026.11.23-11.29</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+    background: #f5f7fa;
+    color: #1a1a2e;
+    line-height: 1.6;
+    font-size: 15px;
+    -webkit-font-smoothing: antialiased;
+    padding-bottom: 60px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1a56db 0%, #3b82f6 50%, #60a5fa 100%);
+    color: #fff;
+    padding: 28px 20px 32px;
+    position: relative;
+    overflow: hidden;
+  }
+  .header::before {
+    content: '';
+    position: absolute;
+    top: -50%; right: -20%;
+    width: 300px; height: 300px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 50%;
+  }
+  .header::after {
+    content: '';
+    position: absolute;
+    bottom: -30%; left: -10%;
+    width: 200px; height: 200px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 50%;
+  }
+  .header .tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+    position: relative;
+    z-index: 1;
+  }
+  .header h1 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    position: relative;
+    z-index: 1;
+  }
+  .header .date {
+    font-size: 13px;
+    opacity: 0.85;
+    position: relative;
+    z-index: 1;
+  }
+  .header .source {
+    font-size: 12px;
+    opacity: 0.7;
+    margin-top: 8px;
+    position: relative;
+    z-index: 1;
+  }
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 14px;
+  }
+  .summary-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 18px;
+    margin-top: -16px;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 4px 20px rgba(26, 86, 219, 0.1);
+    margin-bottom: 20px;
+  }
+  .summary-card h2 {
+    font-size: 16px;
+    color: #1a56db;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .summary-card h2::before {
+    content: '';
+    width: 4px;
+    height: 16px;
+    background: linear-gradient(180deg, #1a56db, #60a5fa);
+    border-radius: 2px;
+  }
+  .summary-card p {
+    font-size: 14px;
+    color: #374151;
+    line-height: 1.75;
+    text-align: justify;
+  }
+  .news-list {
+    padding-bottom: 10px;
+  }
+  .news-item {
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  }
+  .news-item:active { transform: scale(0.98); transition: transform 0.1s; }
+  .news-item .news-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1a1a2e;
+    line-height: 1.5;
+    margin-bottom: 8px;
+  }
+  .news-item .news-meta {
+    display: flex;
+    gap: 12px;
+    font-size: 12px;
+    color: #9ca3af;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+  }
+  .news-item .news-meta .date-tag { color: #6b7280; }
+  .news-item .news-meta .source-tag { color: #1a56db; }
+  .news-item .news-abstract {
+    font-size: 13.5px;
+    color: #4b5563;
+    line-height: 1.7;
+    margin-bottom: 10px;
+  }
+  .news-item .news-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12.5px;
+    color: #3b82f6;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .news-item .news-link::after { content: '\2192'; font-size: 11px; }
+  .section-title {
+    font-size: 14px;
+    color: #6b7280;
+    font-weight: 600;
+    padding: 10px 4px 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .section-title .count {
+    background: #e0ecff;
+    color: #1a56db;
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-weight: 500;
+  }
+  .footer {
+    text-align: center;
+    padding: 20px 14px 30px;
+    font-size: 11px;
+    color: #9ca3af;
+    line-height: 1.8;
+  }
+  .footer .divider {
+    width: 40px;
+    height: 2px;
+    background: #e5e7eb;
+    margin: 0 auto 12px;
+    border-radius: 1px;
+  }
+  .nav-bottom {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(20px);
+    border-top: 1px solid #e5e7eb;
+    padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+    display: flex;
+    justify-content: space-around;
+    z-index: 100;
+  }
+  .nav-bottom a {
+    flex: 1;
+    text-align: center;
+    font-size: 11px;
+    color: #6b7280;
+    text-decoration: none;
+    padding: 4px 2px;
+  }
+  .nav-bottom a.active { color: #1a56db; font-weight: 600; }
+  @media (min-width: 600px) {
+    .nav-bottom { display: none; }
+    body { padding-bottom: 0; }
+  }
+</style>
+</head>
+<body id="top">
+  <div class="header">
+    <span class="tag">广西区域 · 双周简报</span>
+    <h1>文体卫行业要闻</h1>
+    <div class="date">2026年11月23日 — 11月29日</div>
+    <div class="source">海康威视广西行业经理视角 · 聚焦安防智能化机会</div>
+  </div>
+
+  <div class="container">
+    <div class="summary-card">
+      <h2>本期概览</h2>
+      <p>本期文体卫主线是医院信息化评级与院区建设同步放量。桂林市妇女儿童医院智慧医院能力提升项目11月24日以1366万元招标，五年四阶段，要求首年完成HIS与EMR、集成平台、PACS、LIS上线与国产化改造并通过三级等保，第三年电子病历五级、第四年互联互通四甲；贵港市中西医结合骨科医院自助一体化系统273.23万元、桂林医科大学第一附属医院AI算力平台560万元、自治区民族医院第三批医疗设备933万元同期招标，北海市中医医院新院区智慧医院信息系统可研获批。院区侧，广西自贸区医院新增门禁系统25.59万元由南宁吉辉预中标，含护士站对讲与人脸门禁，招标人为旅发集团旗下医院管理公司，具备复制价值；玉林市儿童医院智能工程标段11月20日已挂网、通风空调11月27日开标；玉林市托育中心36.9万元改造明确含安防。文旅体育侧，中国—东盟（北海）体育实训基地体育场以3.68万座席成为广西第二大体育场，12月承办公区运会与残特奥会开幕式，北海完成6个残特奥场馆无障碍核验、1400余名志愿者服务43个赛事项目；漓江渔火节12月6日多点联动且核心夜游免费开放，客流管控与应急广播需求集中。医院评级长周期项目与区运会保障是12月最确定的两条钱线。</p>
+    </div>
+
+    <div class="section-title">
+      <span>📰 新闻速览</span>
+      <span class="count">17条</span>
+    </div>
+
+    <div class="news-list">
+            <div class="news-item">
+        <div class="news-title">上林县数字农文旅为村共富乡村计划三期竞争性磋商</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-29</span>
+          <span class="source-tag">📍 全国公共资源交易平台（广西）</span>
+        </div>
+        <div class="news-abstract">上林县数字农文旅—为村共富乡村计划项目（三期）11月29日进入竞争性磋商环节，项目属县域数字乡村与农文旅融合建设内容，通常包含乡村文旅数字平台、线上导览与预订、农产品溯源、村级视频与广播覆盖、乡村治理数据看板等模块。数字农文旅项目是县域层面少见的把文旅、农业与治理打通的综合性信息化工程，视频与广播往往是其中的基础设施部分，且需要与县级平台对接。建议以村级视频覆盖加乡村应急广播加文旅客流分析为组合参与磋商，把设备投入与平台运营服务打包，用三年运维合同拉长收益周期，同时争取复制到上林其他乡镇。</div>
+        <a href="http://ggzy.jgswj.gxzf.gov.cn/gxggzy/jyxx/001002/001002006/001002006003/tradeInfo.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">第16届红铜鼓中国—东盟艺术教育成果展演开幕 鹊桥行动AI赋能景区专场招商</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-28</span>
+          <span class="source-tag">📍 广西壮族自治区文化和旅游厅</span>
+        </div>
+        <div class="news-abstract">自治区文化和旅游厅11月28日集中发布多项动态：第16届红铜鼓中国—东盟艺术教育成果展演在桂林开幕；鹊桥行动AI赋能景区乐园、新场景新业态上海专场招商会举办；广西在全国纪念馆高质量发展论坛分享湘江战役旧址保护利用经验；广西发现中晚更新世丹尼索瓦人和未知古人类支系。鹊桥行动明确以AI赋能景区乐园与新场景新业态，是文旅厅推动景区数字化的直接政策抓手，招商会面向上海资本与技术方，意味着广西景区将引入一批AI互动、沉浸式演艺与智慧运营项目。建议以景区AI客流分析、应急广播、智慧票务与沉浸式夜游视频为组合，跟进鹊桥行动落地项目清单，争取成为技术供应方。</div>
+        <a href="https://wlt.gxzf.gov.cn/zwdt/gzdt/index.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西壮族自治区民族医院第三批医疗设备采购招标 预算933万元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 中国政府采购网广西分网</span>
+        </div>
+        <div class="news-abstract">广西壮族自治区民族医院2026年第三批医疗设备采购11月27日公开招标，预算933万元，开标12月18日9时30分。标项一采购1.5T磁共振扫描仪1台，预算835万元；标项二采购血液透析用制水设备，预算98万元。磁共振进场对场地屏蔽、承重、空调与消防有严格要求，机房改造往往同步带出门禁、视频、气体灭火与温湿度监测；血透制水设备则涉及水处理间与管路改造，需配套漏水监测与视频巡查。建议以影像科机房改造配套为切口，把磁屏蔽施工、精密空调、气体灭火、门禁与视频打包报价，同时关注医院后续影像AI与远程会诊带来的算力与网络需求。</div>
+        <a href="http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202611/t20261127_27768685.htm" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">玉林市儿童医院门诊综合楼通风空调工程开标 智能工程标段已先行挂网</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 中国政府采购网广西分网</span>
+        </div>
+        <div class="news-abstract">玉林市妇幼保健院11月27日就玉林市儿童医院建设项目门诊综合楼工程通风空调工程（安装工程）发布竞争性磋商公告，响应文件截止12月8日9时。该门诊综合楼工程的智能工程施工招标已于11月20日以财政资金全额出资方式挂网，招标人为玉林市妇幼保健院，说明主体结构与机电安装已进入分包密集发包期。医院智能化标段通常包含综合布线、视频监控、门禁一卡通、护理对讲、婴儿防盗、排队叫号、机房与UPS。儿童医院还需考虑儿科病区防走失与家长陪同管理。建议立即对接总包与代理机构，确认智能工程标段的开标时间与参数设置，重点争取婴儿防盗与儿童防走失子系统单独定价。</div>
+        <a href="https://gx.bidcenter.com.cn/zhaobiao/zbkeyw-32223-450900-1-30.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">自治区人民医院胸部外科桃源院区病房乔迁启用</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-26</span>
+          <span class="source-tag">📍 广西壮族自治区人民医院</span>
+        </div>
+        <div class="news-abstract">广西壮族自治区人民医院胸部外科桃源院区病房完成乔迁并正式启用，新病区在微创胸腔镜手术占比超过90%、达芬奇手术机器人与AI-AR导航肺结节定位等技术支撑下扩容，是医院外科系统能力提升的重要节点。病房改造与乔迁通常伴随护理对讲、床旁交互、门禁分区、视频探视与手术示教系统的重新部署，达芬奇机器人手术还需专门的手术示教与远程会诊链路。自治区人民医院作为区内龙头，其病区改造方案对全区三甲医院有示范效应。建议以手术示教与远程会诊为切入口，同步提供病区门禁、视频探视与护理对讲升级方案，争取纳入医院下一轮智慧病房改造计划。</div>
+        <a href="http://m.toutiao.com/group/7712406145196900927/" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广旅集团在阳朔开展酒店板块专题调研 推进遇龙河沿岸配套</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-26</span>
+          <span class="source-tag">📍 广西旅游发展集团</span>
+        </div>
+        <div class="news-abstract">广西旅游发展集团11月26日在阳朔开展酒店板块专题调研，围绕遇龙河沿岸配套设施建设与酒店运营提升进行现场踏勘与工作部署。同期集团层面还推进通灵大峡谷获评2026年国家AAAA级旅游景区成长力100强等品牌工作。广旅集团是广西文旅项目最大投资运营主体，其酒店与景区板块的改造升级通常伴随视频监控、门禁与客房管理、消防联动、停车与客流系统的整体更新，且集团具备统一采购与统一平台建设的条件。建议以集团集采入围为长期目标，先以阳朔遇龙河沿岸酒店群为试点交付一套智慧酒店与景区联动方案，形成集团内可复制的标准配置清单。</div>
+        <a href="https://gxtdg.com/" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">贵港市中西医结合骨科医院智慧医疗自助一体化系统招标 预算273.23万元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 中国政府采购网广西分网</span>
+        </div>
+        <div class="news-abstract">贵港市中西医结合骨科医院智慧医疗服务自助一体化系统等信息系统采购项目11月25日公开招标，预算273.23万元，开标12月16日9时，代理机构为广西鑫磐工程项目管理。标项一193.41万元含智慧医疗服务自助一体化系统1套、医院微信公众号小程序升级服务1项、物资实时核销及消毒追溯管理系统1套，要求6个月内完成开发部署调试；标项二79.82万元采购AI全功能自助机13台，要求60日内交付安装验收。自助机与消毒追溯的落地会带出大厅人流统计、自助区视频覆盖、消毒供应中心流程追溯与门禁管控需求。建议以自助区视频与人流分析、消毒供应中心追溯门禁为配套切入，向医院信息科提供与自助一体化系统的对接方案。</div>
+        <a href="http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202611/t20261125_27750866.htm" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西自贸区医院新增门禁系统采购定标 25.59万元预中标</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 广西旅发集团</span>
+        </div>
+        <div class="news-abstract">广西自贸区医院新增门禁系统采购（重）11月25日公示中标候选人，第一候选人为南宁吉辉办公设备有限公司，报价25.5945万元，第二候选人广西旅发科技26.8万元，第三候选人广西鹏耀科技22.3131万元。采购内容含护士站对讲管理分机、人脸门禁一体机、磁力锁与门禁管理系统，招标人为广西旅发集团下属广西自贸区医院管理有限公司。护士站对讲与门禁联动是病区安全管理的核心，涉及探视管理、婴儿防盗、精神科与传染病区出入控制。旅发集团旗下还有多家医院与康养机构，本项目具备样板复制价值。建议以病区门禁加护士站对讲加婴儿防盗的整体方案向旅发医疗板块推广，同步争取康养中心的老人定位与跌倒识别场景。</div>
+        <a href="http://www.gxtzfz.cn/publicity/6739.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">玉林市托育综合服务中心改造调研 36.9万元含安防改造</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 中国政府采购网广西分网</span>
+        </div>
+        <div class="news-abstract">玉林市妇幼保健院11月25日发布玉林市托育综合服务中心设施设备采购及场地改造设计方案市场调研公告，总预算约36.9万元，内容包含婴幼儿教玩具与学习用具采购，以及场地改造设计方案调研，明确涉及装修、消防、水电、安防等改造工程。托育场所的安防标准高于普通幼儿园，通常要求活动区无死角视频、婴幼儿出入口双重核验、家长接送人脸比对、厨房明厨亮灶与消防联动，部分地区还要求视频接入卫健部门监管平台。项目金额虽小，但属民生实事类高频复制场景。建议以托育机构安防标准化方案参与调研，把视频、接送核验、明厨亮灶与卫健平台对接做成标准包，向玉林乃至全区妇幼系统推广。</div>
+        <a href="https://gx.bidcenter.com.cn/zhaobiao/zbkeyw-32223-0-1-7.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">自治区卫健委公布一批放射性职业病危害建设项目审批名单</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 广西壮族自治区卫生健康委员会</span>
+        </div>
+        <div class="news-abstract">自治区卫生健康委11月25日公布11月16日至20日放射性职业病危害建设项目审批名单，涉及桂平市人民医院核医学科改建、右江民族医学院附属医院4台设备机房、浦北县人民医院CT机房、自治区妇幼保健院移动C形臂机房等多个项目。放射性诊疗场所建设必须同步落实辐射防护、门机联锁、警示灯与剂量监测，视频监控需在防护门外设置并具备进入确认与作业记录功能，部分场所还要求与辐射安全管理系统联动。这批审批意味着相关医院即将进入机房改造施工期，门禁联锁与视频记录是必备项。建议以辐射场所门机联锁与视频追溯专项方案对接各医院设备科，用合规清单推动快速成交。</div>
+        <a href="https://wsjkw.gxzf.gov.cn/ggfw_49562/zxsbspxxfb/t28377086.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">桂林市妇女儿童医院智慧医院能力提升项目招标 预算1366万元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 全国公共资源交易平台（广西·桂林）</span>
+        </div>
+        <div class="news-abstract">桂林市妇女儿童医院（桂林市妇幼保健院）智慧医院能力提升项目11月24日公开招标，预算1366万元，开标时间12月17日9时30分，代理机构为云之龙咨询集团。项目功能模块覆盖患者服务、门诊、住院、医技治疗、医保与数据报送、药事、物资、医疗质量、决策支持与运营管理、医疗协同、财务管理，实施期五年分四阶段：第一年完成历史数据清洗与主数据建设、HIS与EMR及集成平台、PACS、LIS上线、主要系统国产化改造并通过三级等保；第三年完成电子病历五级改造；第四年完成互联互通四甲改造；第五年通过评审。评级路径清晰意味着院内视频、门禁、婴儿防盗、手术示教等系统都需与集成平台打通。建议以集成平台对接能力为敲门砖，先做安防子系统接入，再争取电子病历五级配套的音视频与追溯类应用。</div>
+        <a href="http://ggzy.jgswj.gxzf.gov.cn/glggzy/projectDetails.html?categorynum=001002005002&infoid=3189799d-6f87-494b-89af-06e00d1c90f9" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">桂林医科大学第一附属医院AI算力服务平台招标 预算560万元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 中国政府采购网广西分网</span>
+        </div>
+        <div class="news-abstract">桂林医科大学第一附属医院AI算力服务平台项目11月24日公开招标，预算560万元，投标保证金5.5万元，开标12月15日10时，采购人为该院，代理机构为自治区政府采购中心。采购清单包括国产GPU算力机1台、25G接入交换机2台、算力纳管平台1套、算力网络纳管平台1套、容器服务平台1套、容器镜像服务平台1套、AI训推服务平台1套。医院自建AI算力平台通常用于影像辅助诊断、病理分析与院内大模型应用，对机房供电、制冷、网络与安全隔离提出较高要求，配套的门禁、视频与动环监控必须同步升级。建议以算力机房配套的微模块、动环监控、机房门禁与视频为切入点，同时争取影像AI推理所需的边缘算力与视频接入方案。</div>
+        <a href="http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202611/t20261124_27746099.htm" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">中国—东盟（北海）体育实训基地体育场建成 3.68万座席将承办公区运会开幕式</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 中国新闻网</span>
+        </div>
+        <div class="news-abstract">中国—东盟（北海）体育实训基地体育场已建成投用，主场馆总建筑面积3.73万平方米、固定座席3.68万个，规模居广西第二位，看台与场地按中国田协I类A级标准建设，将于12月承办广西第十六届运动会及残特奥会开幕式。报道称体育场周边还规划建设1.8万人专业演艺馆与千亩文旅商业配套。大型体育场馆的安防体系包含出入口安检与人脸核验、看台分区客流统计、周界与内场防入侵、指挥中心大屏与应急广播、消防与疏散联动，残特奥会还对无障碍通道监控提出特殊要求。建议以赛事保障为契机，对接北海市体育部门与场馆运营方，把赛后常态化运营的智慧场馆方案同步提出，争取安防系统二期升级。</div>
+        <a href="http://www.chinanews.com.cn/aseaninfo/2026/11-24/10737094.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">法国驻龙州领事馆旧址展览提升工程公开招标</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 广西招标网</span>
+        </div>
+        <div class="news-abstract">龙州县文化旅游和体育广电局11月24日就法国驻龙州领事馆旧址展览提升工程发布公开招标公告。该项目属文物保护单位展陈提升，通常涉及展陈设计施工、安防与消防系统改造、文物保护环境监测、观众服务设施等内容。文保单位的安防有专门规范，要求入侵报警、视频监控、出入口控制与文物库房门禁联动，并需通过文物主管部门验收；展陈提升还常配套客流统计与讲解服务系统。建议以文博安防专项资质与文保验收经验作为竞争壁垒参与投标，同时把环境监测与客流分析作为增值模块，向龙州县文旅部门展示同类文保项目案例。</div>
+        <a href="https://gx.bidcenter.com.cn/zhaobiao/zbkeyw-29454-451400-0-1.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">北海区运会暨残特奥会筹备冲刺 1400余名志愿者服务43个赛事项目</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-23</span>
+          <span class="source-tag">📍 北海市人民政府</span>
+        </div>
+        <div class="news-abstract">北海市11月23日发布区运会暨残特奥会筹备进展：开幕式定于12月1日举行，以羽纹铜凤灯为点火载体，采用无人机编队点亮虚拟火炬塔；已组织1400余名志愿者服务43个赛事项目，近800名志愿者值守开幕式；完成6个残特奥场馆的无障碍设施核验；全市体育场地达6206个、人均体育场地面积3.16平方米。开幕式无人机编队与虚拟火炬塔对空域管控、低空反制与现场视频回传提出硬需求，多场馆分散办赛则需要统一的赛事指挥调度与视频汇聚平台。建议以临时赛事安保指挥平台加低空防御为切入，同时向北海市争取赛后平台转为城市级视频汇聚节点，形成长期运维合同。</div>
+        <a href="http://www.beihai.gov.cn/swbm/bhswxcb/bk1/xcdt_2/xcdt/t28369019.shtml" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">2026秋冬游广西推出漓江渔火节等节庆 核心夜游项目免费开放</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-23</span>
+          <span class="source-tag">📍 广西云</span>
+        </div>
+        <div class="news-abstract">2026秋冬游广西系列推广11月23日发布，重点推出多场节庆活动：金秀盘王节已于11月21日至22日举办，主会场瑶都广场配套篝火音乐晚会与非遗集市，分会场打造实景演艺《瑶山渡》；三江侗年围绕歌、舞、宴、灯四大板块推出千人芦笙比赛与程阳八寨祈福巡游，程阳八寨客流高峰单月超8万人次；桂林阳朔漓江渔火节定于12月6日举办，主场地分布在阳朔湾码头、遇龙河生态廊道与燕莎航空运动基地，多点联动，金龙巡游、渔火实景展演、篝火晚会等核心夜游项目全部免费开放，去年活动带动超5万人次消费、整体消费突破1亿元。免费开放意味着客流激增，瞬时承载与夜间安全管控压力陡增。建议以景区客流分析、热力图预警、应急广播与无人机巡查为组合方案对接阳朔县文旅部门。</div>
+        <a href="https://web.cloudgx.cn/news?id=1359797" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">金秀新天地瑶医瑶药文化街一期开街 大瑶山养生谷项目分阶段推进</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-23</span>
+          <span class="source-tag">📍 中新网广西</span>
+        </div>
+        <div class="news-abstract">海盈·大瑶山养生谷项目旗下的金秀新天地瑶医瑶药文化街一期11月21日正式开街，二期同日奠基。项目以生态种植、科技研发生产、康养文旅与生活三大板块布局，规划金秀新天地、金秀饭店、康养公寓、茶海乐园、国际瑶药温泉康养谷及山居康养集群等业态，其中金秀饭店已投入运营，大瑶山药业及联合实验室正在筹备，计划与深圳杉海创新技术合作开展瑶药原料提取与活性成分研究。康养综合体是安防与物联网的复合场景，涉及园区周界、康养公寓老人定位与跌倒识别、温泉区防溺水、消防与应急呼叫、客流统计与停车管理。建议以康养园区一体化平台方案对接项目方，先做文化街与饭店的安防补点，再随二期扩展。</div>
+        <a href="https://www.gx.chinanews.com.cn/xfwq/ky/" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="divider"></div>
+    本简报由海康威视广西区域行业经理整理<br>
+    数据来源：各级政府官网、行业媒体、政府采购平台<br>
+    仅供内部参考，不构成投资或项目决策依据
+  </div>
+
+  <div class="nav-bottom">
+    <a href="#top">↑ 顶部</a>
+    <a href="https://raymixuan.github.io/page/briefing-dichan-1123-1129.html">地产</a>
+    <a href="https://raymixuan.github.io/page/briefing-dianli-1123-1129.html">电力</a>
+    <a href="https://raymixuan.github.io/page/briefing-jiaoyu-1123-1129.html">教育</a>
+    <a href="https://raymixuan.github.io/page/briefing-gongan-1123-1129.html">公安</a>
+  </div>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+  a.addEventListener('click', function(e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+// 标记当前激活的底部导航
+var currentPage = location.pathname.split('/').pop();
+document.querySelectorAll('.nav-bottom a').forEach(function(a) {
+  var href = a.getAttribute('href');
+  if (href.indexOf(currentPage) !== -1 && href !== '#top') {
+    a.classList.add('active');
+  }
+});
+</script>
+</body>
+</html>
