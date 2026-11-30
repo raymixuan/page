@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#1a56db">
+<title>司法行业 · 广西行业双周简报 | 2026.11.23-11.29</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+    background: #f5f7fa;
+    color: #1a1a2e;
+    line-height: 1.6;
+    font-size: 15px;
+    -webkit-font-smoothing: antialiased;
+    padding-bottom: 60px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1a56db 0%, #3b82f6 50%, #60a5fa 100%);
+    color: #fff;
+    padding: 28px 20px 32px;
+    position: relative;
+    overflow: hidden;
+  }
+  .header::before {
+    content: '';
+    position: absolute;
+    top: -50%; right: -20%;
+    width: 300px; height: 300px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 50%;
+  }
+  .header::after {
+    content: '';
+    position: absolute;
+    bottom: -30%; left: -10%;
+    width: 200px; height: 200px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 50%;
+  }
+  .header .tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+    position: relative;
+    z-index: 1;
+  }
+  .header h1 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    position: relative;
+    z-index: 1;
+  }
+  .header .date {
+    font-size: 13px;
+    opacity: 0.85;
+    position: relative;
+    z-index: 1;
+  }
+  .header .source {
+    font-size: 12px;
+    opacity: 0.7;
+    margin-top: 8px;
+    position: relative;
+    z-index: 1;
+  }
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 14px;
+  }
+  .summary-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 18px;
+    margin-top: -16px;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 4px 20px rgba(26, 86, 219, 0.1);
+    margin-bottom: 20px;
+  }
+  .summary-card h2 {
+    font-size: 16px;
+    color: #1a56db;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .summary-card h2::before {
+    content: '';
+    width: 4px;
+    height: 16px;
+    background: linear-gradient(180deg, #1a56db, #60a5fa);
+    border-radius: 2px;
+  }
+  .summary-card p {
+    font-size: 14px;
+    color: #374151;
+    line-height: 1.75;
+    text-align: justify;
+  }
+  .news-list {
+    padding-bottom: 10px;
+  }
+  .news-item {
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  }
+  .news-item:active { transform: scale(0.98); transition: transform 0.1s; }
+  .news-item .news-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1a1a2e;
+    line-height: 1.5;
+    margin-bottom: 8px;
+  }
+  .news-item .news-meta {
+    display: flex;
+    gap: 12px;
+    font-size: 12px;
+    color: #9ca3af;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+  }
+  .news-item .news-meta .date-tag { color: #6b7280; }
+  .news-item .news-meta .source-tag { color: #1a56db; }
+  .news-item .news-abstract {
+    font-size: 13.5px;
+    color: #4b5563;
+    line-height: 1.7;
+    margin-bottom: 10px;
+  }
+  .news-item .news-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12.5px;
+    color: #3b82f6;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .news-item .news-link::after { content: '\2192'; font-size: 11px; }
+  .section-title {
+    font-size: 14px;
+    color: #6b7280;
+    font-weight: 600;
+    padding: 10px 4px 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .section-title .count {
+    background: #e0ecff;
+    color: #1a56db;
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-weight: 500;
+  }
+  .footer {
+    text-align: center;
+    padding: 20px 14px 30px;
+    font-size: 11px;
+    color: #9ca3af;
+    line-height: 1.8;
+  }
+  .footer .divider {
+    width: 40px;
+    height: 2px;
+    background: #e5e7eb;
+    margin: 0 auto 12px;
+    border-radius: 1px;
+  }
+  .nav-bottom {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(20px);
+    border-top: 1px solid #e5e7eb;
+    padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+    display: flex;
+    justify-content: space-around;
+    z-index: 100;
+  }
+  .nav-bottom a {
+    flex: 1;
+    text-align: center;
+    font-size: 11px;
+    color: #6b7280;
+    text-decoration: none;
+    padding: 4px 2px;
+  }
+  .nav-bottom a.active { color: #1a56db; font-weight: 600; }
+  @media (min-width: 600px) {
+    .nav-bottom { display: none; }
+    body { padding-bottom: 0; }
+  }
+</style>
+</head>
+<body id="top">
+  <div class="header">
+    <span class="tag">广西区域 · 双周简报</span>
+    <h1>司法行业行业要闻</h1>
+    <div class="date">2026年11月23日 — 11月29日</div>
+    <div class="source">海康威视广西行业经理视角 · 聚焦安防智能化机会</div>
+  </div>
+
+  <div class="container">
+    <div class="summary-card">
+      <h2>本期概览</h2>
+      <p>本周（11月23—29日）广西司法行业的关键词是平台二期落地、基层法院密集补设备、运营商深度渗透。平台层最重磅是广西司法行政法治信息化服务平台（二期），数字广西集团以1737万元中标。法院条线采购最密集：梧州市中级人民法院290万元采购两级法院信息化运维，对象含109个科技法庭、124个办案办会场所、看守所与监狱提讯室、视频监控、门禁访客和LED屏，驻场技术员不少于10人；桂林市中级人民法院数字化办公设备第一批305.6万元由中国电信桂林分公司中标，含平板63台、满意度评价器96台、电子签名板127台；靖西市法院一般业务装备、崇左市江州区法院融合科技法庭（更正后59.5万元）、容县法院派出法庭融合科技法庭（66.05万元，中国电信玉林分公司）相继落定。检察条线自治区检察院智能化OCR应用引擎启动竞争性谈判，上思县检察院新看守所驻所检察室设备138.3万元由中国电信防城港分公司拿下；钦州监狱采购智能门禁一体机15套。值得注意的是桂林中院、容县法院、上思检察院三单均由电信系承接。</p>
+    </div>
+
+    <div class="section-title">
+      <span>📰 新闻速览</span>
+      <span class="count">14条</span>
+    </div>
+
+    <div class="news-list">
+            <div class="news-item">
+        <div class="news-title">桂林中院数字化办公设备第一批305.6万元，中国电信桂林分公司中标</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 中国政府采购网广西分网</span>
+        </div>
+        <div class="news-abstract">广西中承建设工程咨询有限公司发布数字化办公设备采购（第一批）中标结果公告，采购单位为桂林市中级人民法院，项目编号GLZC2026-G1-990493-ZCJS，中标金额305.6万元，中标供应商为中国电信股份有限公司桂林分公司，未中标单位包括广西华云大数据、广西弘开科技、桂林骏骁贸易等。主要标的为华为MatePad焕新版11.5平板电脑63台、华宇满意度评价器96台、华宇电子签名板127台、卷友智能打码机2台、卷友卷皮穿孔机2台、佳能EOS R6 MarkIII数码相机1台。这批设备指向法院无纸化办案全流程：电子签名、满意度评价、卷宗打码穿孔归档。安防关联点在于电子签名板与身份核验、评价器与窗口行为监管联动。建议关注第二批采购及配套的法庭终端、卷宗扫描设备。</div>
+        <a href="http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202611/t20261127_27771671.htm" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">贵港法院数智化：电子卷宗归档率96.18%，无纸化开庭率84.64%</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 法治日报-法治网</span>
+        </div>
+        <div class="news-abstract">法治日报报道贵港市两级法院以数智化助推审判工作提质增效的成效。2025年1月全国法院“一张网”在广西上线后，贵港两级法院以电子卷宗全生命周期管理为主线，推动立案、审判、执行、归档由纸质流转转向线上闭环。今年1至10月，电子卷宗归档率达96.18%、单套制归档率达94.27%、无纸化开庭率达84.64%，多项指标居广西14个地级市法院首位；案件从结案到确认归档平均用时2.7天，较同期减少72天。平南法院智能导诉终端和远程柜台内置OCR识别，覃塘法院电子签名板覆盖身份核验、文书签收、满意度评价，库存档案数字化比例达95%。2026年11月贵港中院在广西法院数字化应用技能竞赛决赛中获总分第一。建议以此为样板向其他地市法院推介卷宗采集、电子签名、智能导诉整套方案。</div>
+        <a href="http://www.legaldaily.com.cn/index_article/content/2026-11/27/content_9498908.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">柳州推出公证书智能翻译、仲裁裁决智审等AI应用</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-27</span>
+          <span class="source-tag">📍 今日头条</span>
+        </div>
+        <div class="news-abstract">报道披露柳州市持续深化“科技＋文化＋治理”普法模式，以“AI数智普法”推动全民普法提质增效。在业务办理环节，公证书智能翻译、仲裁裁决智审等应用让公证、仲裁环节的文书处理效率成倍提升，形成从普法宣传到法律服务全链条的智能化闭环。这与此前柳州市司法局提出的“AI赋能司法行政新路子”一脉相承，是广西地市司法行政系统在AI应用上较为领先的实践。安防与智能化关联点在于公证办理的身份核验与人脸识别、远程视频公证录音录像、仲裁庭审音视频与电子质证。建议以“AI应用＋核验终端＋音视频存证”组合方案对接柳州及同类地市司法局，把公证远程办理作为标准化产品推广。</div>
+        <a href="http://m.toutiao.com/group/7712665269771993619/" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">上思县人民检察院新看守所驻所检察室设备138.3万元，中国电信防城港分公司中标</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-26</span>
+          <span class="source-tag">📍 全国公共资源交易平台（广西）</span>
+        </div>
+        <div class="news-abstract">广西众沃项目管理有限公司发布上思县人民检察院新看守所驻所检察室设备采购项目成交公告，项目编号FCZC2026-J1-990210-GXZW，采购方式为竞争性谈判，成交供应商为中国电信股份有限公司防城港分公司，成交金额138.3032万元，代理服务费1.9213万元，评审专家为梁峰丁、吴海、祝文华。项目背景是上思县新建看守所同步配套驻所检察室，属于典型的“监所建设带动检察派驻设施”项目。安防落点包括驻所检察室独立视频监控与录像调阅、监所监控联网接入检察工作网、远程提讯与讯问同步录音录像、门禁与分级授权。建议在广西各县新看守所、新监所建设周期中提前介入，把驻所检察室设备作为监所整体安防包的一个子包打包争取。</div>
+        <a href="http://ggzy.jgswj.gxzf.gov.cn/gxggzy/projectDetails.html?categorynum=001002007003&infoid=41018747-4571-42d8-b2df-0e3f6e2903e3" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">钦州监狱采购智能门禁一体机15套，要求兼容原有监控平台</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-26</span>
+          <span class="source-tag">📍 电力招标网</span>
+        </div>
+        <div class="news-abstract">广西壮族自治区钦州监狱发布钦州监狱门禁设备采购竞价公告，项目编号620261126012872xxx，采购内容为智能门禁一体机15套，要求设备交付验收合格后提供2年免费保修，兼容原有监控平台通信协议，交付使用不晚于合同约定时限，报价起止时间为2026年12月2日9时至9时46分。这是监狱系统典型的存量系统扩容项目，核心难点不在设备本身而在与既有监控平台的协议兼容与统一授权。安防落点非常明确：监所AB门管控、人脸与指纹双模核验、门禁与视频联动抓拍、进出记录与狱政管理系统对接。建议以兼容性测试报告和既有平台对接案例作为主要竞争筹码，并顺势争取后续监区门禁全面替换。</div>
+        <a href="https://m.dlzb.com/23-0-71733582-1.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">梧州中院290万元采购两级法院信息化运维，覆盖109个科技法庭</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 广西政府采购网</span>
+        </div>
+        <div class="news-abstract">广西壮族自治区梧州市中级人民法院公开2026年11月至12月政府采购意向，唯一项目为梧州市中级人民法院信息化运维服务采购项目，预算290万元，服务期2年，预计2026年12月正式采购。运维对象覆盖梧州两级法院109个科技法庭、124个办案办会活动场所、辖区综治中心、看守所提讯室、监狱提讯室、视频监控、门禁访客、LED电子屏等相关设备系统及场所，要求驻场技术员不少于10人（中院3人、各基层法院1人），并承担单个3000元以下维修零配件或整机费用。安防落点直指科技法庭音视频、监所提讯室、视频监控与门禁访客。建议以运维为入口反向带动科技法庭升级改造，把驻场团队做成后续设备更新的天然渠道。</div>
+        <a href="http://www.ccgp-guangxi.gov.cn/site/detail?articleId=MoCWd0oGqj5sEJBj9lN8gA==&parentId=66485" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">南宁检察机关建成212个大数据法律监督模型，类案办理时间缩短46.7%</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-25</span>
+          <span class="source-tag">📍 新浪新闻</span>
+        </div>
+        <div class="news-abstract">报道显示，南宁市检察机关持续深化数字检察赋能法律监督，已研发应用212个大数据法律监督模型，模型监督成案2252件；智能化辅助办案系统让相关类案办理时间平均缩短46.7%。其中西乡塘区检察院研发的网拍房违法终本类案监督模型，已被全国303家检察院应用并成案，实现从“一块屏幕”到“多地应用”的复制。数字检察的底层依赖是跨部门数据共享和卷宗结构化，直接带动检察工作网与政务数据平台的安全交换、数据脱敏、审计留痕等需求。安防与信息安全落点包括检察工作网边界防护、数据交换网关、办案区音视频与行为分析。建议以“模型所需的数据通道＋安全底座”为切入点，与算法供应商形成配套。</div>
+        <a href="https://k.sina.com.cn/article_5617030362_14ecd14da02001mk83.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">广西司法行政法治信息化服务平台二期1737万元花落数字广西集团</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 全国公共资源交易平台（广西）</span>
+        </div>
+        <div class="news-abstract">广西国力招标有限公司发布广西司法行政法治信息化服务平台（二期）项目（GXZC2026-G3-003499-GLZB）中标结果公告，采购单位为广西壮族自治区司法厅本级，中标供应商为数字广西集团有限公司，中标金额1737万元整。这是自治区司法厅近年来最大的信息化单体项目，一期已建成覆盖司法行政业务的基础平台，二期重点在业务贯通、数据治理和智能化应用深化。安防与智能化落点包括远程视频会见、社区矫正定位与生物识别核验、公共法律服务智能终端、指挥中心音视频调度，以及与监狱戒毒、公安、法院系统的数据交换。建议重点关注二期的分包与配套硬件采购机会，尤其是视频会见终端、自助法律服务机和数据安全设备。</div>
+        <a href="http://ggzy.jgswj.gxzf.gov.cn/gxggzy/projectDetails.html?categorynum=001002005004&infoid=cee1ea2d-47d5-4d2c-89dc-c0f37f7275cc" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">忻城县司法局社区矫正业务技术用房80万元，含门禁安防监控配套</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 广西政府采购网</span>
+        </div>
+        <div class="news-abstract">忻城县司法局公开2026年11月政府采购意向，唯一项目为忻城县司法局社区矫正业务技术用房，预算80万元，预计2026年12月采购。项目按司法部《社区矫正中心建设规范》（SF/T 0087—2021）标准新建，占地面积约120平方米、总建筑面积约260平方米，地上两层框架结构，规划设置办公室、档案资料室、信息指挥室、装备室等12间功能室，配套建设给排水、强弱电、消防、门禁、安防监控、信息化配套及相关设施配置，目标是打造公检法司联动、多方社会力量参与的共建共享社区矫正试点平台。安防落点明确写入门禁与安防监控。建议按“矫正中心标准化包”响应，含生物识别报到、电子定位手环、视频督查室与档案库房监控，形成可复制到其他县的模板。</div>
+        <a href="http://www.ccgp-guangxi.gov.cn/site/detail?articleId=egVb0gYCLmswKBhYXDf6pQ==&parentId=66485" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">靖西市人民法院一般业务装备采购成交，含科技融合法庭设备与磁盘阵列</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 全国公共资源交易平台（广西·百色）</span>
+        </div>
+        <div class="news-abstract">靖西市人民法院一般业务装备采购项目（项目编号BSZC2026-J1-990170-BSSZ）成交结果公告，成交供应商为广西惠泊智能科技有限公司，地址为百色市右江区利荷路闽盛家居建材广场一区B栋五层，采购方式为竞争性谈判。采购内容为1项，包含户外显示屏、审判庭设备、科技融合法庭设备、磁盘存储阵列等，具体规格详见竞争性谈判采购文件。这是典型的边境基层法院一次性补齐全套审判装备的标包，涵盖显示、庭审、存储三类核心设备。安防与智能化落点包括科技法庭庭审主机与音视频采集、庭审录音录像存储、户外LED信息发布、审判庭门禁与安检。建议关注百色边境县市法院后续批次，把庭审音视频与存储阵列作为标准组合报价。</div>
+        <a href="http://ggzy.jgswj.gxzf.gov.cn/bsggzy/projectDetails.html?categorynum=001002007003&infoid=21698f3c-f7b9-4069-be61-114ee8b3309d" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">崇左市江州区人民法院融合科技法庭成交金额更正为59.5万元</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-24</span>
+          <span class="source-tag">📍 中国政府采购网广西分网</span>
+        </div>
+        <div class="news-abstract">崇左市江州区人民法院融合科技法庭设备采购项目（重）（项目编号CZZC2026-J1-990236-JCGS）发布采购结果更正公告，原成交公告发布于2026年11月17日，因系统设置原因成交金额误填报为评审价476000元，现更正为595000元，更正日期2026年11月24日，代理机构为广西金策工程咨询有限公司。项目为重新招标后的成交，说明首次采购曾出现流标或结果无效情形。安防与智能化落点集中在融合科技法庭的庭审主机、音视频采集与激励、庭审录音录像、远程提讯接入和法庭门禁。建议关注该院后续批次以及崇左市其他基层法院科技法庭改造，重点提示融合法庭对存储容量和网络带宽的连带需求。</div>
+        <a href="http://www.ccgp.gov.cn/cggg/dfgg/gzgg/202611/t20261124_27747763.htm" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">自治区检察院智能化OCR应用引擎软件系统启动竞争性谈判</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-23</span>
+          <span class="source-tag">📍 中国政府采购网广西分网</span>
+        </div>
+        <div class="news-abstract">云之龙咨询集团有限公司受广西壮族自治区人民检察院委托，发布自治区检察院智能化OCR应用引擎软件系统采购项目（GXZC2026-J1-003903-YZLZ）竞争性谈判公告，公告时间2026年11月23日21时35分，供应商通过广西政府采购云平台获取采购文件。项目核心是构建面向检察办案的智能化文字识别与结构化提取引擎，用于卷宗扫描件、笔录、法律文书的自动识别与要素抽取，支撑案件信息自动回填和大数据法律监督模型的数据供给。安防与智能化关联点在于OCR引擎需与高速扫描仪、卷宗采集终端、办案区同步录音录像系统对接，形成“采集—识别—入库”闭环。建议以算法能力＋硬件采集端打包方式参与，并与已有的数字检察模型供应商形成互补。</div>
+        <a href="http://www.ccgp.gov.cn/cggg/dfgg/jzxtpgg/202611/t20261123_27738950.htm" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">容县人民法院派出法庭融合科技法庭66.05万元，中国电信玉林分公司中标</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-23</span>
+          <span class="source-tag">📍 比比招标网</span>
+        </div>
+        <div class="news-abstract">云之龙咨询集团有限公司发布容县人民法院派出法庭融合科技法庭建设成交公告，项目编号YLZC2026-J1-990355-YZLZ，成交金额66.05万元，成交供应商为中国电信股份有限公司玉林分公司。11月25日该项目合同公告发布，合同编号12N00796016X2026603，标志项目已进入履约阶段。项目覆盖容县人民法院下属派出法庭的融合科技法庭建设，是广西基层法院推进“一张网”和无纸化办案的组成部分。安防与智能化落点包括庭审音视频采集与录像、庭审专用显示与扩声、法庭门禁与安检、远程庭审专线接入。值得注意的仍是运营商总包模式，建议以音视频核心设备供应商身份与电信系形成配合，而非正面对抗。</div>
+        <a href="https://m.bibenet.com/zbgs120180829.html" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+      <div class="news-item">
+        <div class="news-title">北海市智慧司法综合体36.4万元采购8个司法业务智能体</div>
+        <div class="news-meta">
+          <span class="date-tag">📅 2026-11-23</span>
+          <span class="source-tag">📍 北海市司法局</span>
+        </div>
+        <div class="news-abstract">北海市司法局发布北海市智慧司法综合体服务采购项目询比公告，项目编号2026BHSF-FWCG1127-01，预算金额及最高响应限价36.4万元，服务期12个月。项目围绕社区矫正、公共法律服务（法律援助）、行政立法、普法宣传四大核心业务领域，采购8个司法业务智能体应用服务，并配套智能体基础底座（政务云算力支撑）及大模型应用运营服务，智能体应用及数据库部署于壮美广西·北海市政务云，合同签订后30个日历日内完成核心智能体部署并上线。要求供应商自2023年起至少具备1个政务信息化或人工智能应用服务类业绩。这是广西地市司法局首次以“智能体”形态采购AI服务，建议以政务云算力＋行业语料＋场景智能体组合方案跟进，并关注其他地市复制。</div>
+        <a href="http://www.bhpf.gov.cn/fzid.asp?ID=6275" class="news-link" target="_blank" rel="noopener">查看原文</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="divider"></div>
+    本简报由海康威视广西区域行业经理整理<br>
+    数据来源：各级政府官网、行业媒体、政府采购平台<br>
+    仅供内部参考，不构成投资或项目决策依据
+  </div>
+
+  <div class="nav-bottom">
+    <a href="#top">↑ 顶部</a>
+    <a href="https://raymixuan.github.io/page/briefing-dichan-1123-1129.html">地产</a>
+    <a href="https://raymixuan.github.io/page/briefing-dianli-1123-1129.html">电力</a>
+    <a href="https://raymixuan.github.io/page/briefing-jiaoyu-1123-1129.html">教育</a>
+    <a href="https://raymixuan.github.io/page/briefing-gongan-1123-1129.html">公安</a>
+  </div>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+  a.addEventListener('click', function(e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+// 标记当前激活的底部导航
+var currentPage = location.pathname.split('/').pop();
+document.querySelectorAll('.nav-bottom a').forEach(function(a) {
+  var href = a.getAttribute('href');
+  if (href.indexOf(currentPage) !== -1 && href !== '#top') {
+    a.classList.add('active');
+  }
+});
+</script>
+</body>
+</html>
